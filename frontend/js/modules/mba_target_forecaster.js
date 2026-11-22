@@ -530,11 +530,10 @@
 
     const rawHist = JSON.parse(localStorage.getItem("ipm_mock_history_v1") || "[]");
     const modeLogs = rawHist.filter(h => {
-      if (!h || Number(h.score || 0) <= 0) return false;
-      if (PORTAL === "CAT" && typeof window.classifyMockEntryMode === "function") {
-        return window.classifyMockEntryMode(h) === modeKey && (Number(h.maxScore || 0) >= schema.fullMinQs || String(h.blueprint || "").toLowerCase().includes("full"));
-      }
-      return Number(h.maxScore || 0) >= schema.fullMinQs || String(h.blueprint || "").toLowerCase().includes("full");
+      if (!h || h.isSectional === true || String(h.type || "").toLowerCase() === "sectional") return false;
+      const hMode = String(h.mode || h.modeKey || h.examMode || "").toUpperCase();
+      if (hMode === String(modeKey).toUpperCase() && (h.isProctored === true || Number(h.score || 0) > 0)) return true;
+      return Number(h.score || 0) > 0 && (Number(h.maxScore || 0) >= schema.fullMinQs || String(h.blueprint || "").toLowerCase().includes("full"));
     });
 
     const bpIdx = Number(schema.bpIndex || 0);
@@ -594,7 +593,10 @@
               <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">${schema.badge} Official Mock Ledger (${modeLogs.length} Logged)</h3>
               <p class="text-[11px] text-slate-500">Synchronized with <strong>Tab 7 Target &amp; Deficiency Forecaster</strong> for ${schema.badge}.</p>
             </div>
-            <button type="button" onclick="window.selectUnifiedTab(7)" class="px-3.5 py-1.5 rounded-xl bg-indigo-50 text-indigo-700 text-xs font-extrabold cursor-pointer">Open Tab 7 Target Forecaster &rarr;</button>
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" onclick="window.resetMbaOfficialMockLogs()" class="px-3.5 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-extrabold cursor-pointer">&#8634; Reset / Clear Logs</button>
+              <button type="button" onclick="window.selectUnifiedTab(7)" class="px-3.5 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-extrabold cursor-pointer">Open Tab 7 Target Forecaster &rarr;</button>
+            </div>
           </div>
           <div class="overflow-x-auto">
             <table class="w-full text-left border-collapse">
@@ -605,6 +607,7 @@
                   <th class="py-2 px-3">Simulation Blueprint</th>
                   <th class="py-2 px-3">Score</th>
                   <th class="py-2 px-3">Accuracy</th>
+                  <th class="py-2 px-3 text-right">Actions</th>
                 </tr>
               </thead>
               <tbody>
@@ -613,10 +616,16 @@
                     <td class="py-2.5 px-3 font-mono font-extrabold text-indigo-600">${h.serialId}</td>
                     <td class="py-2.5 px-3 text-slate-500">${h.date || ""} ${h.time || ""}</td>
                     <td class="py-2.5 px-3 font-bold">${h.blueprint}</td>
-                    <td class="py-2.5 px-3 font-extrabold text-emerald-600">${h.score} / ${h.maxScore}</td>
+                    <td class="py-2.5 px-3 font-extrabold text-emerald-600">${Number(h.score) >= 205 ? h.score + " / 805" : (Number(h.scaled205 || 0) >= 205 ? h.scaled205 + " / 805" : h.score + " / " + h.maxScore)}</td>
                     <td class="py-2.5 px-3 font-bold">${h.accuracy}%</td>
+                    <td class="py-2.5 px-3 text-right whitespace-nowrap">
+                      <div class="inline-flex items-center gap-1.5 justify-end">
+                        <button type="button" onclick="window.downloadMbaMockMarksheetAndScript('${h.serialId}')" class="px-2.5 py-1 rounded-lg bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 text-[11px] font-bold cursor-pointer">&#11015; Marksheet &amp; Script</button>
+                        <button type="button" onclick="window.syncSpecificMbaMockToTab7('${h.serialId}')" class="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-[11px] font-extrabold cursor-pointer">Sync Tab 7 &rarr;</button>
+                      </div>
+                    </td>
                   </tr>
-                `).join("") : `<tr><td colspan="5" class="py-5 text-center text-xs text-slate-400">No ${schema.fullMinQs}-Question simulations logged yet for <strong>${schema.badge}</strong>. Click <strong>Start Proctored Mock</strong> above to launch.</td></tr>`}
+                `).join("") : `<tr><td colspan="6" class="py-5 text-center text-xs text-slate-400">No ${schema.fullMinQs}-Question simulations logged yet for <strong>${schema.badge}</strong>. Click <strong>Start Proctored Mock</strong> above to launch.</td></tr>`}
               </tbody>
             </table>
           </div>
@@ -734,7 +743,17 @@
       };
     }
     if (PORTAL === "GMAT") {
-      const ratio = Math.max(0, Math.min(1, Number(rec.score || 0) / Math.max(1, Number(rec.maxScore || 64))));
+      if (typeof rec.s1 === "number" && typeof rec.s2 === "number" && typeof rec.s3 === "number" && rec.s1 >= 60) {
+        return {
+          s1: Math.min(90, Math.max(60, Number(rec.s1))),
+          s2: Math.min(90, Math.max(60, Number(rec.s2))),
+          s3: Math.min(90, Math.max(60, Number(rec.s3)))
+        };
+      }
+      const normScore = Number(rec.score) >= 205 ? Number(rec.score) : Number(rec.scaled205 || 0);
+      const ratio = normScore >= 205
+        ? Math.max(0, Math.min(1, (normScore - 205) / 600))
+        : Math.max(0, Math.min(1, Number(rec.score || 0) / Math.max(1, Number(rec.maxScore || 64))));
       const sec = Math.min(90, Math.max(60, Math.round(60 + ratio * 30)));
       return { s1: sec, s2: sec, s3: Math.max(60, sec - 1) };
     }
@@ -1175,4 +1194,545 @@
   window.renderTab4 = window.renderMockSimulator4;
   window.renderGreMockSimulator4 = window.renderMockSimulator4;
   window.renderGmatMockSimulator4 = window.renderMockSimulator4;
+})();
+
+
+// ==============================================================================
+// CLEAN GMAT FOCUS PROCTORED EXAM RUNNER, LEDGER ACTIONS & TOP-SUMMARY PDF MARKSHEET
+// ==============================================================================
+(function () {
+  function resolveActiveGmatMode() {
+    const idx = Number(window._ACTIVE_MODE_IDX || 0);
+    return idx === 1 ? "DI_CLINIC" : (idx === 2 ? "SPRINT_705" : "STANDARD");
+  }
+
+  function formatDuration(sec) {
+    const s = Math.max(0, Math.round(Number(sec || 0)));
+    return `${Math.floor(s / 60)}m ${String(s % 60).padStart(2, "0")}s`;
+  }
+
+  function harvestGmatQuestions() {
+    const pool = [];
+    const seen = new Set();
+    function add(raw, fallbackSec) {
+      if (!raw || typeof raw !== "object") return;
+      const qText = raw.question || raw.prompt || raw.text || raw.stem || raw.q;
+      let opts = raw.options || raw.choices || raw.opts;
+      if (!opts && (raw.option_a || raw.a)) {
+        opts = [raw.option_a || raw.a, raw.option_b || raw.b, raw.option_c || raw.c, raw.option_d || raw.d, raw.option_e || raw.e].filter(Boolean);
+      }
+      if (!qText || !Array.isArray(opts) || opts.length < 2) return;
+      if (/triangle|circle|polygon|geometry|sentence correction|grammatically/i.test(String(qText))) return;
+      const key = String(qText).trim().slice(0, 100);
+      if (seen.has(key)) return;
+      seen.add(key);
+
+      let ansIdx = 0;
+      if (typeof raw.ans === "number") ansIdx = raw.ans;
+      else if (typeof raw.correct === "number") ansIdx = raw.correct;
+      else if (typeof raw.correct_index === "number") ansIdx = raw.correct_index;
+      else if (typeof raw.answer === "number") ansIdx = raw.answer;
+      else if (typeof raw.answer === "string") {
+        const up = raw.answer.trim().toUpperCase();
+        if (["A", "B", "C", "D", "E"].includes(up)) ansIdx = up.charCodeAt(0) - 65;
+        else {
+          const idx = opts.findIndex(o => String(o).trim().toLowerCase() === raw.answer.trim().toLowerCase());
+          if (idx >= 0) ansIdx = idx;
+        }
+      }
+
+      const secRaw = String(raw.section || raw.subject || raw.category || fallbackSec || "");
+      const bucket = /verbal|varc|vr|rc|reading|cr|critical/i.test(secRaw)
+        ? "VR"
+        : (/dilr|di|data|ds|sufficien|two-part|multi-source|graphics/i.test(secRaw) ? "DI" : "QR");
+      const cleanOpts = opts.slice(0, 5).map(String);
+      while (cleanOpts.length < 5) cleanOpts.push("Cannot be determined from the given information");
+      pool.push({
+        bucket,
+        q: String(qText),
+        opts: cleanOpts,
+        ans: Math.max(0, Math.min(4, ansIdx)),
+        rationale: String(raw.explanation || raw.solution || raw.rationale || "Apply GMAT Focus quantitative/logical elimination to confirm the keyed choice.")
+      });
+    }
+
+    const b = window.GMAT_OFFICIAL_BANK;
+    if (b && typeof b === "object") {
+      if (b.verbal && Array.isArray(b.verbal.criticalReasoning)) {
+        b.verbal.criticalReasoning.forEach(q => add({ ...q, section: "VR", prompt: `${q.stimulus ? q.stimulus + "\n\n" : ""}${q.prompt}` }, "VR"));
+      }
+      if (b.verbal && Array.isArray(b.verbal.readingComprehension)) {
+        b.verbal.readingComprehension.forEach(p => (p.questions || []).forEach(q => add({ ...q, section: "VR", prompt: `${p.passage ? p.passage + "\n\n" : ""}${q.prompt}` }, "VR")));
+      }
+      if (Array.isArray(b.dataInsights)) {
+        b.dataInsights.forEach(q => add({ ...q, section: "DI" }, "DI"));
+      }
+    }
+
+    Object.keys(window).forEach(k => {
+      if (!/bank|question|core|varc|dilr|quant|verbal|pyq|drill|module|archive|official/i.test(k)) return;
+      const v = window[k];
+      if (Array.isArray(v)) v.forEach(it => add(it, k));
+      else if (v && typeof v === "object" && !v.nodeType && k !== "GMAT_OFFICIAL_BANK") {
+        Object.entries(v).forEach(([sk, sv]) => { if (Array.isArray(sv)) sv.forEach(it => add(it, sk)); });
+      }
+    });
+    return pool;
+  }
+
+  function buildGmatPaper(modeKey, totalQs, pool) {
+    const plan = modeKey === "DI_CLINIC"
+      ? [{ bucket: "DI", label: "Data Insights • Section (45 Mins)", count: totalQs, scheme: "MCQ 5-Opt (+1 / 0)" }]
+      : modeKey === "SPRINT_705"
+        ? [
+            { bucket: "QR", label: "Quantitative Reasoning • Hard Pool", count: 10, scheme: "MCQ 5-Opt (+1 / 0)" },
+            { bucket: "VR", label: "Verbal Reasoning • Hard Pool", count: 10, scheme: "MCQ 5-Opt (+1 / 0)" },
+            { bucket: "DI", label: "Data Insights • Hard Pool", count: Math.max(1, totalQs - 20), scheme: "MCQ 5-Opt (+1 / 0)" }
+          ]
+        : [
+            { bucket: "QR", label: "Quantitative Reasoning (Zero Geo • 45 Mins)", count: 21, scheme: "MCQ 5-Opt (+1 / 0)" },
+            { bucket: "VR", label: "Verbal Reasoning (CR & RC • 45 Mins)", count: 23, scheme: "MCQ 5-Opt (+1 / 0)" },
+            { bucket: "DI", label: "Data Insights (DS, MSR & TPA • 45 Mins)", count: Math.max(1, totalQs - 44), scheme: "MCQ 5-Opt (+1 / 0)" }
+          ];
+
+    const buckets = { QR: [], VR: [], DI: [] };
+    pool.forEach(it => { if (buckets[it.bucket]) buckets[it.bucket].push(it); });
+    const cursors = { QR: 0, VR: 0, DI: 0 };
+    const paper = [];
+
+    plan.forEach(sec => {
+      const list = buckets[sec.bucket] || [];
+      for (let i = 0; i < sec.count; i++) {
+        if (cursors[sec.bucket] < list.length) {
+          const item = list[cursors[sec.bucket]++];
+          paper.push({ ...item, sec: sec.label, scheme: sec.scheme });
+        } else {
+          const n = paper.length + 1;
+          if (sec.bucket === "VR") {
+            paper.push({ bucket: "VR", sec: sec.label, scheme: sec.scheme, q: `Critical Reasoning (${n}): A regional logistics firm reduced delivery delays by 22% after automating route dispatch, yet customer satisfaction remained unchanged. Which finding best explains this discrepancy?`, opts: ["Automated routes prioritized high-density commercial hubs over residential deliveries", "Fuel prices declined during the same fiscal quarter", "Competitors adopted similar dispatch software", "Warehouse staffing remained constant", "Delivery fleet size increased by 5%"], ans: 0, rationale: "Residential customers experienced longer waits even as commercial averages improved, leaving overall satisfaction flat." });
+          } else if (sec.bucket === "DI") {
+            paper.push({ bucket: "DI", sec: sec.label, scheme: sec.scheme, q: `Data Sufficiency (${n}): If $x$ and $y$ are positive integers, is $x + y$ divisible by $6$? (1) $x$ is a multiple of $6$. (2) $y$ leaves a remainder of $6$ when divided by $12$.`, opts: ["Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient", "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient", "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient", "EACH statement ALONE is sufficient", "Statements (1) and (2) TOGETHER are NOT sufficient"], ans: 2, rationale: "(1) gives $6 | x$ only; (2) gives $y = 12k + 6 = 6(2k+1)$ so $6 | y$ only. Together $6 | (x + y)$." });
+          } else {
+            const k = 2 + (n % 5);
+            paper.push({ bucket: "QR", sec: sec.label, scheme: sec.scheme, q: `Quantitative Reasoning (${n}): If $4x + 3y = ${25 + k * 7}$ and $3x + 4y = ${24 + k * 7}$, what is the value of $x + y$?`, opts: [`$${7 + k * 2}$`, `$${6 + k * 2}$`, `$${8 + k * 2}$`, `$${5 + k * 2}$`, `$${9 + k * 2}$`], ans: 0, rationale: `Adding both equations yields $7(x + y) = ${49 + k * 14} \\implies x + y = ${7 + k * 2}$.` });
+          }
+        }
+      }
+    });
+    return paper.slice(0, totalQs);
+  }
+
+  window.resetMbaOfficialMockLogs = function () {
+    const modeKey = resolveActiveGmatMode();
+    if (!confirm(`Clear all logged ${modeKey} GMAT Focus mocks from the Official Mock Ledger? Next attempt will restart from #01.`)) return;
+    try {
+      const hist = JSON.parse(localStorage.getItem("ipm_mock_history_v1") || "[]");
+      const kept = Array.isArray(hist) ? hist.filter(m => String(m.mode || m.modeKey || "").toUpperCase() !== String(modeKey).toUpperCase() && !/GMAT/i.test(String(m.serialId || ""))) : [];
+      localStorage.setItem("ipm_mock_history_v1", JSON.stringify(kept));
+    } catch (_) {}
+    window._MBA_T7_SYNCED_ID = null;
+    window._MBA_T7_MODE = "TARGET";
+    if (typeof window.renderCleanHeader === "function") window.renderCleanHeader();
+    if (typeof window.renderStreamlinedTab4 === "function") window.renderStreamlinedTab4();
+  };
+
+  window.syncSpecificMbaMockToTab7 = function (serialId) {
+    window.selectUnifiedTab(7);
+    setTimeout(() => {
+      const hist = JSON.parse(localStorage.getItem("ipm_mock_history_v1") || "[]");
+      const rec = hist.find(m => m.serialId === serialId);
+      if (rec) {
+        const modeKey = resolveActiveGmatMode();
+        const vals = (typeof rec.s1 === "number" && rec.s1 >= 60)
+          ? { s1: rec.s1, s2: rec.s2, s3: rec.s3 }
+          : (() => {
+              const sc = Number(rec.score) >= 205 ? Number(rec.score) : Number(rec.scaled205 || 205);
+              const r = Math.max(0, Math.min(1, (sc - 205) / 600));
+              const s = Math.min(90, Math.max(60, Math.round(60 + r * 30)));
+              return { s1: s, s2: s, s3: Math.max(60, s - 1) };
+            })();
+        window._MBA_T7_STATE[modeKey] = {
+          ...(window._MBA_T7_STATE[modeKey] || {}),
+          s1: Number(vals.s1 || 60),
+          s2: Number(vals.s2 || 60),
+          s3: Number(vals.s3 || 60)
+        };
+        window._MBA_T7_SYNCED_ID = rec.serialId;
+        window._MBA_T7_MODE = "VERIFIED";
+        window._MBA_T7_MSG = "";
+        window.renderStreamlinedTab7();
+      } else if (typeof window.mbaSyncMock === "function") {
+        window.mbaSyncMock();
+      }
+    }, 80);
+  };
+
+  window.downloadMbaMockMarksheetAndScript = function (serialId) {
+    const hist = JSON.parse(localStorage.getItem("ipm_mock_history_v1") || "[]");
+    const rec = hist.find(m => m.serialId === serialId);
+    if (!rec) { alert("Mock record not found in ledger."); return; }
+
+    const candidate = (function () {
+      const titleCase = s => String(s || "").trim().replace(/\b\w/g, c => c.toUpperCase());
+      const badges = Array.from(document.querySelectorAll("header button, header span, header div"));
+      for (const el of badges) {
+        if (el.children.length > 2) continue;
+        const m = (el.textContent || "").trim().match(/^[^\w]*([a-zA-Z][a-zA-Z0-9_ .-]{1,30}?)\s*\|\s*(?:Target|Mocks|Readiness)/i);
+        if (m && m[1] && !/guest/i.test(m[1])) return titleCase(m[1]);
+      }
+      for (const k of ["ipm_user_profile", "goalisb_exam_prep_profile_v1", "goalisb_auth_user", "goalisb_user"]) {
+        try {
+          const u = JSON.parse(localStorage.getItem(k) || "{}");
+          const nm = u.full_name || u.name || u.username;
+          if (nm && !/guest/i.test(nm)) return titleCase(nm);
+        } catch (_) {}
+      }
+      return "Candidate";
+    })();
+
+    const win = window.open("", "_blank", "width=980,height=880");
+    if (!win) { alert("Please allow popups to download the Diagnostic Marksheet & Answer Script PDF."); return; }
+
+    const totalQs = rec.totalQs || 64;
+    const cCnt = Number(rec.correct || 0);
+    const wCnt = Number(rec.wrong || 0);
+    const uCnt = typeof rec.unattempted === "number" ? rec.unattempted : Math.max(0, totalQs - cCnt - wCnt);
+    const displayScore = Number(rec.score) >= 205 ? rec.score : (rec.scaled205 || 205);
+    const secRows = Array.isArray(rec.sectionSummary) && rec.sectionSummary.length
+      ? rec.sectionSummary
+      : [
+          { section: "Quantitative Reasoning (60–90)", qs: 21, correct: 0, wrong: 0, unattempted: 21, marks: rec.s1 || 60, maxMarks: 90 },
+          { section: "Verbal Reasoning (60–90)", qs: 23, correct: 0, wrong: 0, unattempted: 23, marks: rec.s2 || 60, maxMarks: 90 },
+          { section: "Data Insights (60–90)", qs: 20, correct: 0, wrong: 0, unattempted: 20, marks: rec.s3 || 60, maxMarks: 90 }
+        ];
+
+    const items = Array.isArray(rec.breakdown) ? rec.breakdown : [];
+    const questionsHtml = items.length ? items.map((q, idx) => {
+      const unatt = q.isUnattempted || !String(q.userChoice || "").trim();
+      const cls = unatt ? "q-unatt" : (q.isCorrect ? "q-ok" : "q-bad");
+      const status = unatt ? "Unattempted (Penalty Applied)" : (q.isCorrect ? "✓ Correct (+1)" : "✕ Incorrect (0)");
+      return `
+        <div class="q-card ${cls}">
+          <div class="q-head">
+            <div><strong>Question ${q.qNo || (idx + 1)} of ${totalQs} &bull; ${q.sec || "Section"}</strong> <span class="scheme">(${q.scheme || "MCQ 5-Opt"})</span></div>
+            <div class="st">${status}</div>
+          </div>
+          <div class="q-prompt">${q.q}</div>
+          <div class="resp">
+            <div><strong>Your Submitted Response:</strong> ${q.userChoice || "(No response submitted)"}</div>
+            <div style="margin-top:4px;"><strong style="color:#065f46;">Official Answer:</strong> ${q.correctChoice}</div>
+            ${q.rationale ? `<div style="margin-top:4px;color:#334155;"><strong>Solution:</strong> ${q.rationale}</div>` : ""}
+          </div>
+        </div>
+      `;
+    }).join("") : `<div class="q-card"><p>Sectional Scaled Summary: QR = ${rec.s1 || 60}/90 &bull; VR = ${rec.s2 || 60}/90 &bull; DI = ${rec.s3 || 60}/90.</p></div>`;
+
+    const ts = new Date().toISOString().replace(/[-:T]/g, "").slice(0, 14);
+    win.document.open();
+    win.document.write(`<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>GMAT_Focus_Marksheet_${rec.serialId.replace(/#/g, "")}_${candidate.replace(/\s+/g, "_")}_${ts}</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"><\/script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"><\/script>
+  <style>
+    @page { size: A4 portrait; margin: 11mm 13mm; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0f172a; margin: 0; padding: 12px; font-size: 12px; line-height: 1.48; }
+    .top { display: flex; justify-content: space-between; border-bottom: 2px solid #0f172a; padding-bottom: 10px; margin-bottom: 12px; gap: 12px; }
+    .eng { font-size: 10px; font-weight: 800; color: #4f46e5; text-transform: uppercase; letter-spacing: 0.6px; }
+    .ttl { font-size: 19px; font-weight: 900; margin: 2px 0 4px; }
+    .meta { font-size: 11px; color: #334155; }
+    .right { text-align: right; min-width: 220px; }
+    .big { font-size: 20px; font-weight: 900; }
+    .sub { font-size: 10.5px; color: #475569; margin-top: 2px; }
+    .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 12px; }
+    .box { border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 10px; background: #f8fafc; }
+    .lbl { font-size: 9px; font-weight: 800; color: #64748b; text-transform: uppercase; display: block; }
+    .val { font-size: 12px; font-weight: 800; margin-top: 2px; display: block; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 11px; }
+    th { background: #f1f5f9; text-align: left; padding: 6px 9px; border: 1px solid #cbd5e1; font-size: 10px; text-transform: uppercase; }
+    td { padding: 6px 9px; border: 1px solid #cbd5e1; }
+    .q-card { border: 1px solid #cbd5e1; border-radius: 9px; padding: 10px 12px; margin-bottom: 9px; page-break-inside: avoid; }
+    .q-ok { border-left: 4px solid #059669; }
+    .q-bad { border-left: 4px solid #e11d48; }
+    .q-unatt { border-left: 4px solid #94a3b8; }
+    .q-head { display: flex; justify-content: space-between; font-size: 11px; margin-bottom: 6px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; }
+    .scheme { color: #4f46e5; font-weight: 700; }
+    .st { font-weight: 800; }
+    .q-prompt { font-weight: 600; margin-bottom: 7px; }
+    .resp { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 7px; padding: 7px 10px; font-size: 11px; }
+    .katex-mathml { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div>
+      <div class="eng">GOALisB GMAT FOCUS EVALUATION ENGINE</div>
+      <div class="ttl">OFFICIAL GMAT FOCUS DIAGNOSTIC MARKSHEET</div>
+      <div class="meta"><strong>Candidate:</strong> ${candidate} &nbsp;|&nbsp; <strong>Assessment Serial ID:</strong> ${rec.serialId} &nbsp;|&nbsp; <strong>Date:</strong> ${rec.date}</div>
+    </div>
+    <div class="right">
+      <div class="big">SCORE AWARDED: ${displayScore} / 805</div>
+      <div class="sub"><strong>ACCURACY:</strong> ${rec.accuracy}% (${cCnt}C / ${wCnt}W / ${uCnt}U)</div>
+      <div class="sub"><strong>PACE PER Q:</strong> ${rec.pacePerQ || "0.5"}s/Q &nbsp;|&nbsp; <strong>VERDICT:</strong> ${rec.pacingVerdict || "Rushed (High Risk of Operational Slips)"}</div>
+    </div>
+  </div>
+  <div class="grid4">
+    <div class="box"><span class="lbl">Time Allocated</span><span class="val">${rec.timeAllocatedStr || "135m 00s"}</span></div>
+    <div class="box"><span class="lbl">Time Taken</span><span class="val">${rec.timeTakenStr || "0m 30s"}</span></div>
+    <div class="box"><span class="lbl">Blueprint / Scale</span><span class="val">${rec.blueprint}</span></div>
+    <div class="box"><span class="lbl">Attempt Distribution</span><span class="val">${cCnt} Correct &bull; ${wCnt} Wrong &bull; ${uCnt} Unattempted</span></div>
+  </div>
+  <table>
+    <thead><tr><th>Section</th><th>Questions</th><th>Correct / Wrong / Unattempted</th><th>Sectional Scaled Score</th></tr></thead>
+    <tbody>${secRows.map(s => `<tr><td><strong>${s.section}</strong></td><td>${s.qs} Qs</td><td>${s.correct}C / ${s.wrong}W / ${s.unattempted}U</td><td><strong>${s.marks} / ${s.maxMarks}</strong></td></tr>`).join("")}</tbody>
+  </table>
+  <div style="font-size:11px;font-weight:900;text-transform:uppercase;margin-bottom:8px;">Evaluated Answer Script &amp; Official Solutions (${totalQs} Questions)</div>
+  ${questionsHtml}
+  <script>
+    window.onload = function () {
+      if (window.renderMathInElement) renderMathInElement(document.body, { delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }], throwOnError: false });
+      setTimeout(function () { window.print(); }, 400);
+    };
+  <\/script>
+</body>
+</html>`);
+    win.document.close();
+  };
+
+  function launchGmatProctoredRunner(triggerBtn) {
+    const modeKey = resolveActiveGmatMode();
+    let totalQs = modeKey === "DI_CLINIC" ? 20 : (modeKey === "SPRINT_705" ? 30 : 64);
+    let totalMins = modeKey === "DI_CLINIC" ? 45 : (modeKey === "SPRINT_705" ? 60 : 135);
+    const txt = triggerBtn ? triggerBtn.textContent : "";
+    const qm = txt.match(/(\d+)\s*Qs/i);
+    const mm = txt.match(/(\d+)\s*Mins/i);
+    if (qm) totalQs = Number(qm[1]);
+    if (mm) totalMins = Number(mm[1]);
+
+    const paper = buildGmatPaper(modeKey, totalQs, harvestGmatQuestions());
+    const timeAllocatedSec = totalMins * 60;
+    const startedAt = Date.now();
+
+    const stage = document.getElementById("gmat-mock-stage") || document.getElementById("main-workspace");
+    if (!stage) return;
+    let runner = document.getElementById("universalProctoredExamRunner");
+    if (!runner) {
+      runner = document.createElement("div");
+      runner.id = "universalProctoredExamRunner";
+    }
+    stage.insertAdjacentElement("afterend", runner);
+
+    let secsLeft = timeAllocatedSec;
+    if (window._univProctoredTimer) clearInterval(window._univProctoredTimer);
+
+    runner.className = "mt-5 p-6 rounded-2xl bg-slate-900 border-2 border-indigo-500 shadow-2xl space-y-5 text-xs";
+    runner.innerHTML = `
+      <div class="sticky top-2 z-30 p-3.5 rounded-xl bg-slate-950/95 border border-slate-700 flex flex-wrap items-center justify-between gap-3 shadow-lg">
+        <div>
+          <span class="px-2.5 py-0.5 rounded bg-emerald-600 text-white font-extrabold text-[10px] uppercase">ACTIVE PROCTORED GMAT FOCUS SESSION (${paper.length} QUESTIONS)</span>
+          <h3 class="text-base sm:text-lg font-black text-white mt-1">GMAT Focus ${modeKey} Simulation (${paper.length} Qs &bull; ${totalMins} Mins Allocated)</h3>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="univProctoredClock" class="px-3.5 py-1.5 rounded-xl bg-amber-950 border border-amber-500 text-amber-300 font-mono font-black text-sm">${totalMins}:00</span>
+          <button type="button" id="univResetPaperBtn" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold cursor-pointer">&#8634; Reset Paper</button>
+          <button type="button" id="univExitPaperBtn" class="px-3.5 py-1.5 rounded-xl bg-rose-700 hover:bg-rose-600 border border-rose-500 text-white font-extrabold cursor-pointer">&#10005; Exit Without Submission</button>
+          <button type="button" id="univTopSubmitPaperBtn" class="px-4 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 border border-emerald-400 text-white font-extrabold shadow-md cursor-pointer">&#9989; Submit Mock &amp; Sync Tab 7</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <div class="lg:col-span-9 space-y-4">
+          ${paper.map((item, idx) => `
+            <div id="univ_q_card_${idx}" class="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-2.5 scroll-mt-24">
+              <div class="flex flex-wrap justify-between text-[11px] font-bold text-indigo-400">
+                <span>Question ${idx + 1} of ${paper.length} &bull; ${item.scheme}</span>
+                <span>${item.sec}</span>
+              </div>
+              <div class="text-sm font-semibold text-white whitespace-pre-line">${item.q}</div>
+              <div class="grid grid-cols-1 gap-2 pt-1">
+                ${item.opts.map((opt, oIdx) => `
+                  <label class="flex items-center gap-2 p-2.5 rounded-lg border border-slate-800 hover:border-indigo-500 cursor-pointer">
+                    <input type="radio" name="univ_q_${idx}" value="${oIdx}" data-qidx="${idx}" class="univ-q-radio accent-indigo-600">
+                    <span class="text-slate-200"><strong>(${String.fromCharCode(65 + oIdx)})</strong> ${opt.replace(/^[A-E]\)\s*/i, "")}</span>
+                  </label>
+                `).join("")}
+              </div>
+            </div>
+          `).join("")}
+        </div>
+        <div class="lg:col-span-3 sticky top-24 p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="font-extrabold text-white uppercase tracking-wider text-[11px]">Question Palette (${paper.length} Qs)</span>
+            <span id="univAnsweredCounter" class="text-[11px] font-mono font-bold text-emerald-400">0 / ${paper.length}</span>
+          </div>
+          <div class="grid grid-cols-6 gap-1.5 max-h-96 overflow-y-auto pr-1">
+            ${paper.map((_, idx) => `<button type="button" id="univ_pal_${idx}" onclick="document.getElementById('univ_q_card_${idx}').scrollIntoView({behavior:'smooth',block:'start'})" class="py-1.5 rounded-lg bg-slate-800 hover:bg-indigo-600 text-slate-200 font-mono text-[11px] font-bold cursor-pointer">${idx + 1}</button>`).join("")}
+          </div>
+        </div>
+      </div>
+
+      <div class="flex justify-end pt-2">
+        <button type="button" id="univSubmitPaperBtn" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm shadow-lg cursor-pointer">&#9989; Submit Proctored Mock (${paper.length} Qs) &amp; Sync Forecaster</button>
+      </div>
+    `;
+
+    runner.querySelectorAll(".univ-q-radio").forEach(r => {
+      r.addEventListener("change", function () {
+        const pal = document.getElementById(`univ_pal_${this.dataset.qidx}`);
+        if (pal) pal.className = "py-1.5 rounded-lg bg-emerald-600 text-white font-mono text-[11px] font-extrabold cursor-pointer";
+        const cnt = document.getElementById("univAnsweredCounter");
+        if (cnt) cnt.textContent = `${runner.querySelectorAll(".univ-q-radio:checked").length} / ${paper.length}`;
+      });
+    });
+
+    window._univProctoredTimer = setInterval(() => {
+      secsLeft = Math.max(0, secsLeft - 1);
+      const el = document.getElementById("univProctoredClock");
+      if (el) el.textContent = `${String(Math.floor(secsLeft / 60)).padStart(2, "0")}:${String(secsLeft % 60).padStart(2, "0")}`;
+    }, 1000);
+
+    document.getElementById("univResetPaperBtn").onclick = () => {
+      runner.querySelectorAll("input[type='radio']").forEach(r => { r.checked = false; });
+      paper.forEach((_, i) => {
+        const pal = document.getElementById(`univ_pal_${i}`);
+        if (pal) pal.className = "py-1.5 rounded-lg bg-slate-800 hover:bg-indigo-600 text-slate-200 font-mono text-[11px] font-bold cursor-pointer";
+      });
+      const cnt = document.getElementById("univAnsweredCounter");
+      if (cnt) cnt.textContent = `0 / ${paper.length}`;
+      secsLeft = timeAllocatedSec;
+    };
+
+    document.getElementById("univExitPaperBtn").onclick = () => { clearInterval(window._univProctoredTimer); runner.remove(); };
+
+    const handleSubmit = () => {
+      clearInterval(window._univProctoredTimer);
+      const timeTakenSec = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
+      const pacePerQ = (timeTakenSec / paper.length).toFixed(1);
+      const pacingVerdict = Number(pacePerQ) < 15 ? "Rushed (High Risk of Operational Slips)" : "Balanced Exam Pacing";
+
+      let correct = 0, wrong = 0, unattempted = 0;
+      let qrC = 0, qrT = 0, vrC = 0, vrT = 0, diC = 0, diT = 0;
+      const secStats = {};
+
+      const breakdown = paper.map((it, idx) => {
+        const sel = runner.querySelector(`input[name="univ_q_${idx}"]:checked`);
+        const uIdx = sel ? Number(sel.value) : -1;
+        const isUnatt = uIdx < 0;
+        const isRight = uIdx === it.ans;
+        const delta = (!isUnatt && isRight) ? 1 : 0;
+
+        if (it.bucket === "QR") { qrT++; if (isRight) qrC++; }
+        else if (it.bucket === "VR") { vrT++; if (isRight) vrC++; }
+        else { diT++; if (isRight) diC++; }
+
+        if (isUnatt) unattempted++;
+        else if (isRight) correct++;
+        else wrong++;
+
+        if (!secStats[it.sec]) secStats[it.sec] = { section: it.sec, qs: 0, correct: 0, wrong: 0, unattempted: 0, marks: 0, maxMarks: 0 };
+        secStats[it.sec].qs++;
+        secStats[it.sec].maxMarks += 1;
+        secStats[it.sec].marks += delta;
+        if (isUnatt) secStats[it.sec].unattempted++;
+        else if (isRight) secStats[it.sec].correct++;
+        else secStats[it.sec].wrong++;
+
+        return {
+          qNo: idx + 1,
+          sec: it.sec,
+          scheme: it.scheme,
+          q: String(it.q).slice(0, 260),
+          userChoice: uIdx >= 0 ? String(it.opts[uIdx]).slice(0, 140) : "",
+          correctChoice: String(it.opts[it.ans]).slice(0, 140),
+          isCorrect: isRight,
+          isUnattempted: isUnatt,
+          marksDelta: delta,
+          rationale: String(it.rationale || "").slice(0, 220)
+        };
+      });
+
+      const s1 = Math.min(90, Math.max(60, Math.round(60 + (qrC / Math.max(1, qrT)) * 30)));
+      const s2 = Math.min(90, Math.max(60, Math.round(60 + (vrC / Math.max(1, vrT)) * 30)));
+      const s3 = Math.min(90, Math.max(60, Math.round(60 + (diC / Math.max(1, diT)) * 30)));
+      const sum = s1 + s2 + s3;
+      const ratio = Math.max(0, Math.min(1, (sum - 180) / 90));
+      const scaled805 = sum <= 180 ? 205 : Math.min(805, Math.max(205, Math.round((205 + ratio * 600 - 5) / 10) * 10 + 5));
+      const accuracy = Math.round((correct / paper.length) * 100);
+      const serialId = window.buildSystematicSerialId("GMAT", modeKey, false, "");
+
+      let hist = [];
+      try { hist = JSON.parse(localStorage.getItem("ipm_mock_history_v1") || "[]"); } catch (_) { hist = []; }
+      if (!Array.isArray(hist)) hist = [];
+
+      const entry = {
+        serialId,
+        mode: modeKey,
+        modeKey: modeKey,
+        isProctored: true,
+        isSectional: false,
+        blueprint: `Full GMAT Focus ${modeKey} Simulation (${paper.length} Qs)`,
+        score: scaled805,
+        scaled205: scaled805,
+        maxScore: 805,
+        accuracy,
+        s1, s2, s3,
+        totalQs: paper.length,
+        correct,
+        wrong,
+        unattempted,
+        timeAllocatedStr: formatDuration(timeAllocatedSec),
+        timeTakenStr: formatDuration(timeTakenSec),
+        pacePerQ,
+        pacingVerdict,
+        sectionSummary: Object.values(secStats),
+        breakdown,
+        date: new Date().toLocaleDateString("en-GB", { day: "2-digit", month: "short" }),
+        time: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })
+      };
+
+      hist.unshift(entry);
+      try {
+        localStorage.setItem("ipm_mock_history_v1", JSON.stringify(hist));
+      } catch (_) {
+        localStorage.setItem("ipm_mock_history_v1", JSON.stringify(hist.map((it, i) => i === 0 ? it : { ...it, breakdown: [] })));
+      }
+
+      if (typeof window.renderCleanHeader === "function") window.renderCleanHeader();
+      if (typeof window.renderStreamlinedTab4 === "function") window.renderStreamlinedTab4();
+
+      const newStage = document.getElementById("gmat-mock-stage");
+      if (newStage) {
+        const banner = document.createElement("div");
+        banner.className = "mt-4 p-5 rounded-2xl bg-emerald-950/60 border border-emerald-500 flex flex-wrap items-center justify-between gap-3 text-xs";
+        banner.innerHTML = `
+          <div>
+            <div class="font-extrabold uppercase text-emerald-400">Proctored GMAT Focus Mock Saved &bull; ${serialId}</div>
+            <div class="text-xl font-black text-white mt-0.5">Score Awarded: ${scaled805} / 805 (QR ${s1} • VR ${s2} • DI ${s3} &bull; ${accuracy}% Accuracy &bull; ${correct}C / ${wrong}W / ${unattempted}U)</div>
+            <div class="text-slate-300 mt-0.5">Time Allocated: <strong>${entry.timeAllocatedStr}</strong> &bull; Time Taken: <strong>${entry.timeTakenStr}</strong> &bull; Pace: <strong>${pacePerQ}s/Q</strong></div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="window.downloadMbaMockMarksheetAndScript('${serialId}')" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-500 text-white font-extrabold cursor-pointer">&#11015; Marksheet &amp; Script</button>
+            <button type="button" onclick="window.syncSpecificMbaMockToTab7('${serialId}')" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold cursor-pointer">Sync Tab 7 &rarr;</button>
+          </div>
+        `;
+        newStage.insertAdjacentElement("afterend", banner);
+      }
+    };
+
+    document.getElementById("univSubmitPaperBtn").onclick = handleSubmit;
+    document.getElementById("univTopSubmitPaperBtn").onclick = handleSubmit;
+    runner.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  document.addEventListener("click", function (ev) {
+    const btn = ev.target && ev.target.closest("button");
+    if (btn && /Start Proctored Mock/i.test(btn.textContent || "")) {
+      ev.preventDefault();
+      ev.stopImmediatePropagation();
+      launchGmatProctoredRunner(btn);
+    }
+  }, true);
 })();
