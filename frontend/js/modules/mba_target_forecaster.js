@@ -1295,6 +1295,10 @@
             { bucket: "DI", label: "Data Insights (DS, MSR & TPA • 45 Mins)", count: Math.max(1, totalQs - 44), scheme: "MCQ 5-Opt (+1 / 0)" }
           ];
 
+    const orderPref = String(window._GMAT_SECTION_ORDER || "QR-VR-DI").split("-");
+    if (modeKey === "STANDARD" && orderPref.length === 3) {
+      plan.sort((a, b) => orderPref.indexOf(a.bucket) - orderPref.indexOf(b.bucket));
+    }
     const buckets = { QR: [], VR: [], DI: [] };
     pool.forEach(it => { if (buckets[it.bucket]) buckets[it.bucket].push(it); });
     const cursors = { QR: 0, VR: 0, DI: 0 };
@@ -1406,7 +1410,9 @@
           { section: "Data Insights (60–90)", qs: 20, correct: 0, wrong: 0, unattempted: 20, marks: rec.s3 || 60, maxMarks: 90 }
         ];
 
-    const items = Array.isArray(rec.breakdown) ? rec.breakdown : [];
+    const isProPdf = typeof window.isGmatProLearner === "function" && window.isGmatProLearner();
+    const rawItems = Array.isArray(rec.breakdown) ? rec.breakdown : [];
+    const items = isProPdf ? rawItems : rawItems.slice(0, 5);
     const questionsHtml = items.length ? items.map((q, idx) => {
       const unatt = q.isUnattempted || !String(q.userChoice || "").trim();
       const cls = unatt ? "q-unatt" : (q.isCorrect ? "q-ok" : "q-bad");
@@ -1503,6 +1509,16 @@
   };
 
   function launchGmatProctoredRunner(triggerBtn) {
+    if (typeof window.isGmatProLearner === "function" && !window.isGmatProLearner()) {
+      try {
+        const h = JSON.parse(localStorage.getItem("ipm_mock_history_v1") || "[]");
+        const completed = Array.isArray(h) ? h.filter(x => x && x.isProctored && Number(x.score || 0) >= 205) : [];
+        if (completed.length >= 1) {
+          window.openGmatProModal("Free Explorer includes 1 diagnostic full mock. Upgrade to Go Pro Learner for unlimited adaptive GMAT mocks.");
+          return;
+        }
+      } catch (_) {}
+    }
     const modeKey = resolveActiveGmatMode();
     let totalQs = modeKey === "DI_CLINIC" ? 20 : (modeKey === "SPRINT_705" ? 30 : 64);
     let totalMins = modeKey === "DI_CLINIC" ? 45 : (modeKey === "SPRINT_705" ? 60 : 135);
