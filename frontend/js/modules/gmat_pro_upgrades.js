@@ -42,12 +42,12 @@
   };
 
   window.syncGmatProHeaderBadge = function () {
-    const isPro = window.isGmatProLearner();
+    const isPro = window.isGmatProLearner(); const isDual = localStorage.getItem("goalisb_pro_global_bundle_v1") === "PRO";
     document.querySelectorAll("header button").forEach(btn => {
       const txt = (btn.textContent || "").trim();
       if (txt.includes("Go Pro Learner") || txt.includes("Pro Learner Active")) {
         if (isPro) {
-          btn.innerHTML = "&#128081; Pro Learner Active";
+          const isDual = localStorage.getItem("goalisb_pro_global_bundle_v1") === "PRO"; btn.innerHTML = isDual ? "&#127758; Dual Pass Active" : "&#128081; Pro Learner Active";
           btn.style.background = "#10b981";
           btn.style.color = "#ffffff";
         } else {
@@ -70,7 +70,7 @@
       document.body.appendChild(modal);
     }
     const cur = window._GMAT_PAY_CURRENCY;
-    const isPro = window.isGmatProLearner();
+    const isPro = window.isGmatProLearner(); const isDual = localStorage.getItem("goalisb_pro_global_bundle_v1") === "PRO";
     const singlePrice = cur === "USD" ? "$79" : "&#8377;6,499";
     const dualPrice = cur === "USD" ? "$149" : "&#8377;9,999";
 
@@ -156,7 +156,7 @@
             </div>
             <button type="button" onclick="window.activateGmatProPlan('Global Grad Dual Pass (' + '${cur}' + ')', true)"
               style="width:100%;padding:10px;border-radius:10px;background:#10b981;color:#ffffff;border:none;font-weight:900;cursor:pointer;">
-              Unlock Dual Pass (${dualPrice})
+              ${isDual ? "&#10003; Dual Pass Active" : "Unlock Dual Pass (" + dualPrice + ")"}
             </button>
           </div>
         </div>
@@ -258,7 +258,7 @@
     const keys = ["7","8","9","/","4","5","6","*","1","2","3","-","C","0","=","+"];
     box.innerHTML = `
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-family:sans-serif;">
-        <span style="font-size:10px;font-weight:800;color:#a5b4fc;text-transform:uppercase;">GMAC DI Calculator</span>
+        <span style="font-size:10px;font-weight:800;color:#a5b4fc;text-transform:uppercase;">DI Calculator</span>
         <button type="button" onclick="window.toggleGmatDiCalculator(true)" style="background:none;border:none;color:#94a3b8;font-weight:800;cursor:pointer;">&times;</button>
       </div>
       <div id="gmat-calc-screen" style="background:#020617;border:1px solid #334155;border-radius:8px;padding:8px 10px;text-align:right;font-size:16px;font-weight:800;color:#34d399;margin-bottom:8px;overflow:hidden;">0</div>
@@ -359,6 +359,22 @@
       t7Res.insertBefore(card, t7Res.children[1] || null);
     }
   };
+
+  
+  window.syncGmatEntitlementFromServer = async function () {
+    try {
+      const u = JSON.parse(localStorage.getItem("ipm_user_profile") || "{}");
+      if (!u.email) return;
+      const r = await fetch("/api/entitlements/status?email=" + encodeURIComponent(u.email));
+      const d = await r.json();
+      if (d && d.ok && d.plan === "PRO") {
+        localStorage.setItem("goalisb_pro_plan_gmat_v1", "PRO");
+        if (d.dual_pass) localStorage.setItem("goalisb_pro_global_bundle_v1", "PRO");
+        window.syncGmatProHeaderBadge();
+      }
+    } catch (_) {}
+  };
+  window.addEventListener("DOMContentLoaded", () => setTimeout(window.syncGmatEntitlementFromServer, 250));
 
   setInterval(window.enhanceGmatViewsWithProControls, 400);
 })();

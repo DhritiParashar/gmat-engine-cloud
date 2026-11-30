@@ -1,3 +1,16 @@
+_GOALISB_ENV_LOADED = True
+try:
+    import os as _os, pathlib as _pl
+    for _ep in []:
+        if _pl.Path(_ep).exists():
+            for _ln in _pl.Path(_ep).read_text(encoding='utf-8', errors='ignore').splitlines():
+                _ln = _ln.strip()
+                if _ln and not _ln.startswith('#') and '=' in _ln:
+                    _k, _v = _ln.split('=', 1)
+                    _os.environ.setdefault(_k.strip(), _v.strip().strip('"').strip("'"))
+except Exception:
+    pass
+
 import os
 import json
 import math

@@ -1,3 +1,31 @@
+# --- GOALISB ENV & SQLITE DDL COMPATIBILITY ---
+try:
+    import os as _os, pathlib as _pl, re as _re
+    for _ep in []:
+        if _pl.Path(_ep).exists():
+            for _ln in _pl.Path(_ep).read_text(encoding="utf-8", errors="ignore").splitlines():
+                _ln = _ln.strip()
+                if _ln and not _ln.startswith("#") and "=" in _ln:
+                    _k, _v = _ln.split("=", 1)
+                    _os.environ.setdefault(_k.strip(), _v.strip().strip('"').strip("'"))
+    from sqlalchemy import event as _sa_event
+    from sqlalchemy.engine import Engine as _SaEngine
+    @_sa_event.listens_for(_SaEngine, "before_cursor_execute", retval=True)
+    def _goalisb_sqlite_ddl_compat(conn, cursor, statement, parameters, context, executemany):
+        if conn.dialect.name == "sqlite":
+            _m = _re.search(r"ALTER\s+TABLE\s+[`\"\[]?(\w+)[`\"\]]?\s+ADD\s+COLUMN\s+(?:IF\s+NOT\s+EXISTS\s+)?[`\"\[]?(\w+)[`\"\]]?", statement, flags=_re.IGNORECASE)
+            if _m:
+                _tbl, _col = _m.group(1), _m.group(2)
+                cursor.execute(f"PRAGMA table_info({_tbl})")
+                _existing = {row[1].lower() for row in cursor.fetchall()}
+                if _col.lower() in _existing:
+                    return "SELECT 1", parameters
+                statement = _re.sub(r"ADD\s+COLUMN\s+IF\s+NOT\s+EXISTS", "ADD COLUMN", statement, flags=_re.IGNORECASE)
+        return statement, parameters
+except Exception:
+    pass
+# ----------------------------------------------
+
 import os as _os_env
 _raw_db = (_os_env.getenv("DATABASE_URL") or "").strip().strip("'").strip('"')
 if _raw_db.startswith("psql "):

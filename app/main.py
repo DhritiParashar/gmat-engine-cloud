@@ -2082,3 +2082,47 @@ async def api_resend_otp(request: Request):
     if not cid:
         return {"ok": False, "error": "Missing challenge_id. Please submit Step 1 first."}
     return resend_otp_challenge(int(str(cid).strip()), purpose)
+
+
+@app.get("/api/entitlements/status")
+async def api_entitlement_status(email: str = ""):
+    from sqlalchemy import text
+    from app.db_engine import engine
+    em = (email or "").strip().lower()
+    if not em:
+        return {"ok": False, "plan": "FREE", "dual_pass": False}
+    with engine.begin() as conn:
+        for ddl in ["ALTER TABLE ipm_users ADD COLUMN IF NOT EXISTS plan_tier VARCHAR(30) DEFAULT 'FREE'", "ALTER TABLE ipm_users ADD COLUMN IF NOT EXISTS voucher_code VARCHAR(60) DEFAULT ''"]:
+            try: conn.execute(text(ddl))
+            except Exception: pass
+        row = conn.execute(text("SELECT COALESCE(plan_tier,'FREE'), COALESCE(voucher_code,'') FROM ipm_users WHERE LOWER(email)=:e"), {"e": em}).fetchone()
+    if not row:
+        return {"ok": True, "plan": "FREE", "dual_pass": False}
+    t, v = str(row[0] or "FREE").upper(), str(row[1] or "").upper()
+    dual = t in ("PRO_DUAL_GRAD", "DUAL_PASS") or "DUAL" in v or v in ("BETA-7DAY-PASS", "PRO-GRAD-2026")
+    return {"ok": True, "plan": "PRO" if (dual or t.startswith("PRO")) else "FREE", "dual_pass": dual}
+
+@app.post("/api/entitlements/activate")
+async def api_entitlement_activate(request: Request):
+    from sqlalchemy import text
+    from app.db_engine import engine
+    body = await request.json()
+    em = str(body.get("email") or "").strip().lower()
+    dual = bool(body.get("dual_pass", False))
+    lbl = str(body.get("label") or ("PRO_DUAL_GRAD" if dual else "PRO"))[:55]
+    pt = "PRO_DUAL_GRAD" if dual else "PRO"
+    if em:
+        with engine.begin() as conn:
+            for ddl in ["ALTER TABLE ipm_users ADD COLUMN IF NOT EXISTS plan_tier VARCHAR(30) DEFAULT 'FREE'", "ALTER TABLE ipm_users ADD COLUMN IF NOT EXISTS voucher_code VARCHAR(60) DEFAULT ''"]:
+                try: conn.execute(text(ddl))
+                except Exception: pass
+            conn.execute(text("UPDATE ipm_users SET plan_tier=:p, voucher_code=:v WHERE LOWER(email)=:e"), {"p": pt, "v": lbl, "e": em})
+    return {"ok": True, "plan": pt, "dual_pass": dual}
+
+
+@app.middleware("http")
+async def _no_cache_js_middleware(request, call_next):
+    resp = await call_next(request)
+    if request.url.path.startswith("/js/"):
+        resp.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
+    return resp

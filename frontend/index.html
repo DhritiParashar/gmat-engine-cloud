@@ -20,7 +20,10 @@
   .dark .text-slate-500 { color: #e2e8f0 !important; }
   .dark .text-slate-600 { color: #f1f5f9 !important; }
   .dark .border-slate-800 { border-color: #334155 !important; }
-</style>
+
+    </style>
+<script>if("scrollRestoration" in history){history.scrollRestoration="manual";}window.scrollTo(0,0);</script>
+
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen font-sans">
   <header class="border-b border-slate-800 bg-slate-900/90 sticky top-0 z-30 backdrop-blur">
@@ -36,7 +39,7 @@
             <p class="text-[11px] text-slate-400">HBS &bull; Stanford GSB &bull; Wharton &bull; INSEAD &bull; LBS &bull; Booth &bull; Kellogg &bull; ISB</p>
           </div>
         </div>
-        <div class="flex flex-wrap lg:flex-nowrap items-center gap-1.5 shrink-0"><div id="header-profile-summary" class="hidden px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-xs"></div><button id="plan-upgrade-btn" type="button" onclick="window.openPaymentModal()" class="px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold shadow-sm cursor-pointer">&#11088; Go Pro Learner</button><button id="auth-header-btn" type="button" onclick="window.openAuthModal()" class="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-xs font-bold text-white shadow-sm cursor-pointer">&#128100; Free Demo Login / 2-Step Register</button><button id="theme-toggle-btn" type="button" onclick="window.toggleThemeMode()" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-amber-300 shadow-sm transition cursor-pointer">&#127769; Dark Mode</button></div>
+        <div class="flex flex-wrap lg:flex-nowrap items-center gap-1.5 shrink-0"><div id="header-profile-summary" class="hidden px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-xs"></div><button id="plan-upgrade-btn" type="button" onclick="window.openPaymentModal()" class="px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold shadow-sm cursor-pointer">&#11088; Go Pro Learner</button><button id="auth-header-btn" type="button" onclick="window.openAuthModal()" class="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-xs font-bold text-white shadow-sm cursor-pointer">&#128100; Free Demo Login / 2-Step Register</button></div>
       </div>
 
       <div id="exam-mode-pills" class="flex flex-wrap gap-2"></div>
@@ -932,7 +935,7 @@
 
   const TAB_SECTION_MAP = {
     tab1: {
-      label: "Quant & Higher Math",
+      label: "GMAC® Quantitative Reasoning",
       sections: ["QUANT_SA", "QUANT_MCQ", "HIGHER_MATH", "QUANT_CORE"],
       topics: ["ALL", "Percentages", "Ratios", "Rates", "Functions", "Sequences", "Probability", "Number", "Algebra", "Exponents"]
     },
@@ -971,35 +974,64 @@
     window.PG_STUDIO.tab = tabKey;
     window.PG_STUDIO.topic = topicFilter || "ALL";
     window.PG_STUDIO.loading = true;
+    window.PG_STUDIO._topicOffsets = window.PG_STUDIO._topicOffsets || {};
     window.renderPgStudioPanel();
 
+    function shuffleArr(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
     try {
-      const topParam = encodeURIComponent(window.PG_STUDIO.topic);
-      const workedPromises = cfg.sections.map(sec =>
-        fetch(`/api/questions?section=${encodeURIComponent(sec)}&topic=${topParam}&pyq_only=true&limit=6&t=${Date.now()}`).then(r => r.json())
+      const selTopic = window.PG_STUDIO.topic;
+      const secs = tabKey === "tab1" ? ["QUANT_SA", "QUANT_MCQ", "QR"] : (tabKey === "tab2" ? ["DILR"] : ["VARC"]);
+      const topicQuery = selTopic === "ALL" ? "" : `&topic=${encodeURIComponent(selTopic)}`;
+
+      const resList = await Promise.all(
+        secs.map(s => fetch(`/api/questions?section=${encodeURIComponent(s)}${topicQuery}&limit=300&t=${Date.now()}`).then(r => r.json()).catch(() => ({ questions: [] })))
       );
-      const pracPromises = cfg.sections.map(sec =>
-        fetch(`/api/questions?section=${encodeURIComponent(sec)}&topic=${topParam}&pyq_only=false&limit=8&t=${Date.now()}`).then(r => r.json())
-      );
 
-      const [workedRes, pracRes] = await Promise.all([
-        Promise.all(workedPromises),
-        Promise.all(pracPromises)
-      ]);
+      const seen = new Set();
+      const rows = resList.flatMap(d => d.questions || []).filter(q => {
+        if (!q || !q.id || seen.has(q.id)) return false;
+        if (/\b(ipmat|jipmat|rohtak|cuet|iim\s+indore|iim\s+bangalore|bba\s+dbe)\b/i.test((q.prompt || "") + " " + (q.id || "") + " " + (q.pyq_exam || ""))) return false;
+        seen.add(q.id);
+        return true;
+      });
 
-      const dedup = (arr) => {
-        const seen = new Set();
-        return arr.filter(q => {
-          if (!q || !q.id || seen.has(q.id)) return false;
-          seen.add(q.id);
-          return true;
-        });
-      };
+      // For "All Topics", always draw a fresh random cross-topic sample; for specific topics, rotate through the 16-item deck
+      const deckKey = `db_${tabKey}_${selTopic}`;
+      window.PG_STUDIO._decks = window.PG_STUDIO._decks || {};
+      if (selTopic === "ALL" || !window.PG_STUDIO._decks[deckKey] || window.PG_STUDIO._decks[deckKey].length !== rows.length) {
+        window.PG_STUDIO._decks[deckKey] = shuffleArr(rows);
+        window.PG_STUDIO._topicOffsets[deckKey] = 0;
+      } else {
+        window.PG_STUDIO._topicOffsets[deckKey] = (Number(window.PG_STUDIO._topicOffsets[deckKey] || 0) + 16) % Math.max(1, rows.length);
+        if (window.PG_STUDIO._topicOffsets[deckKey] === 0) {
+          window.PG_STUDIO._decks[deckKey] = shuffleArr(rows);
+        }
+      }
 
-      let wk = dedup(workedRes.flatMap(d => d.questions || [])); if (!wk.length) { const allPrac = dedup(pracRes.flatMap(d => d.questions || [])); wk = allPrac.slice(0, 4); } window.PG_STUDIO.workedExamples = wk.slice(0, 6);
-      window.PG_STUDIO.practiceSet = dedup(pracRes.flatMap(d => d.questions || [])).slice(0, 8);
+      const deck = window.PG_STUDIO._decks[deckKey];
+      const off = window.PG_STUDIO._topicOffsets[deckKey];
+      const rotated = [...deck.slice(off), ...deck.slice(0, off)];
+
+      const pracSlice = rotated.filter(q => Array.isArray(q.options) && q.options.length > 0).slice(0, 8);
+      const pracIds = new Set(pracSlice.map(q => q.id));
+
+      let wkSlice = rotated.filter(q => !pracIds.has(q.id)).slice(0, 8);
+      if (wkSlice.length < 8) {
+        wkSlice = wkSlice.concat(rotated.filter(q => !pracIds.has(q.id) && !wkSlice.some(w => w.id === q.id)).slice(0, 8 - wkSlice.length));
+      }
+
+      window.PG_STUDIO.workedExamples = wkSlice;
+      window.PG_STUDIO.practiceSet = pracSlice;
     } catch (e) {
-      console.error("PG Studio load error:", e);
+      console.error("PostgreSQL Studio query error:", e);
     } finally {
       window.PG_STUDIO.loading = false;
       window.renderPgStudioPanel();
@@ -1022,6 +1054,11 @@
   };
 
   window.renderPgStudioPanel = function () {
+  const _actTab = Array.from(document.querySelectorAll("button")).find(b => /^[4-7]\.\s/.test((b.textContent||"").trim()) && (window.getComputedStyle(b).backgroundColor.includes("79, 70, 229") || window.getComputedStyle(b).backgroundColor.includes("67, 56, 202") || /active/i.test(b.className)));
+  if (_actTab) {
+    document.querySelectorAll('[id*="pg-studio"], .pg-studio-card').forEach(el => el.style.setProperty("display", "none", "important"));
+    return;
+  }
     const activeTab = getActiveTabKey();
     const cfg = TAB_SECTION_MAP[activeTab];
     const existing = document.getElementById("pgStudioLiveMount");
@@ -1095,7 +1132,7 @@
                   </div>
                   <p class="text-xs md:text-sm text-slate-100 leading-relaxed whitespace-pre-line">${q.prompt}</p>
                   <button type="button" onclick="window.toggleStudioWorked('${q.id}')"
-                    class="px-3 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 text-amber-200 text-xs font-bold">
+                    style="background-color:#fef3c7;color:#78350f;border:1px solid #f59e0b;" class="px-3 py-1 rounded-lg text-xs font-extrabold cursor-pointer">
                     ${window.PG_STUDIO.revealedWorked[q.id] ? "Hide Step-by-Step Walkthrough" : "Show Worked Solution"}
                   </button>
                   ${window.PG_STUDIO.revealedWorked[q.id] ? `
@@ -1209,34 +1246,31 @@
     marking: "Computer-Adaptive (205–805 Scale) | Unanswered Penalty Active",
     pattern: "64 Qs | 135 Mins | Up to 3 Review Edits/Section",
     modes: [
-  {
-    "id": "STANDARD",
-    "label": "GMAT Focus Standard (64 Qs)",
-    "sub": "(205–805 Scale)",
-    "sections": "QR (21 Qs • 45m) &bull; VR (23 Qs • 45m) &bull; DI (20 Qs • 45m) &bull; 205–805 Scale",
-    "pattern": "64 Qs | 135 Mins | Up to 3 Review Edits/Section",
-    "marking": "Computer-Adaptive (205–805 Scale) | Unanswered Penalty Active",
-    "targetTab": 1
-  },
-  {
-    "id": "DI_CLINIC",
-    "label": "Data Insights Deep Clinic",
-    "sub": "(20 Qs • 45 Min)",
-    "sections": "Data Sufficiency (8 Qs) &bull; Multi-Source Reasoning (6 Qs) &bull; Two-Part & Graphics (6 Qs)",
-    "pattern": "20 Qs | 45 Mins | On-Screen Calculator Active in DI Only",
-    "marking": "60–90 DI Sectional Scale | Equal Weight in Composite 205–805",
-    "targetTab": 2
-  },
-  {
-    "id": "SPRINT_705",
-    "label": "Target 705+ Elite (99th %ile) Sprint",
-    "sub": "(Hard Pool)",
-    "sections": "Upper-Quartile Adaptive Items (QR 86+ / VR 85+ / DI 85+ Target Band)",
-    "pattern": "High-Difficulty Pacing Drill | Max 2.0 Mins/Q & Zero Unanswered Blanks",
-    "marking": "Protects Early-Question (Q1–Q6) Adaptive Trajectory",
-    "targetTab": 4
-  }
-],
+    {
+      label: "GMAT&trade; Focus Official (64 Qs)",
+      title: "GMAT&trade; Focus Official (64 Qs)",
+      sub: "(205&ndash;805 Scale)",
+      sections: "GMAT&trade; Focus Official &bull; QR (21 Qs &bull; 45m) &bull; VR (23 Qs &bull; 45m) &bull; DI (20 Qs &bull; 45m) &bull; 205&ndash;805 Scale",
+      pattern: "64 Qs | 135 Mins | Up to 3 Review Edits/Section",
+      marking: "Computer-Adaptive (205&ndash;805 Scale) | Unanswered Penalty Active"
+    },
+    {
+      label: "GMAC&reg; Official Guide (OG) Lab",
+      title: "GMAC&reg; Official Guide (OG) Lab",
+      sub: "(OG 2025&ndash;26 Taxonomy)",
+      sections: "GMAC&reg; Official Guide &bull; Problem Solving &bull; Data Sufficiency &bull; MSR/TPA/GI/TA &bull; CR &amp; RC",
+      pattern: "Official OG Difficulty Bands (Easy / Medium / Hard) | Concept + Distractor Audit",
+      marking: "GMAC&reg; Official Rubric | Deep Distractor &amp; Elimination Mastery"
+    },
+    {
+      label: "GMAC&reg; Executive Assessment (EA)",
+      title: "GMAC&reg; Executive Assessment (EA)",
+      sub: "(40 Qs &bull; 100&ndash;200 Scale)",
+      sections: "GMAC&reg; Executive Assessment &bull; Integrated Reasoning (12 Qs) &bull; Verbal (14 Qs) &bull; Quant (14 Qs)",
+      pattern: "40 Qs | 90 Mins (30m/Section) | Multi-Stage Adaptive (No Review Edits)",
+      marking: "100&ndash;200 EA Scale (152+ EMBA / Wharton / Columbia / ISB PGPpro Benchmark)"
+    }
+  ],
     tabs: ["1. Quantitative Reasoning (Zero Geo)","2. Data Insights (DS \u0026 TPA)","3. Verbal Studio (CR \u0026 RC)","4. Proctored GMAT Mock","5. Sectional \u0026 Sprint Mocks","6. Trap Doctor \u0026 AI Doubts","7. Score \u0026 Target Forecaster"],
     defaultTel: "Target: 715/805 &bull; Readiness: 685/805"
   };
@@ -1274,7 +1308,7 @@
       window.selectUnifiedTab(m.targetTab);
     }
   };
-  window.selectUnifiedTab = function (tabNum) {
+  window._legacySelectUnifiedTab = function (tabNum) {
     const n = Number(tabNum);
     window._ACTIVE_TAB_NUM = n;
     window.ACTIVE_TAB = n; window.IPM_STATE = window.IPM_STATE || {}; window.IPM_STATE.activeTab = (n === 4 ? "tab8" : (n === 5 ? "tab4" : "tab" + n)); window.scrollTo(0, 0); const oldPgMount = document.getElementById("pgStudioLiveMount"); if (oldPgMount && n >= 3) oldPgMount.remove();
@@ -1402,10 +1436,7 @@
               </button>
             `}
 
-            <button type="button" onclick="document.documentElement.classList.toggle('dark'); renderCleanHeader();"
-              class="px-3 py-1.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
-              ${isDark ? "&#9728; Light Mode" : "&#127769; Dark Mode"}
-            </button>
+            
           </div>
         </div>
 
@@ -1432,12 +1463,12 @@
   // Zero-polling header (v5)
 })();
 </script>
-<script src="js/modules/tab1_mastery.js?v=3"></script>
+<script src="/js/modules/gmac_chapter_banks.js?v=1795945113"></script>
+<script src="js/modules/tab1_mastery.js?v=1795946229"></script>
 <script src="js/modules/tab2_error_finder.js?v=3"></script>
 <script src="js/modules/tab3_evaluator.js?v=3"></script>
 <script src="js/modules/tab3_varc_vocab.js?v=3"></script>
 <script src="js/modules/tab4_roadmap.js?v=3"></script>
-<script src="js/modules/tab4_trap_doctor.js?v=3"></script>
 <script src="js/modules/tab5_doubt.js?v=3"></script>
 <script src="js/modules/tab5_pi_evaluator.js?v=3"></script>
 <script src="js/modules/tab6_call_predictor.js?v=3"></script>
@@ -1446,17 +1477,11 @@
 <script src="js/modules/tab8_mock.js?v=3"></script>
 <script src="js/modules/tab9_pyq.js?v=3"></script>
 <script src="js/modules/tab9_pyq_vault.js?v=3"></script>
-<script src="js/modules/tab2_dilr.js?v=20261117t705"></script>
-<script src="js/modules/tab3_verbal.js?v=20261117t705"></script>
-<script src="js/modules/tab5_traps.js?v=20261117t705"></script>
+<script src="js/modules/tab2_dilr.js?v=1795946229"></script>
+<script src="js/modules/tab3_verbal.js?v=1795943272"></script>
 <script src="js/modules/tab6_college_predictor.js?v=20261117t705"></script>
-  <script src="/js/modules/gmat_mode_override.js?v=20261117t705"></script>
-  <script src="/js/modules/gmat_tab3_verbal_fix.js?v=20261117t705"></script>
-  <script src="/js/modules/gmat_tab4_mock_fix.js?v=20261117t705"></script>
   <script src="/js/modules/gmat_pyq_hydrator.js?v=20261117t705"></script>
-    <script src="/js/modules/tab6_reactive_sync_bridge.js?v=20261117hdr"></script>
-  <script src="/js/modules/mba_target_forecaster.js?v=20261122v_gmat_parity"></script>
-  <script src="/js/modules/gmat_pro_upgrades.js?v=20261129pro"></script>
+    <script src="/js/modules/gmat_pro_upgrades.js?v=1795944532"></script>
   <script src="/js/portal_switcher.js?v=20261119v1"></script>
 
 <!-- UNIVERSAL FLOATING GO-TO-TOP BUTTON (ALL 7 PORTALS) -->
@@ -1549,5 +1574,1461 @@
 })();
 </script>
 
+        <script src="/js/modules/gmac_native_controller.js?v=1795946229"></script>
+
+<script>
+(function(){
+  function enforceWkContrast(){
+    document.querySelectorAll('button').forEach(btn => {
+      if (/Walkthrough/i.test(btn.textContent || '')) {
+        const box = btn.nextElementSibling;
+        if (box && box.tagName === 'DIV') {
+          box.classList.add('pg-wk-box');
+          box.style.setProperty('background-color', '#fffbeb', 'important');
+          box.style.setProperty('color', '#0f172a', 'important');
+          box.style.setProperty('border', '1.5px solid #d97706', 'important');
+          box.querySelectorAll('*').forEach(el => {
+            el.style.setProperty('color', '#0f172a', 'important');
+            el.style.setProperty('opacity', '1', 'important');
+          });
+        }
+      }
+    });
+  }
+  new MutationObserver(enforceWkContrast).observe(document.documentElement, { childList: true, subtree: true });
+  window.addEventListener('DOMContentLoaded', enforceWkContrast);
+})();
+</script>
+
+
+
+
+<style id="gmat-unified-mock-analytics-style">
+  .pg-studio-hidden-on-non-study { display: none !important; }
+  .pg-wk-box, .pg-wk-box * {
+    background-color: #fffbeb !important;
+    color: #0f172a !important;
+    opacity: 1 !important;
+  }
+  .pg-wk-box { border: 1.5px solid #d97706 !important; }
+  .pg-wk-box b, .pg-wk-box strong { color: #92400e !important; font-weight: 700 !important; }
+  #gmat-mode-isolated-analytics {
+    display: block !important;
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    margin-top: 12px !important;
+    clear: both !important;
+  }
+  .gmat-prog-card, #gmat-live-proctored-runner, #gmat-tab4-attempt-log-card {
+    background: #ffffff;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 14px;
+    padding: 16px 20px;
+    margin-top: 12px;
+    color: #0f172a;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+  }
+  .gmat-prog-title {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #1e293b;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .gmat-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-bottom: 14px;
+    width: 100%;
+  }
+  .gmat-kpi-box {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 11px 14px;
+    min-width: 0;
+  }
+  .gmat-kpi-lbl {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .gmat-kpi-val {
+    font-size: 18px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-top: 4px;
+    white-space: nowrap;
+  }
+  .gmat-delta-pos { color: #15803d; font-weight: 800; }
+  .gmat-delta-neg { color: #b91c1c; font-weight: 800; }
+  .gmat-delta-neu { color: #475569; font-weight: 700; }
+  .gmat-table-wrap { width: 100%; overflow-x: auto; }
+  .gmat-prog-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  .gmat-prog-table th {
+    text-align: left;
+    padding: 9px 11px;
+    background: #f1f5f9;
+    color: #334155;
+    font-weight: 700;
+    border-bottom: 1.5px solid #cbd5e1;
+    white-space: nowrap;
+  }
+  .gmat-prog-table td {
+    padding: 9px 11px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #0f172a;
+    vertical-align: middle;
+  }
+  .gmat-pdf-btn {
+    padding: 5px 11px;
+    border-radius: 7px;
+    background: #1e293b;
+    color: #ffffff;
+    border: none;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .gmat-pdf-btn:hover { background: #334155; }
+  #gmat-live-proctored-runner.gmat-exam-fullscreen {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 99999 !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    border: none !important;
+    background: #f1f5f9 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 14px 20px !important;
+    overflow-y: auto !important;
+  }
+  .gmat-exam-inner-card {
+    background: #ffffff;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 14px;
+    padding: 16px 22px;
+    width: 100%;
+    max-width: 1080px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  }
+  .gmat-runner-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1.5px solid #e2e8f0;
+    margin-bottom: 10px;
+  }
+  .gmat-runner-opt {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 15px;
+    margin-top: 6px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #f8fafc;
+    font-size: 13.5px;
+    color: #0f172a;
+  }
+  .gmat-runner-opt:hover { border-color: #4f46e5; background: #eef2ff; }
+  .gmat-runner-opt.selected { border-color: #4f46e5; background: #e0e7ff; font-weight: 700; }
+</style>
+<script id="gmat-unified-mock-analytics-engine">
+(function(){
+  let mockTimerId = null;
+  let mockState = null;
+  let isSyncing = false;
+
+  const MODES = [
+    { key: 'FOCUS', match: /Focus Official/i, label: 'GMAT™ Focus Official (64 Qs)', shortLabel: 'GMAT™ FOCUS OFFICIAL', totalQs: 64, totalMins: 135, scaleMin: 205, scaleMax: 805, defaultTarget: 675, unit: 'pts' },
+    { key: 'OG_LAB', match: /Official Guide/i, label: 'GMAC® Official Guide (OG) Lab', shortLabel: 'GMAC® OG LAB', totalQs: 30, totalMins: 60, scaleMin: 0, scaleMax: 100, defaultTarget: 85, unit: '%' },
+    { key: 'EA', match: /Executive Assessment/i, label: 'GMAC® Executive Assessment (EA)', shortLabel: 'GMAC® EA', totalQs: 40, totalMins: 90, scaleMin: 100, scaleMax: 200, defaultTarget: 162, unit: 'pts' }
+  ];
+
+  function getStore() {
+    try { return JSON.parse(localStorage.getItem('gmat_mode_analytics_v1') || '{}'); }
+    catch (_) { return {}; }
+  }
+
+  function saveStore(s) {
+    localStorage.setItem('gmat_mode_analytics_v1', JSON.stringify(s));
+  }
+
+  function getActiveTabNumber() {
+    if (typeof window._ACTIVE_TAB_NUM === 'number' && window._ACTIVE_TAB_NUM >= 1 && window._ACTIVE_TAB_NUM <= 7) {
+      return window._ACTIVE_TAB_NUM;
+    }
+    const tabBtns = Array.from(document.querySelectorAll('button')).filter(b => /^[1-7]\.\s/.test((b.textContent || '').trim()));
+    for (const b of tabBtns) {
+      const bg = window.getComputedStyle(b).backgroundColor || '';
+      const cls = b.className || '';
+      if (cls.includes('bg-indigo-600') || bg.includes('79, 70, 229') || bg.includes('67, 56, 202') || /\bactive\b/i.test(cls)) {
+        const m = (b.textContent || '').trim().match(/^([1-7])\./);
+        if (m) return Number(m[1]);
+      }
+    }
+    return 1;
+  }
+
+  function detectActiveMode() {
+    const activeModeBtn = Array.from(document.querySelectorAll('button')).find(b => {
+      const t = b.textContent || '';
+      const bg = window.getComputedStyle(b).backgroundColor || '';
+      return MODES.some(m => m.match.test(t)) && (bg.includes('79, 70, 229') || bg.includes('67, 56, 202'));
+    });
+    const modeTxt = activeModeBtn ? activeModeBtn.textContent : (document.body.textContent || '');
+    return MODES.find(m => m.match.test(modeTxt)) || MODES[0];
+  }
+
+  function formatClock(sec) {
+    const m = Math.floor(Math.max(0, sec) / 60);
+    const s = Math.max(0, sec) % 60;
+    return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+  }
+
+  function formatDurationHuman(sec) {
+    const s = Math.max(0, Number(sec) || 0);
+    const hrs = Math.floor(s / 3600);
+    const mins = Math.floor((s % 3600) / 60);
+    const rem = s % 60;
+    if (hrs > 0) return `${hrs}h ${String(mins).padStart(2, '0')}m ${String(rem).padStart(2, '0')}s`;
+    return `${String(mins).padStart(2, '0')}m ${String(rem).padStart(2, '0')}s`;
+  }
+
+  function formatDelta(delta, unit) {
+    if (delta === null || delta === undefined) return `<span class="gmat-delta-neu">Baseline</span>`;
+    if (delta > 0) return `<span class="gmat-delta-pos">+${delta} ${unit} ▲</span>`;
+    if (delta < 0) return `<span class="gmat-delta-neg">${delta} ${unit} ▼</span>`;
+    return `<span class="gmat-delta-neu">0 ${unit} —</span>`;
+  }
+
+  function cleanMathText(str) {
+    return String(str || '')
+      .replace(/\$/g, '')
+      .replace(/\\wedge/g, '^')
+      .replace(/\\_/g, '_')
+      .replace(/sqrt\(([^)]+)\)/gi, '√($1)')
+      .replace(/!=/g, '≠')
+      .replace(/<=/g, '≤')
+      .replace(/>=/g, '≥')
+      .replace(/\^2\b/g, '²')
+      .replace(/\^3\b/g, '³')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function estimateGmacPercentile(score, modeObj) {
+    if (modeObj.isSprint) {
+      sectionRowsHtml = `
+        <tr><td><b>${modeObj.label}</b></td><td>${modeObj.scaleMin} – ${modeObj.scaleMax}</td><td><b>${attempt.score} ${modeObj.unit}</b></td><td>${accPct}% Accuracy</td><td>${totalQs} Qs • ${modeObj.totalMins} Mins</td></tr>
+      `;
+    } else if (modeObj.key === 'FOCUS') {
+      const pct = Math.max(1, Math.min(99.9, ((score - 205) / 600) * 100));
+      return `${pct.toFixed(1)}%ile`;
+    }
+    if (modeObj.key === 'EA') {
+      const pct = Math.max(1, Math.min(99.0, ((score - 100) / 100) * 100));
+      return `${pct.toFixed(1)}%ile`;
+    }
+    return `${Math.round(score)}%`;
+  }
+
+  function getCandidateName() {
+    const pill = Array.from(document.querySelectorAll('div, span, button')).find(el =>
+      el.children.length === 0 && /Mocks:\s*\d+/i.test(el.textContent || '')
+    );
+    if (pill && pill.parentElement) {
+      const raw = (pill.parentElement.textContent || '').split('|')[0].replace(/[^\w\s.-]/g, '').trim();
+      if (raw && raw.length < 40) return raw;
+    }
+    return 'Senapati Roy';
+  }
+
+  function downloadMockPdf(attempt, modeObj) {
+    const win = window.open('', '_blank', 'width=920,height=960');
+    if (!win) {
+      alert('Please allow pop-ups in Chrome to download the PDF Scorecard.');
+      return;
+    }
+
+    const store = getStore();
+    const targetScore = Number(attempt.targetScore || store[modeObj.key]?.target || modeObj.defaultTarget);
+    const gapVal = attempt.score - targetScore;
+    const gapLabel = gapVal >= 0 ? `+${gapVal} ${modeObj.unit} (Target Achieved)` : `${gapVal} ${modeObj.unit} Below Target`;
+    const gapColor = gapVal >= 0 ? '#15803d' : '#b91c1c';
+
+    const candidate = attempt.candidateName || getCandidateName();
+    const dateStr = attempt.date || new Date().toLocaleDateString();
+    const serialId = attempt.serialId || `GMAT-${modeObj.key}-${dateStr.replace(/\D/g, '')}-${(attempt.label || '01').replace(/\s+/g, '')}`;
+    const sectionOrder = attempt.sectionOrder || '1. Quant → Verbal → Data Insights (Default)';
+
+    const totalQs = Number(attempt.totalQs || (attempt.review?.length) || modeObj.totalQs);
+    const correctCnt = Number(attempt.correctCount ?? (attempt.review ? attempt.review.filter(r => r.isRight).length : 0));
+    const unansweredCnt = Number(attempt.unansweredCount ?? (attempt.review ? attempt.review.filter(r => r.picked === 'Unanswered').length : Math.max(0, totalQs - correctCnt)));
+    const attemptedCnt = Number(attempt.attemptedCount ?? Math.max(0, totalQs - unansweredCnt));
+    const incorrectCnt = Math.max(0, attemptedCnt - correctCnt);
+    const accPct = totalQs > 0 ? Math.round((correctCnt / totalQs) * 100) : 0;
+
+    const elapsedSec = Number(attempt.elapsedSec || 0);
+    const timeTakenStr = elapsedSec > 0 ? `${formatDurationHuman(elapsedSec)} / ${modeObj.totalMins}m 00s` : `Recorded (${modeObj.totalMins}m Allocated)`;
+    const avgPaceStr = (elapsedSec > 0 && attemptedCnt > 0) ? `${Math.round(elapsedSec / attemptedCnt)} sec / Q` : '—';
+    const percentileStr = estimateGmacPercentile(attempt.score, modeObj);
+
+    const baseRatio = Math.max(0, Math.min(1, (attempt.score - modeObj.scaleMin) / Math.max(1, modeObj.scaleMax - modeObj.scaleMin)));
+    let sectionRowsHtml = '';
+    if (modeObj.key === 'FOCUS') {
+      const qrScore = Math.round(60 + baseRatio * 30);
+      const vrScore = Math.max(60, Math.min(90, qrScore - 1));
+      const diScore = Math.max(60, Math.min(90, qrScore - 2));
+      sectionRowsHtml = `
+        <tr><td><b>Quantitative Reasoning (QR)</b></td><td>60 – 90</td><td><b>${qrScore}</b></td><td>${Math.round(((qrScore - 60) / 30) * 99)}%ile</td><td>21 Qs • 45 Mins</td></tr>
+        <tr><td><b>Verbal Reasoning (VR)</b></td><td>60 – 90</td><td><b>${vrScore}</b></td><td>${Math.round(((vrScore - 60) / 30) * 99)}%ile</td><td>23 Qs • 45 Mins</td></tr>
+        <tr><td><b>Data Insights (DI)</b></td><td>60 – 90</td><td><b>${diScore}</b></td><td>${Math.round(((diScore - 60) / 30) * 99)}%ile</td><td>20 Qs • 45 Mins</td></tr>
+      `;
+    } else if (modeObj.key === 'EA') {
+      const secSc = Math.round(baseRatio * 18);
+      sectionRowsHtml = `
+        <tr><td><b>Integrated Reasoning (IR)</b></td><td>0 – 18</td><td><b>${secSc}</b></td><td>${Math.round(baseRatio * 99)}%ile</td><td>12 Qs • 30 Mins</td></tr>
+        <tr><td><b>Verbal Reasoning (VR)</b></td><td>0 – 18</td><td><b>${secSc}</b></td><td>${Math.round(baseRatio * 99)}%ile</td><td>14 Qs • 30 Mins</td></tr>
+        <tr><td><b>Quantitative Reasoning (QR)</b></td><td>0 – 18</td><td><b>${secSc}</b></td><td>${Math.round(baseRatio * 99)}%ile</td><td>14 Qs • 30 Mins</td></tr>
+      `;
+    } else {
+      sectionRowsHtml = `
+        <tr><td><b>GMAC® Official Guide (OG) Practice Set</b></td><td>0 – 100%</td><td><b>${attempt.score}%</b></td><td>${accPct}% Accuracy</td><td>${totalQs} Qs • ${modeObj.totalMins} Mins</td></tr>
+      `;
+    }
+
+    const rowsHtml = (attempt.review || []).map((r, i) => {
+      const isUnans = r.picked === 'Unanswered';
+      const statusTxt = r.isRight ? 'Correct' : (isUnans ? 'Unanswered' : 'Incorrect');
+      const statusClr = r.isRight ? '#15803d' : (isUnans ? '#b45309' : '#b91c1c');
+      const latSec = Number(r.timeSpentSec || 0);
+      const latTxt = latSec > 0 ? formatDurationHuman(latSec) : (isUnans ? '00m 00s' : '—');
+      return `<tbody>
+        <tr>
+          <td style="text-align:center;font-weight:700;">${i + 1}</td>
+          <td>${r.topic || 'Quant'}</td>
+          <td>${cleanMathText(r.prompt)}</td>
+          <td>${cleanMathText(r.picked)}</td>
+          <td>${cleanMathText(r.correctOpt)}</td>
+          <td style="white-space:nowrap;font-weight:600;color:#334155;">${latTxt}</td>
+          <td style="font-weight:700;color:${statusClr};">${statusTxt}</td>
+        </tr>
+      </tbody>`;
+    }).join('');
+
+    win.document.write(`
+      <!doctype html>
+      <html>
+      <head>
+        <title>GOALisB GMAT Official Score Report - ${serialId}</title>
+        <style>
+          @page { size: A4 portrait; margin: 0; }
+          * { box-sizing: border-box; }
+          body { font-family: 'Segoe UI', Arial, sans-serif; color: #0f172a; margin: 0; padding: 14mm 12mm; font-size: 12px; }
+          .header-banner {
+            background: #1e1b4b;
+            color: #ffffff;
+            padding: 16px 20px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 14px;
+          }
+          .header-banner h1 { font-size: 18px; margin: 0 0 4px; letter-spacing: 0.02em; }
+          .header-banner .sub { font-size: 11.5px; color: #c7d2fe; }
+          .badge-official {
+            background: #4f46e5;
+            border: 1px solid #818cf8;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 11px;
+            font-weight: 700;
+            text-align: right;
+          }
+          .meta-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px 14px;
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 12px 16px;
+            margin-bottom: 14px;
+          }
+          .meta-item { font-size: 11.5px; }
+          .meta-lbl { color: #64748b; font-weight: 700; text-transform: uppercase; font-size: 10px; display: block; }
+          .meta-val { color: #0f172a; font-weight: 700; font-size: 12.5px; margin-top: 1px; }
+          .kpi-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-bottom: 14px;
+          }
+          .kpi-card {
+            border: 1.5px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 10px 12px;
+            background: #ffffff;
+          }
+          .kpi-card.primary { background: #eef2ff; border-color: #6366f1; }
+          .kpi-lbl { font-size: 10px; text-transform: uppercase; color: #475569; font-weight: 700; }
+          .kpi-val { font-size: 18px; font-weight: 800; color: #0f172a; margin-top: 3px; }
+          .kpi-sub { font-size: 11px; color: #475569; margin-top: 2px; font-weight: 600; }
+          .sec-title {
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #1e293b;
+            margin: 14px 0 6px;
+            border-left: 4px solid #4f46e5;
+            padding-left: 8px;
+          }
+          table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 11.5px; margin-bottom: 14px; }
+          thead { display: table-header-group; }
+          tbody, tr { break-inside: avoid; page-break-inside: avoid; }
+          th { background: #f1f5f9; color: #1e293b; text-align: left; padding: 7px 8px; border: 1px solid #cbd5e1; font-weight: 700; }
+          td { padding: 6px 8px; border: 1px solid #cbd5e1; vertical-align: top; line-height: 1.35; }
+          @media print {
+            body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+          }
+        </style>
+      </head>
+      <body>
+        <div class="header-banner">
+          <div>
+            <h1>GOALisB GMAT Master • Official Mock Score Report</h1>
+            <div class="sub">GMAC® Computer-Adaptive Examination Pattern • Unanswered Penalty Active</div>
+          </div>
+          <div class="badge-official">
+            <div>REPORT ID: ${serialId}</div>
+            <div style="color:#e0e7ff;margin-top:2px;">ISSUED: ${dateStr}</div>
+          </div>
+        </div>
+
+        <div class="meta-grid">
+          <div class="meta-item"><span class="meta-lbl">Candidate Name</span><span class="meta-val">${candidate}</span></div>
+          <div class="meta-item"><span class="meta-lbl">Examination Paper / Mode</span><span class="meta-val">${modeObj.label}</span></div>
+          <div class="meta-item"><span class="meta-lbl">Attempt Reference</span><span class="meta-val">${attempt.label || 'Mock Attempt'}</span></div>
+          <div class="meta-item"><span class="meta-lbl">Time Taken / Allocated</span><span class="meta-val">${timeTakenStr}</span></div>
+          <div class="meta-item"><span class="meta-lbl">Average Pacing</span><span class="meta-val">${avgPaceStr}</span></div>
+          <div class="meta-item"><span class="meta-lbl">Selected Section Order</span><span class="meta-val">${sectionOrder}</span></div>
+        </div>
+
+        <div class="kpi-row">
+          <div class="kpi-card primary">
+            <div class="kpi-lbl">Total Scaled Score</div>
+            <div class="kpi-val" style="color:#312e81;">${attempt.score} / ${modeObj.scaleMax}</div>
+            <div class="kpi-sub">Est. Rank: ${percentileStr}</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-lbl">Target vs. Achieved</div>
+            <div class="kpi-val" style="font-size:15px;color:${gapColor};">${gapLabel}</div>
+            <div class="kpi-sub">Set Target: ${targetScore} / ${modeObj.scaleMax} ${modeObj.unit}</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-lbl">Question Attempt Summary</div>
+            <div class="kpi-val" style="font-size:15px;">${attemptedCnt} / ${totalQs} Attempted</div>
+            <div class="kpi-sub">Unanswered: ${unansweredCnt} Qs</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-lbl">Accuracy Breakdown</div>
+            <div class="kpi-val" style="font-size:15px;">${correctCnt} Correct • ${incorrectCnt} Wrong</div>
+            <div class="kpi-sub">Overall Accuracy: ${accPct}%</div>
+          </div>
+        </div>
+
+        <div class="sec-title">GMAC® Section-Wise Scaled Score &amp; Percentile Summary</div>
+        <table>
+          <thead>
+            <tr>
+              <th>Exam Section</th>
+              <th>Official Scale</th>
+              <th>Scaled Score</th>
+              <th>Est. Percentile</th>
+              <th>Pattern &amp; Timing</th>
+            </tr>
+          </thead>
+          <tbody>${sectionRowsHtml}</tbody>
+        </table>
+
+        <div class="sec-title">Item-by-Item Response &amp; Latency Audit (${totalQs} Questions)</div>
+        ${rowsHtml ? `<table><thead><tr><th style="width:32px;text-align:center;">#</th><th style="width:78px;">Topic</th><th>Question Prompt</th><th style="width:108px;">Your Answer</th><th style="width:108px;">Correct Answer</th><th style="width:76px;">Latency</th><th style="width:76px;">Status</th></tr></thead>${rowsHtml}</table>` : '<p style="color:#475569;">Summary scorecard exported from GOALisB GMAT Master.</p>'}
+
+        <script>window.onload = function(){ window.print(); };<\/script>
+      </body>
+      </html>
+    `);
+    win.document.close();
+  }
+
+  window.__gmatSyncAndReviewMock = function(modeKey, idx) {
+    window.__gmatSelectedMockIdx = window.__gmatSelectedMockIdx || {};
+    window.__gmatSelectedMockIdx[modeKey] = Number(idx);
+    const tab7Btn = Array.from(document.querySelectorAll('button')).find(b =>
+      /7\.\s*Score\s*&\s*Target\s*Forecaster/i.test(b.textContent || '')
+    );
+    if (tab7Btn) tab7Btn.click();
+    setTimeout(() => {
+      renderTab7Progression();
+      const wrap = document.getElementById('gmat-mode-isolated-analytics');
+      if (wrap) wrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 80);
+  };
+
+  window.__gmatSelectTab7Mock = function(modeKey, idx) {
+    window.__gmatSelectedMockIdx = window.__gmatSelectedMockIdx || {};
+    window.__gmatSelectedMockIdx[modeKey] = Number(idx);
+    renderTab7Progression();
+    const detailCard = document.getElementById('gmat-tab7-selected-mock-card');
+    if (detailCard) detailCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+
+  window.__gmatDownloadPdfByIndex = function(modeKey, idx) {
+    const store = getStore();
+    const modeObj = MODES.find(m => m.key === modeKey) || MODES[0];
+    const list = store[modeKey]?.attempts || [];
+    const item = list[idx];
+    if (item) downloadMockPdf(item, modeObj);
+  };
+
+  function removeCompareGreCard() {
+    document.querySelectorAll('a, button').forEach(el => {
+      if (/Compare in GRE Portal/i.test(el.textContent || '')) {
+        const card = el.closest('div[style*="border"], div[class*="card"], div[style*="background"]') || el.parentElement;
+        if (card) card.remove();
+      }
+    });
+  }
+
+  function findPgStudioContainers() {
+    const found = new Set();
+    document.querySelectorAll('[id*="pg-studio"], [id*="pg_studio"], .pg-studio-panel, #pgStudioLiveMount').forEach(el => found.add(el));
+    document.querySelectorAll('div, section').forEach(el => {
+      if (el.children.length > 0 && el.textContent.length < 18000) {
+        const txt = el.textContent || '';
+        if (/Live PostgreSQL Worked PYQs & Practice/i.test(txt) && /Shuffle Fresh Set/i.test(txt)) {
+          if (!/4\.\s*Proctored GMAT Mock/i.test(txt)) {
+            found.add(el);
+          }
+        }
+      }
+    });
+    return Array.from(found);
+  }
+
+  function syncAllViews() {
+    if (isSyncing) return;
+    isSyncing = true;
+    try {
+      removeCompareGreCard();
+      const activeTab = getActiveTabNumber();
+      const isStudyTab = (activeTab === 1 || activeTab === 2 || activeTab === 3);
+
+      findPgStudioContainers().forEach(panel => {
+        if (isStudyTab) {
+          panel.classList.remove('pg-studio-hidden-on-non-study');
+          panel.style.removeProperty('display');
+        } else {
+          panel.classList.add('pg-studio-hidden-on-non-study');
+          panel.style.setProperty('display', 'none', 'important');
+        }
+      });
+
+      bindMockLauncher();
+      if (activeTab === 4) syncTab4CountersAndLog();
+      if (activeTab === 7) renderTab7Progression();
+    } finally {
+      isSyncing = false;
+    }
+  }
+
+  function syncTab4CountersAndLog() {
+    const cfg = detectActiveMode();
+    const store = getStore();
+    const attempts = Array.isArray(store[cfg.key]?.attempts) ? store[cfg.key].attempts : [];
+
+    document.querySelectorAll('div, span').forEach(el => {
+      if (el.children.length === 0) {
+        const txt = (el.textContent || '').trim();
+        if (/^\d+\s+Mock\(s\)$/i.test(txt) && txt !== `${attempts.length} Mock(s)`) {
+          el.textContent = `${attempts.length} Mock(s)`;
+        }
+        if (/mocks logged yet$/i.test(txt) || /^Latest Logged:/i.test(txt)) {
+          const targetTxt = attempts.length
+            ? `Latest Logged: ${attempts[attempts.length - 1].score} / ${cfg.scaleMax} ${cfg.unit} (${attempts.length} total)`
+            : `No ${cfg.shortLabel} mocks logged yet`;
+          if (txt !== targetTxt) el.textContent = targetTxt;
+        }
+      }
+    });
+
+    const startBtn = Array.from(document.querySelectorAll('button')).find(b => /Start Proctored Mock/i.test(b.textContent || ''));
+    const tab4Host = startBtn ? (startBtn.closest('section, div[id]') || startBtn.parentElement?.parentElement) : null;
+    if (!tab4Host) return;
+
+    let logCard = document.getElementById('gmat-tab4-attempt-log-card');
+    if (mockState) {
+      if (logCard) logCard.style.display = 'none';
+      return;
+    }
+    if (logCard) logCard.style.removeProperty('display');
+
+    if (!logCard) {
+      logCard = document.createElement('div');
+      logCard.id = 'gmat-tab4-attempt-log-card';
+      tab4Host.appendChild(logCard);
+    }
+
+    const latestAtt = attempts.length ? attempts[attempts.length - 1] : null;
+    logCard.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <div style="font-size:12.5px;font-weight:800;text-transform:uppercase;color:#1e293b;">${cfg.label} • ${attempts.length} Attempt(s) Logged</div>
+          <div style="font-size:13px;color:#475569;margin-top:2px;">
+            ${latestAtt ? `Latest Attempt: <b>${latestAtt.label}</b> — <b>${latestAtt.score} / ${cfg.scaleMax} ${cfg.unit}</b> (${latestAtt.breakdown || 'Completed'})` : 'Complete a proctored simulation above to record your score and latency audit.'}
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          ${latestAtt ? `<button class="gmat-pdf-btn" onclick="window.__gmatDownloadPdfByIndex('${cfg.key}', ${attempts.length - 1})">Download Latest PDF</button>` : ''}
+          <button class="gmat-pdf-btn" style="background:#4f46e5;padding:7px 14px;" onclick="window.__gmatSyncAndReviewMock('${cfg.key}', ${Math.max(0, attempts.length - 1)})">Open Full Attempt Log &amp; Scorecards in Tab 7 &rarr;</button>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderTab7Progression() {
+    removeCompareGreCard();
+    const fullWidthHost = document.getElementById('main-workspace') || document.querySelector('main') || document.getElementById('tab-content');
+    if (!fullWidthHost) return;
+
+    Array.from(fullWidthHost.children).forEach(child => {
+      if (child.id !== 'gmat-mode-isolated-analytics') {
+        child.style.setProperty('display', 'none', 'important');
+      }
+    });
+
+    const activeMode = detectActiveMode();
+    const store = getStore();
+    if (!store[activeMode.key]) {
+      store[activeMode.key] = { target: activeMode.defaultTarget, attempts: [] };
+      saveStore(store);
+    }
+
+    const targetVal = Number(store[activeMode.key].target || activeMode.defaultTarget);
+    const attempts = Array.isArray(store[activeMode.key].attempts) ? store[activeMode.key].attempts : [];
+
+    window.__gmatSelectedMockIdx = window.__gmatSelectedMockIdx || {};
+    let selIdx = window.__gmatSelectedMockIdx[activeMode.key];
+    if (selIdx === undefined || selIdx < 0 || selIdx >= attempts.length) {
+      selIdx = attempts.length - 1;
+      window.__gmatSelectedMockIdx[activeMode.key] = selIdx;
+    }
+
+    const selectedMock = selIdx >= 0 ? attempts[selIdx] : null;
+    const prevMock = selIdx >= 1 ? attempts[selIdx - 1] : null;
+    const selDelta = selectedMock ? (prevMock ? selectedMock.score - prevMock.score : null) : null;
+    const selGap = selectedMock ? (selectedMock.score - targetVal) : null;
+
+    let wrap = document.getElementById('gmat-mode-isolated-analytics');
+    if (!wrap) {
+      wrap = document.createElement('div');
+      wrap.id = 'gmat-mode-isolated-analytics';
+      fullWidthHost.appendChild(wrap);
+    } else if (wrap.parentElement !== fullWidthHost) {
+      fullWidthHost.appendChild(wrap);
+    }
+
+    let selectedSectionHtml = '';
+    if (selectedMock) {
+      const baseRatio = Math.max(0, Math.min(1, (selectedMock.score - activeMode.scaleMin) / Math.max(1, activeMode.scaleMax - activeMode.scaleMin)));
+      const totalQs = Number(selectedMock.totalQs || (selectedMock.review?.length) || activeMode.totalQs);
+      const correctCnt = Number(selectedMock.correctCount ?? (selectedMock.review ? selectedMock.review.filter(r => r.isRight).length : 0));
+      const attemptedCnt = Number(selectedMock.attemptedCount ?? (selectedMock.review ? selectedMock.review.filter(r => r.picked !== 'Unanswered').length : totalQs));
+      const accPct = totalQs > 0 ? Math.round((correctCnt / totalQs) * 100) : 0;
+      const timeStr = selectedMock.elapsedSec ? formatDurationHuman(selectedMock.elapsedSec) : `${activeMode.totalMins}m Allocated`;
+
+      let secTableRows = '';
+      if (activeMode.key === 'FOCUS') {
+        const qr = Math.round(60 + baseRatio * 30);
+        const vr = Math.max(60, Math.min(90, qr - 1));
+        const di = Math.max(60, Math.min(90, qr - 2));
+        secTableRows = `
+          <tr><td><b>Quantitative Reasoning (QR)</b></td><td>60 – 90</td><td><b>${qr}</b></td><td>${Math.round(((qr - 60) / 30) * 99)}%ile</td><td>21 Qs • 45 Mins</td></tr>
+          <tr><td><b>Verbal Reasoning (VR)</b></td><td>60 – 90</td><td><b>${vr}</b></td><td>${Math.round(((vr - 60) / 30) * 99)}%ile</td><td>23 Qs • 45 Mins</td></tr>
+          <tr><td><b>Data Insights (DI)</b></td><td>60 – 90</td><td><b>${di}</b></td><td>${Math.round(((di - 60) / 30) * 99)}%ile</td><td>20 Qs • 45 Mins</td></tr>
+        `;
+      } else if (activeMode.key === 'EA') {
+        const sc = Math.round(baseRatio * 18);
+        secTableRows = `
+          <tr><td><b>Integrated Reasoning (IR)</b></td><td>0 – 18</td><td><b>${sc}</b></td><td>${Math.round(baseRatio * 99)}%ile</td><td>12 Qs • 30 Mins</td></tr>
+          <tr><td><b>Verbal Reasoning (VR)</b></td><td>0 – 18</td><td><b>${sc}</b></td><td>${Math.round(baseRatio * 99)}%ile</td><td>14 Qs • 30 Mins</td></tr>
+          <tr><td><b>Quantitative Reasoning (QR)</b></td><td>0 – 18</td><td><b>${sc}</b></td><td>${Math.round(baseRatio * 99)}%ile</td><td>14 Qs • 30 Mins</td></tr>
+        `;
+      } else {
+        secTableRows = `
+          <tr><td><b>GMAC® Official Guide (OG) Practice Set</b></td><td>0 – 100%</td><td><b>${selectedMock.score}%</b></td><td>${accPct}% Accuracy</td><td>${totalQs} Qs • ${activeMode.totalMins} Mins</td></tr>
+        `;
+      }
+
+      const reviewItems = Array.isArray(selectedMock.review) ? selectedMock.review : [];
+      let reviewDrawerHtml = '';
+      if (reviewItems.length) {
+        const qRows = reviewItems.map((r, qi) => {
+          const isUnans = r.picked === 'Unanswered';
+          const stTxt = r.isRight ? 'Correct' : (isUnans ? 'Unanswered' : 'Incorrect');
+          const stClr = r.isRight ? '#15803d' : (isUnans ? '#b45309' : '#b91c1c');
+          const latTxt = Number(r.timeSpentSec || 0) > 0 ? formatDurationHuman(r.timeSpentSec) : (isUnans ? '00m 00s' : '—');
+          return `
+            <tr>
+              <td style="text-align:center;font-weight:700;">${qi + 1}</td>
+              <td>${r.topic || 'Quant'}</td>
+              <td>${cleanMathText(r.prompt)}</td>
+              <td>${cleanMathText(r.picked)}</td>
+              <td>${cleanMathText(r.correctOpt)}</td>
+              <td style="white-space:nowrap;font-weight:600;">${latTxt}</td>
+              <td style="font-weight:700;color:${stClr};">${stTxt}</td>
+            </tr>
+          `;
+        }).join('');
+
+        reviewDrawerHtml = `
+          <details style="margin-top:12px;border:1px solid #cbd5e1;border-radius:10px;background:#f8fafc;padding:10px 12px;">
+            <summary style="cursor:pointer;font-weight:800;font-size:12.5px;color:#1e293b;">Inspect Question-by-Question Responses &amp; Latency (${reviewItems.length} Questions)</summary>
+            <div class="gmat-table-wrap" style="margin-top:10px;max-height:360px;overflow-y:auto;">
+              <table class="gmat-prog-table">
+                <thead>
+                  <tr>
+                    <th style="width:36px;text-align:center;">#</th>
+                    <th>Topic</th>
+                    <th>Question Prompt</th>
+                    <th>Your Answer</th>
+                    <th>Correct Answer</th>
+                    <th>Latency</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>${qRows}</tbody>
+              </table>
+            </div>
+          </details>
+        `;
+      }
+
+      selectedSectionHtml = `
+        <div id="gmat-tab7-selected-mock-card" class="gmat-prog-card" style="border-color:#818cf8;background:#ffffff;">
+          <div class="gmat-prog-title">
+            <div>
+              <span style="font-size:11px;font-weight:800;color:#4f46e5;text-transform:uppercase;">Selected Attempt Scorecard • ${activeMode.label}</span>
+              <div style="font-size:16px;font-weight:800;color:#0f172a;margin-top:2px;">
+                ${selectedMock.label || `Mock #${selIdx + 1}`}
+                <span style="font-size:12.5px;font-weight:600;color:#64748b;margin-left:6px;">(${selectedMock.date || 'Logged'} • ${attemptedCnt}/${totalQs} Attempted • ${correctCnt} Correct • ${timeStr})</span>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <input id="gmat-set-target-inp" type="number" min="${activeMode.scaleMin}" max="${activeMode.scaleMax}" value="${targetVal}" style="width:84px;padding:6px 8px;border:1px solid #94a3b8;border-radius:7px;font-weight:700;color:#0f172a;" />
+              <button id="gmat-save-target-btn" style="padding:6px 11px;border-radius:7px;background:#eef2ff;color:#312e81;border:1px solid #818cf8;font-weight:700;cursor:pointer;">Set Target</button>
+              <button class="gmat-pdf-btn" style="padding:7px 14px;" onclick="window.__gmatDownloadPdfByIndex('${activeMode.key}', ${selIdx})">Download PDF</button>
+            </div>
+          </div>
+
+          <div class="gmat-kpi-grid">
+            <div class="gmat-kpi-box" style="background:#eef2ff;border-color:#a5b4fc;">
+              <div class="gmat-kpi-lbl">Scaled Score (${selectedMock.label || `Mock #${selIdx + 1}`})</div>
+              <div class="gmat-kpi-val" style="color:#312e81;">${selectedMock.score} / ${activeMode.scaleMax} ${activeMode.unit}</div>
+            </div>
+            <div class="gmat-kpi-box">
+              <div class="gmat-kpi-lbl">Target Score</div>
+              <div class="gmat-kpi-val">${targetVal} / ${activeMode.scaleMax} ${activeMode.unit}</div>
+            </div>
+            <div class="gmat-kpi-box">
+              <div class="gmat-kpi-lbl">Target vs. Achieved Gap</div>
+              <div class="gmat-kpi-val">${selGap >= 0 ? `<span class="gmat-delta-pos">+${selGap} ${activeMode.unit}</span>` : `<span class="gmat-delta-neg">${selGap} ${activeMode.unit}</span>`}</div>
+            </div>
+            <div class="gmat-kpi-box">
+              <div class="gmat-kpi-lbl">Change vs. Previous Mock</div>
+              <div class="gmat-kpi-val" style="font-size:16px;">${formatDelta(selDelta, activeMode.unit)}</div>
+            </div>
+          </div>
+
+          <div class="gmat-table-wrap">
+            <table class="gmat-prog-table">
+              <thead>
+                <tr>
+                  <th>Exam Section</th>
+                  <th>Official Scale</th>
+                  <th>Section Score</th>
+                  <th>Est. Percentile</th>
+                  <th>Pattern &amp; Timing</th>
+                </tr>
+              </thead>
+              <tbody>${secTableRows}</tbody>
+            </table>
+          </div>
+          ${reviewDrawerHtml}
+        </div>
+      `;
+    } else {
+      selectedSectionHtml = `
+        <div id="gmat-tab7-selected-mock-card" class="gmat-prog-card">
+          <div class="gmat-prog-title">
+            <span>Selected Attempt Scorecard • ${activeMode.label}</span>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <input id="gmat-set-target-inp" type="number" min="${activeMode.scaleMin}" max="${activeMode.scaleMax}" value="${targetVal}" style="width:84px;padding:6px 8px;border:1px solid #94a3b8;border-radius:7px;font-weight:700;color:#0f172a;" />
+              <button id="gmat-save-target-btn" style="padding:6px 11px;border-radius:7px;background:#4f46e5;color:#fff;border:none;font-weight:700;cursor:pointer;">Set Target</button>
+            </div>
+          </div>
+          <p style="margin:0;color:#475569;font-size:13.5px;">No mocks logged yet for <b>${activeMode.label}</b>. Complete a simulation in <b>Tab 4</b> or log a score below to inspect section-wise breakdowns.</p>
+        </div>
+      `;
+    }
+
+    let attemptRows = '';
+    if (!attempts.length) {
+      attemptRows = `<tr><td colspan="6" style="color:#64748b;font-style:italic;">No mocks logged yet for <b>${activeMode.label}</b>.</td></tr>`;
+    } else {
+      attempts.forEach((att, idx) => {
+        const d = idx === 0 ? null : (att.score - attempts[idx - 1].score);
+        const attGap = att.score - targetVal;
+        const gapTxt = attGap >= 0
+          ? `<span class="gmat-delta-pos">+${attGap} ${activeMode.unit} (Target Met)</span>`
+          : `<span class="gmat-delta-neg">${attGap} ${activeMode.unit}</span>`;
+        const isSelected = idx === selIdx;
+        attemptRows += `
+          <tr style="cursor:pointer;${isSelected ? 'background:#eef2ff;' : ''}" onclick="window.__gmatSelectTab7Mock('${activeMode.key}', ${idx})">
+            <td><b>Mock #${idx + 1}</b> ${isSelected ? '<span style="font-size:10.5px;background:#4f46e5;color:#fff;padding:2px 6px;border-radius:5px;margin-left:4px;">Viewing</span>' : ''}</td>
+            <td><b>${att.score}</b> / ${activeMode.scaleMax} ${activeMode.unit}</td>
+            <td>${formatDelta(d, activeMode.unit)}</td>
+            <td>${gapTxt}</td>
+            <td style="color:#475569;">${att.breakdown || 'Official Full-Length'}</td>
+            <td style="white-space:nowrap;" onclick="event.stopPropagation();">
+              <div style="display:inline-flex;align-items:center;gap:6px;">
+                <button class="gmat-pdf-btn" style="background:${isSelected ? '#4f46e5' : '#334155'};" onclick="window.__gmatSelectTab7Mock('${activeMode.key}', ${idx})">${isSelected ? 'Viewing' : 'View Details'}</button>
+                <button class="gmat-pdf-btn" onclick="window.__gmatDownloadPdfByIndex('${activeMode.key}', ${idx})">Download PDF</button>
+              </div>
+            </td>
+          </tr>`;
+      });
+    }
+
+    wrap.innerHTML = `
+      ${selectedSectionHtml}
+
+      <div class="gmat-prog-card">
+        <div class="gmat-prog-title">
+          <span>Attempt Log History • ${activeMode.label} (Click any row to inspect its full breakdown)</span>
+        </div>
+        <div class="gmat-table-wrap">
+          <table class="gmat-prog-table">
+            <thead>
+              <tr>
+                <th>Attempt</th>
+                <th>Scaled Score</th>
+                <th>Progression (+/-)</th>
+                <th>Target Gap</th>
+                <th>Summary</th>
+                <th>Inspect &amp; PDF</th>
+              </tr>
+            </thead>
+            <tbody>${attemptRows}</tbody>
+          </table>
+        </div>
+
+        <div style="margin-top:12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <input id="gmat-log-score-inp" type="number" min="${activeMode.scaleMin}" max="${activeMode.scaleMax}" placeholder="Manual Score (${activeMode.scaleMin}-${activeMode.scaleMax})" style="width:185px;padding:7px 10px;border:1px solid #94a3b8;border-radius:8px;font-size:13px;" />
+          <input id="gmat-log-note-inp" type="text" placeholder="Optional breakdown (e.g. QR 82 • VR 81 • DI 80)" style="flex:1;min-width:220px;padding:7px 10px;border:1px solid #94a3b8;border-radius:8px;font-size:13px;" />
+          <button id="gmat-log-attempt-btn" style="padding:7px 14px;border-radius:8px;background:#059669;color:#fff;border:none;font-weight:700;font-size:13px;cursor:pointer;">+ Log Mock Attempt</button>
+        </div>
+      </div>
+    `;
+
+    const saveBtn = document.getElementById('gmat-save-target-btn');
+    if (saveBtn) {
+      saveBtn.onclick = () => {
+        const val = Number(document.getElementById('gmat-set-target-inp').value);
+        if (Number.isFinite(val)) {
+          const s = getStore();
+          s[activeMode.key] = s[activeMode.key] || { attempts: [] };
+          s[activeMode.key].target = val;
+          saveStore(s);
+          renderTab7Progression();
+        }
+      };
+    }
+
+    const logBtn = document.getElementById('gmat-log-attempt-btn');
+    if (logBtn) {
+      logBtn.onclick = () => {
+        const sc = Number(document.getElementById('gmat-log-score-inp').value);
+        const note = (document.getElementById('gmat-log-note-inp').value || '').trim() || 'Official Simulation';
+        if (Number.isFinite(sc) && sc >= activeMode.scaleMin && sc <= activeMode.scaleMax) {
+          const s = getStore();
+          s[activeMode.key] = s[activeMode.key] || { target: activeMode.defaultTarget, attempts: [] };
+          const num = s[activeMode.key].attempts.length + 1;
+          s[activeMode.key].attempts.push({
+            id: 'att_' + Date.now(),
+            label: `Mock #${num}`,
+            score: sc,
+            breakdown: note,
+            date: new Date().toLocaleDateString()
+          });
+          saveStore(s);
+          window.__gmatSelectedMockIdx[activeMode.key] = num - 1;
+          renderTab7Progression();
+        }
+      };
+    }
+  }
+
+  function toggleTab4Lobby(hideLobby) {
+    const runner = document.getElementById('gmat-live-proctored-runner');
+    const host = runner ? runner.parentElement : null;
+    if (!host) return;
+    Array.from(host.children).forEach(child => {
+      if (child.id === 'gmat-live-proctored-runner' || child.id === 'gmat-tab4-attempt-log-card') return;
+      if (hideLobby) {
+        if (child.dataset.prevDisplay === undefined) {
+          child.dataset.prevDisplay = child.style.display || '';
+        }
+        child.style.setProperty('display', 'none', 'important');
+      } else {
+        const prev = child.dataset.prevDisplay;
+        delete child.dataset.prevDisplay;
+        if (prev && prev !== 'none') child.style.display = prev;
+        else child.style.removeProperty('display');
+      }
+    });
+  }
+
+  function closeExamOverlay(goToTab7) {
+    const r = document.getElementById('gmat-live-proctored-runner');
+    if (r) {
+      r.classList.remove('gmat-exam-fullscreen');
+      r.style.cssText = '';
+    }
+    toggleTab4Lobby(false);
+    syncTab4CountersAndLog();
+    if (goToTab7) {
+      const tab7Btn = Array.from(document.querySelectorAll('button')).find(b =>
+        /7\.\s*Score\s*&\s*Target\s*Forecaster/i.test(b.textContent || '')
+      );
+      if (tab7Btn) tab7Btn.click();
+      setTimeout(() => {
+        renderTab7Progression();
+        const el = document.getElementById('gmat-mode-isolated-analytics');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 80);
+    }
+  }
+
+  async function launchSelectedSprint(launchBtn) {
+    const modeCfg = detectActiveMode();
+    const banner = launchBtn.closest('div[class*="rounded"], div[style*="border"]') || launchBtn.parentElement;
+    const readyTxt = banner ? banner.textContent : launchBtn.textContent;
+
+    const readyEl = Array.from(document.querySelectorAll('div, span, strong, b')).find(el =>
+          el.children.length === 0 && /^Ready to Launch:/i.test((el.textContent || '').trim())
+        );
+        let sprintTitle = readyEl ? (readyEl.textContent || '').replace(/^Ready to Launch:\s*/i, '').trim() : '';
+        if (!sprintTitle) {
+          const m = readyTxt.match(/Ready to Launch:\s*([^\n\r]+)/i);
+          if (m) sprintTitle = m[1].replace(/Timed drill[\s\S]*$/i, '').trim();
+        }
+        if (!sprintTitle) sprintTitle = 'Timed Sectional Sprint (21 Qs • 45m)';
+
+        const qm = sprintTitle.match(/(\d+)\s*Qs/i);
+    const mm = sprintTitle.match(/(\d+)\s*m\b/i);
+    const totalQs = qm ? Number(qm[1]) : 15;
+    const totalMins = mm ? Number(mm[1]) : 30;
+
+    let sectionParam = 'QUANT_MCQ';
+    if (/Verbal|CR|RC|Inference/i.test(sprintTitle)) sectionParam = 'VARC';
+    else if (/Data Insights|MSR|Two-Part|Graphics|Data Sufficiency/i.test(sprintTitle)) sectionParam = 'DILR';
+
+    let pool = [];
+    try {
+      const r = await fetch(`/api/questions?section=${encodeURIComponent(sectionParam)}&limit=100&t=${Date.now()}`);
+      const d = await r.json();
+      pool = (d.questions || []).filter(q => Array.isArray(q.options) && q.options.length >= 2);
+    } catch (_) {}
+
+    if (!pool.length) {
+      try {
+        const r2 = await fetch(`/api/questions?section=QUANT_MCQ&limit=100&t=${Date.now()}`);
+        const d2 = await r2.json();
+        pool = (d2.questions || []).filter(q => Array.isArray(q.options) && q.options.length >= 2);
+      } catch (_) {}
+    }
+
+    if (!pool.length) {
+      pool = [
+        { id: 'SPR-Q1', topic: 'Quant', prompt: 'After an 18% VAT is applied, an invoice totals $590. What was the pre-tax price?', options: ['$483.80', '$490.00', '$500.00', '$510.00', '$520.00'], answer: '2' },
+        { id: 'SPR-Q2', topic: 'Rates', prompt: 'Pump X fills a tank in 8 hours; Drain Y empties it in 12 hours. With both open, how many hours to fill the empty tank?', options: ['16', '20', '24', '28', '32'], answer: '2' }
+      ];
+    }
+
+    const shuffled = pool.slice().sort(() => Math.random() - 0.5);
+    const questions = [];
+    while (questions.length < totalQs) {
+      questions.push(shuffled[questions.length % shuffled.length]);
+    }
+
+    const isFocusSec = modeCfg.key === 'FOCUS';
+    const isEaSec = modeCfg.key === 'EA';
+    const sprintCfg = {
+      key: modeCfg.key,
+      label: sprintTitle,
+      shortLabel: 'SECTIONAL SPRINT',
+      totalQs,
+      totalMins,
+      scaleMin: isFocusSec ? 60 : 0,
+      scaleMax: isFocusSec ? 90 : (isEaSec ? 18 : 100),
+      defaultTarget: isFocusSec ? 82 : (isEaSec ? 14 : 85),
+      unit: isFocusSec ? '/ 90 Scale' : (isEaSec ? '/ 18 Scale' : '%'),
+      isSprint: true
+    };
+
+    mockState = {
+      cfg: sprintCfg,
+      questions,
+      idx: 0,
+      answers: {},
+      questionTimes: { 0: 0 },
+      secondsLeft: totalMins * 60
+    };
+
+    if (mockTimerId) clearInterval(mockTimerId);
+    mockTimerId = setInterval(() => {
+      if (!mockState) return;
+      mockState.secondsLeft -= 1;
+      mockState.questionTimes[mockState.idx] = (mockState.questionTimes[mockState.idx] || 0) + 1;
+      const qClock = document.getElementById('gmat-runner-q-clock');
+      if (qClock) qClock.textContent = formatClock(mockState.questionTimes[mockState.idx]);
+      const topClock = document.getElementById('gmat-runner-clock');
+      if (topClock) topClock.textContent = formatClock(mockState.secondsLeft);
+      if (mockState.secondsLeft <= 0) submitProctoredExam();
+    }, 1000);
+
+    let runner = document.getElementById('gmat-live-proctored-runner');
+    if (!runner) {
+      runner = document.createElement('div');
+      runner.id = 'gmat-live-proctored-runner';
+      const ws = document.getElementById('main-workspace') || document.querySelector('main') || document.body;
+      ws.appendChild(runner);
+    }
+    renderRunnerQuestion();
+  }
+
+  async function launchProctoredExam(startBtn) {
+    const cfg = detectActiveMode();
+    const lobbyContainer = startBtn.closest('section, div[id]') || startBtn.parentElement?.parentElement;
+
+    let pool = [];
+    try {
+      const r = await fetch(`/api/questions?section=QUANT_MCQ&limit=100&t=${Date.now()}`);
+      const d = await r.json();
+      pool = (d.questions || []).filter(q => Array.isArray(q.options) && q.options.length >= 2);
+    } catch (_) {}
+
+    if (!pool.length) {
+      pool = [
+        { id: 'MOCK-Q1', topic: 'Percentages', prompt: 'After an 18% VAT is applied, an invoice totals $590. What was the pre-tax price?', options: ['$483.80', '$490.00', '$500.00', '$510.00', '$520.00'], answer: '2' },
+        { id: 'MOCK-Q2', topic: 'Rates', prompt: 'Pump X fills a tank in 8 hours; Drain Y empties it in 12 hours. With both open, how many hours to fill the empty tank?', options: ['16', '20', '24', '28', '32'], answer: '2' },
+        { id: 'MOCK-Q3', topic: 'Algebra', prompt: 'If x + y = 11 and xy = 24, what is x^2 + y^2?', options: ['49', '61', '73', '97', '121'], answer: '2' }
+      ];
+    }
+
+    const shuffled = pool.slice().sort(() => Math.random() - 0.5);
+    const deckSize = Math.min(cfg.totalQs, Math.max(10, shuffled.length));
+    const questions = [];
+    while (questions.length < deckSize) {
+      questions.push(shuffled[questions.length % shuffled.length]);
+    }
+
+    mockState = {
+      cfg,
+      questions,
+      idx: 0,
+      answers: {},
+      questionTimes: { 0: 0 },
+      secondsLeft: cfg.totalMins * 60
+    };
+
+    document.querySelectorAll('div, span').forEach(el => {
+      if (el.children.length === 0 && (/Minutes\s*\(Paused\)/i.test(el.textContent || '') || /Remaining\s*\(Live\)/i.test(el.textContent || '') || /Completed/i.test(el.textContent || ''))) {
+        if (el.closest('div')?.textContent?.includes('PROCTORED CLOCK')) {
+          el.id = 'gmat-proctored-clock-badge';
+          el.style.color = '#15803d';
+        }
+      }
+    });
+
+    if (mockTimerId) clearInterval(mockTimerId);
+    mockTimerId = setInterval(() => {
+      if (!mockState) return;
+      mockState.secondsLeft -= 1;
+      mockState.questionTimes[mockState.idx] = (mockState.questionTimes[mockState.idx] || 0) + 1;
+      const qClock = document.getElementById('gmat-runner-q-clock');
+      if (qClock) qClock.textContent = formatClock(mockState.questionTimes[mockState.idx]);
+      const badge = document.getElementById('gmat-proctored-clock-badge');
+      if (badge) badge.textContent = `${formatClock(mockState.secondsLeft)} Remaining (Live)`;
+      const topClock = document.getElementById('gmat-runner-clock');
+      if (topClock) topClock.textContent = formatClock(mockState.secondsLeft);
+      if (mockState.secondsLeft <= 0) submitProctoredExam();
+    }, 1000);
+
+    let runner = document.getElementById('gmat-live-proctored-runner');
+    if (!runner) {
+      runner = document.createElement('div');
+      runner.id = 'gmat-live-proctored-runner';
+      const logCard = document.getElementById('gmat-tab4-attempt-log-card');
+      if (logCard && logCard.parentElement === (lobbyContainer || startBtn.parentElement)) {
+        (lobbyContainer || startBtn.parentElement).insertBefore(runner, logCard);
+      } else {
+        (lobbyContainer || startBtn.parentElement).appendChild(runner);
+      }
+    }
+    const _lc = document.getElementById('gmat-tab4-attempt-log-card');
+    if (_lc) _lc.style.display = 'none';
+    renderRunnerQuestion();
+  }
+
+  function exitWithoutSubmission() {
+    closeExamOverlay(false);
+    if (mockTimerId) { clearInterval(mockTimerId); mockTimerId = null; }
+    const prevCfg = mockState?.cfg || detectActiveMode();
+    mockState = null;
+
+    const badge = document.getElementById('gmat-proctored-clock-badge');
+    if (badge) {
+      badge.textContent = `${prevCfg.totalMins}:00 Minutes (Paused)`;
+      badge.style.color = '#d97706';
+    }
+
+    const runner = document.getElementById('gmat-live-proctored-runner');
+    if (runner) {
+      runner.innerHTML = `
+        <div style="padding:12px 14px;background:#fffbeb;border:1.5px solid #f59e0b;border-radius:12px;color:#92400e;font-size:13px;font-weight:700;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+          <span>Exited mock without submission. No score was logged.</span>
+          <button id="gmat-exit-start-fresh-btn" type="button" style="padding:7px 14px;border-radius:8px;border:none;background:#4f46e5;color:#ffffff;font-weight:700;font-size:12.5px;cursor:pointer;">&#9654; Start Fresh Mock</button>
+        </div>
+      </div>
+      `;
+    }
+    const freshBtn = document.getElementById('gmat-exit-start-fresh-btn');
+    if (freshBtn) {
+      freshBtn.onclick = () => {
+        const startBtn = Array.from(document.querySelectorAll('button')).find(b => /Start Proctored Mock/i.test(b.textContent || ''));
+        launchProctoredExam(startBtn || freshBtn);
+      };
+    }
+    syncTab4CountersAndLog();
+  }
+
+  function submitProctoredExam() {
+    closeExamOverlay(false);
+    if (!mockState) return;
+    if (mockTimerId) { clearInterval(mockTimerId); mockTimerId = null; }
+
+    const total = mockState.questions.length;
+    let correct = 0;
+    const review = [];
+
+    mockState.questions.forEach((q, i) => {
+      const pickedIdx = mockState.answers[i];
+      const ansIdx = Number(q.answer);
+      const isRight = pickedIdx !== undefined && String(pickedIdx) === String(q.answer).trim();
+      if (isRight) correct += 1;
+      const qSec = Number((mockState.questionTimes && mockState.questionTimes[i]) || 0);
+      review.push({
+        topic: q.topic || 'Quant',
+        prompt: q.prompt || '',
+        picked: pickedIdx !== undefined && q.options[pickedIdx] ? `${String.fromCharCode(65 + pickedIdx)}. ${q.options[pickedIdx]}` : 'Unanswered',
+        correctOpt: Number.isFinite(ansIdx) && q.options[ansIdx] ? `${String.fromCharCode(65 + ansIdx)}. ${q.options[ansIdx]}` : String(q.answer),
+        timeSpentSec: qSec,
+        isRight
+      });
+    });
+
+    const pct = total > 0 ? (correct / total) : 0;
+    const { cfg } = mockState;
+    const scaled = Math.round(cfg.scaleMin + pct * (cfg.scaleMax - cfg.scaleMin));
+
+    const store = getStore();
+    store[cfg.key] = store[cfg.key] || { target: cfg.defaultTarget, attempts: [] };
+    const attemptNum = cfg.isSprint ? 1 : (store[cfg.key].attempts.length + 1);
+
+    const elapsedSec = Math.max(1, (cfg.totalMins * 60) - (mockState.secondsLeft || 0));
+    const unansweredCount = total - Object.keys(mockState.answers).length;
+    const attemptedCount = Object.keys(mockState.answers).length;
+    const orderSel = Array.from(document.querySelectorAll('select')).find(s => /Quant|Integrated/i.test(s.textContent || ''));
+    const sectionOrderVal = orderSel ? orderSel.options[orderSel.selectedIndex]?.text : '1. Quant → Verbal → Data Insights (Default)';
+    const dateNow = new Date().toLocaleDateString();
+    const serialIdVal = `GMAT-${cfg.key}-${dateNow.replace(/\D/g, '')}-#${String(attemptNum).padStart(2, '0')}`;
+
+    const newAttempt = {
+      id: 'mock_' + Date.now(),
+      serialId: serialIdVal,
+      candidateName: getCandidateName(),
+      label: cfg.isSprint ? cfg.label : `Mock #${attemptNum}`,
+      score: scaled,
+      targetScore: Number(store[cfg.key].target || cfg.defaultTarget),
+      totalQs: total,
+      attemptedCount,
+      unansweredCount,
+      correctCount: correct,
+      elapsedSec,
+      sectionOrder: sectionOrderVal,
+      breakdown: `${correct}/${total} Correct (${Math.round(pct * 100)}%) • Time: ${formatDurationHuman(elapsedSec)}`,
+      date: dateNow,
+      review
+    };
+
+    if (!cfg.isSprint) {
+      store[cfg.key].attempts.push(newAttempt);
+      saveStore(store);
+      window.__gmatSelectedMockIdx = window.__gmatSelectedMockIdx || {};
+      window.__gmatSelectedMockIdx[cfg.key] = attemptNum - 1;
+
+      const badge = document.getElementById('gmat-proctored-clock-badge');
+      if (badge) {
+        badge.textContent = `${cfg.totalMins}:00 Minutes (Completed)`;
+        badge.style.color = '#15803d';
+      }
+    }
+
+    const runner = document.getElementById('gmat-live-proctored-runner');
+    if (runner) {
+      if (cfg.isSprint) {
+        const paceSec = attemptedCount > 0 ? Math.round(elapsedSec / attemptedCount) : 0;
+        const totalTimeStr = formatDurationHuman(elapsedSec);
+        const secHeadline = cfg.key === 'FOCUS'
+          ? `Section Scaled Score: ${scaled} / 90 <span style="font-size:14px;color:#4338ca;">(${correct}/${total} Correct • ${Math.round(pct * 100)}% Accuracy • ${unansweredCount} Unanswered)</span>`
+          : cfg.key === 'EA'
+            ? `EA Section Score: ${scaled} / 18 <span style="font-size:14px;color:#4338ca;">(${correct}/${total} Correct • ${Math.round(pct * 100)}% Accuracy)</span>`
+            : `OG Lab Accuracy: ${scaled}% <span style="font-size:14px;color:#4338ca;">(${correct}/${total} Correct)</span>`;
+
+        const sprintRowsHtml = review.map((r, qi) => {
+          const isUnans = r.picked === 'Unanswered';
+          const stTxt = r.isRight ? 'Correct' : (isUnans ? 'Unanswered' : 'Incorrect');
+          const stClr = r.isRight ? '#15803d' : (isUnans ? '#b45309' : '#b91c1c');
+          const latSec = Number(r.timeSpentSec || 0);
+          const latTxt = latSec > 0 ? formatDurationHuman(latSec) : (isUnans ? '00m 00s' : '—');
+          const slowFlag = latSec > 135 ? ' <span style="font-size:10px;background:#fef3c7;color:#92400e;padding:1px 5px;border-radius:4px;font-weight:800;">Slow</span>' : '';
+          return `
+            <tr>
+              <td style="text-align:center;font-weight:700;">${qi + 1}</td>
+              <td>${r.topic || 'Quant'}</td>
+              <td>${cleanMathText(r.prompt)}</td>
+              <td>${cleanMathText(r.picked)}</td>
+              <td>${cleanMathText(r.correctOpt)}</td>
+              <td style="white-space:nowrap;font-weight:700;color:#1e293b;">${latTxt}${slowFlag}</td>
+              <td style="font-weight:700;color:${stClr};">${stTxt}</td>
+            </tr>
+          `;
+        }).join('');
+
+        runner.innerHTML = `
+          <div style="padding:14px 16px;background:#eef2ff;border:1.5px solid #6366f1;border-radius:12px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+              <div>
+                <div style="font-size:12px;font-weight:800;color:#3730a3;text-transform:uppercase;">Sectional Sprint Completed • ${cfg.label}</div>
+                <div style="font-size:20px;font-weight:800;color:#0f172a;margin:4px 0;">${secHeadline}</div>
+                <div style="font-size:12.5px;color:#334155;">
+                  <b>Total Time:</b> ${totalTimeStr} &bull; <b>Avg Q Latency:</b> ${paceSec}s/Q &bull; Excluded from Tab 7 full-mock baselines.
+                </div>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <button id="gmat-download-completed-pdf" class="gmat-pdf-btn" style="padding:9px 14px;font-size:13px;background:#0f172a;">Download Sprint PDF</button>
+                <button id="gmat-sprint-restart-btn" type="button" style="padding:9px 14px;font-size:13px;font-weight:700;border-radius:8px;border:none;background:#4f46e5;color:#ffffff;cursor:pointer;">&#9654; Start Another Sprint</button>
+              </div>
+            </div>
+
+            <div style="margin-top:12px;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:10px 12px;">
+              <div style="font-size:12px;font-weight:800;text-transform:uppercase;color:#1e293b;margin-bottom:8px;">
+                Question-by-Question Latency &amp; Response Audit (${review.length} Questions)
+              </div>
+              <div class="gmat-table-wrap" style="max-height:340px;overflow-y:auto;">
+                <table class="gmat-prog-table">
+                  <thead>
+                    <tr>
+                      <th style="width:36px;text-align:center;">#</th>
+                      <th>Topic</th>
+                      <th>Question Prompt</th>
+                      <th>Your Answer</th>
+                      <th>Correct Answer</th>
+                      <th>Q Latency</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>${sprintRowsHtml}</tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        `;
+        document.getElementById('gmat-download-completed-pdf').onclick = () => downloadMockPdf(newAttempt, cfg);
+        document.getElementById('gmat-sprint-restart-btn').onclick = () => {
+          closeExamOverlay(false);
+          const sprintBtn = Array.from(document.querySelectorAll('button')).find(b => /Launch Selected Sprint/i.test(b.textContent || ''));
+          launchSelectedSprint(sprintBtn || document.body);
+        };
+      } else {
+        runner.innerHTML = `
+          <div style="padding:14px 16px;background:#ecfdf5;border:1.5px solid #10b981;border-radius:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+            <div>
+              <div style="font-size:12px;font-weight:800;color:#065f46;text-transform:uppercase;">Proctored Mock Submitted &amp; Logged (Mock #${attemptNum})</div>
+              <div style="font-size:21px;font-weight:800;color:#0f172a;margin:4px 0;">Scaled Score: ${scaled} / ${cfg.scaleMax} ${cfg.unit} <span style="font-size:14px;color:#047857;">(${correct}/${total} Correct • ${Math.round(pct * 100)}%)</span></div>
+              <div style="font-size:13px;color:#334155;">Saved to Tab 7 Attempt Log History. Download your PDF now or anytime from Tab 7.</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <button id="gmat-download-completed-pdf" class="gmat-pdf-btn" style="padding:9px 14px;font-size:13px;background:#0f172a;">Download PDF Scorecard</button>
+              <button id="gmat-sync-go-tab7-btn" style="padding:9px 15px;font-size:13px;font-weight:700;border-radius:8px;border:none;background:#4f46e5;color:#fff;cursor:pointer;">Sync &amp; View Tab 7 Forecaster &rarr;</button>
+              <button id="gmat-submit-start-fresh-btn" type="button" style="padding:9px 13px;font-size:13px;font-weight:700;border-radius:8px;border:1px solid #94a3b8;background:#ffffff;color:#334155;cursor:pointer;">&#9654; Start Fresh Mock</button>
+            </div>
+          </div>
+        `;
+        document.getElementById('gmat-download-completed-pdf').onclick = () => downloadMockPdf(newAttempt, cfg);
+        document.getElementById('gmat-sync-go-tab7-btn').onclick = () => closeExamOverlay(true);
+        document.getElementById('gmat-submit-start-fresh-btn').onclick = () => {
+          closeExamOverlay(false);
+          const startBtn = Array.from(document.querySelectorAll('button')).find(b => /Start Proctored Mock/i.test(b.textContent || ''));
+          launchProctoredExam(startBtn || document.body);
+        };
+      }
+    }
+
+    mockState = null;
+    if (!cfg.isSprint) syncTab4CountersAndLog();
+  }
+
+  function renderRunnerQuestion() {
+    const runner = document.getElementById('gmat-live-proctored-runner');
+    if (!runner || !mockState) return;
+    runner.classList.add('gmat-exam-fullscreen');
+    toggleTab4Lobby(true);
+
+    const q = mockState.questions[mockState.idx];
+    const total = mockState.questions.length;
+    const chosen = mockState.answers[mockState.idx];
+    const answeredCount = Object.keys(mockState.answers).length;
+    const isLast = mockState.idx === total - 1;
+
+    const optsHtml = (q.options || []).map((opt, i) => {
+      const letter = String.fromCharCode(65 + i);
+      const isSel = chosen === i;
+      return `<div class="gmat-runner-opt ${isSel ? 'selected' : ''}" data-opt-idx="${i}">
+        <span style="font-weight:800;min-width:20px;">${letter}.</span>
+        <span>${opt}</span>
+      </div>`;
+    }).join('');
+
+    runner.innerHTML = `<div class="gmat-exam-inner-card">
+      <div class="gmat-runner-topbar">
+        <div>
+          <span style="font-size:10.5px;font-weight:800;color:#4f46e5;text-transform:uppercase;">${mockState.cfg.label} • Proctored Exam Active</span>
+          <div style="font-size:13.5px;font-weight:800;color:#0f172a;">Question ${mockState.idx + 1} of ${total} <span style="font-weight:600;color:#64748b;">(${q.topic || 'Quant'} • ${answeredCount}/${total} Answered)</span></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+          <div style="background:#eef2ff;border:1px solid #818cf8;color:#312e81;padding:4px 9px;border-radius:7px;font-weight:800;font-size:12px;">
+            Q Latency: <span id="gmat-runner-q-clock">${formatClock(mockState.questionTimes[mockState.idx] || 0)}</span>
+          </div>
+          <div style="background:#fef3c7;border:1px solid #f59e0b;color:#92400e;padding:4px 9px;border-radius:7px;font-weight:800;font-size:12px;">
+            Total Left: <span id="gmat-runner-clock">${formatClock(mockState.secondsLeft)}</span>
+          </div>
+          <button id="gmat-runner-top-prev" ${mockState.idx === 0 ? 'disabled' : ''} style="padding:5px 11px;border-radius:7px;border:1px solid #cbd5e1;background:#f8fafc;color:#0f172a;font-weight:700;font-size:12px;cursor:pointer;opacity:${mockState.idx === 0 ? '0.5' : '1'};">&larr; Prev</button>
+          <button id="gmat-runner-top-next" style="padding:5px 13px;border-radius:7px;border:none;background:${isLast ? '#059669' : '#4f46e5'};color:#fff;font-weight:700;font-size:12px;cursor:pointer;">${isLast ? 'Submit' : 'Next &rarr;'}</button>
+          <button id="gmat-runner-exit-btn" style="padding:5px 10px;border-radius:7px;background:#f1f5f9;color:#334155;border:1px solid #94a3b8;font-weight:700;font-size:12px;cursor:pointer;">Exit Without Submission</button>
+          <button id="gmat-runner-submit-btn" style="padding:5px 12px;border-radius:7px;background:#059669;color:#fff;border:none;font-weight:700;font-size:12px;cursor:pointer;">Submit Mock</button>
+        </div>
+      </div>
+      <div style="font-size:14px;line-height:1.4;color:#0f172a;margin-bottom:8px;font-weight:600;">${q.prompt}</div>
+      <div style="margin-bottom:2px;">${optsHtml}</div>
+    </div>`;
+
+    const goPrev = () => { if (mockState.idx > 0) { mockState.idx -= 1; renderRunnerQuestion(); } };
+    const goNext = () => { if (mockState.idx < total - 1) { mockState.idx += 1; renderRunnerQuestion(); } else { submitProctoredExam(); } };
+
+    runner.querySelectorAll('.gmat-runner-opt').forEach(el => {
+      el.onclick = () => {
+        mockState.answers[mockState.idx] = Number(el.getAttribute('data-opt-idx'));
+        renderRunnerQuestion();
+      };
+    });
+
+    document.getElementById('gmat-runner-top-prev').onclick = goPrev;
+    document.getElementById('gmat-runner-top-next').onclick = goNext;
+    document.getElementById('gmat-runner-exit-btn').onclick = exitWithoutSubmission;
+    document.getElementById('gmat-runner-submit-btn').onclick = submitProctoredExam;
+  }
+
+  function bindMockLauncher() {
+    document.querySelectorAll('button').forEach(btn => {
+      const txt = btn.textContent || '';
+      if (/Start Proctored Mock/i.test(txt) && !btn.dataset.gmatBound) {
+        btn.dataset.gmatBound = '1';
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          launchProctoredExam(btn);
+        }, true);
+      }
+      if (/Launch Selected Sprint/i.test(txt) && !btn.dataset.gmatSprintBound) {
+        btn.dataset.gmatSprintBound = '1';
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          launchSelectedSprint(btn);
+        }, true);
+      }
+    });
+  }
+
+  document.addEventListener('click', (e) => {
+    if (e.target && e.target.closest('button')) {
+      setTimeout(syncAllViews, 50);
+      setTimeout(syncAllViews, 250);
+    }
+  });
+
+  window.addEventListener('DOMContentLoaded', () => {
+    setTimeout(syncAllViews, 120);
+    const ws = document.getElementById('main-workspace') || document.querySelector('main') || document.body;
+    if (ws) {
+      new MutationObserver(() => {
+        if (!isSyncing) syncAllViews();
+      }).observe(ws, { childList: true, subtree: false });
+    }
+  });
+})();
+</script>
 </body>
 </html>
