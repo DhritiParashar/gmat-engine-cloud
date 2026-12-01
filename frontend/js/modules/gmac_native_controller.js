@@ -1084,16 +1084,7 @@
         btn.style.pointerEvents = "none";
         btn.style.cursor = "default";
       }
-      if (/exit\s*\/\s*logout/i.test(t) && !btn.dataset.safeExitBound) {
-        btn.dataset.safeExitBound = "1";
-        btn.setAttribute("onclick", "");
-        btn.onclick = function (e) {
-          e.preventDefault(); e.stopPropagation();
-          const gate = document.getElementById("login-dashboard-gate");
-          if (gate) { gate.classList.add("hidden"); gate.style.setProperty("display", "none", "important"); }
-          window.selectUnifiedTab(1);
-        };
-      }
+      /* Exit / Logout delegated to triggerGoalisbLogout */
     });
 
     syncHeaderSpecBar(mIdx);
@@ -1109,4 +1100,115 @@
   setTimeout(() => {
     window.selectUnifiedTab(window._ACTIVE_TAB || 1);
   }, 150);
+})();
+
+
+;(function installCleanExitLogoutModal() {
+  if (window.__goalisbCleanLogoutInstalled) return;
+  window.__goalisbCleanLogoutInstalled = true;
+
+  window.triggerGoalisbLogout = function (e) {
+    if (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof e.stopImmediatePropagation === "function") e.stopImmediatePropagation();
+    }
+    if (typeof closeExamOverlay === "function") {
+      try { closeExamOverlay(false); } catch (_) {}
+    }
+
+    var isGre = /GRE/i.test(document.title || "") || window.location.port === "8007";
+    var portalTitle = isGre ? "GRE Master (260–340)" : "GMAT Master (205–805)";
+    var savedName = "Senapati Roy";
+    try {
+      var prof = JSON.parse(localStorage.getItem("ipm_user_profile") || localStorage.getItem("goalisb_exam_prep_profile_v1") || "null");
+      if (prof && prof.name) savedName = prof.name;
+      else if (localStorage.getItem("goalisb_candidate_name")) savedName = localStorage.getItem("goalisb_candidate_name");
+    } catch (_) {}
+
+    var isDual = localStorage.getItem("goalisb_pro_global_bundle_v1") === "PRO";
+    var isPro = isDual || localStorage.getItem("goalisb_pro_plan_gre_v1") === "PRO" || localStorage.getItem("goalisb_pro_plan_gmat_v1") === "PRO";
+
+    var ov = document.getElementById("goalisb-auth-logout-modal");
+    if (!ov) {
+      ov = document.createElement("div");
+      ov.id = "goalisb-auth-logout-modal";
+      document.body.appendChild(ov);
+    }
+    ov.setAttribute("style", "position:fixed;inset:0;z-index:2147483647;background:rgba(15,23,42,0.85);backdrop-filter:blur(4px);display:flex !important;align-items:center;justify-content:center;padding:20px;");
+    ov.innerHTML =
+      '<div style="max-width:450px;width:100%;background:#ffffff;border-radius:18px;border:1.5px solid #cbd5e1;padding:24px;box-shadow:0 24px 60px rgba(15,23,42,0.4);font-family:Segoe UI,system-ui,sans-serif;">' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">' +
+          '<span style="padding:4px 10px;border-radius:999px;background:#fee2e2;color:#b91c1c;font-size:11px;font-weight:800;text-transform:uppercase;">Session Signed Out</span>' +
+          '<button id="goalisb-relogin-close" type="button" style="border:none;background:none;font-size:20px;color:#64748b;cursor:pointer;line-height:1;">&times;</button>' +
+        '</div>' +
+        '<h2 style="margin:0 0 6px;font-size:20px;font-weight:800;color:#0f172a;">GOALisB ' + portalTitle + '</h2>' +
+        '<p style="margin:0 0 16px;font-size:13px;color:#475569;line-height:1.45;">Your active workspace session is paused. Sign back in below, switch between Paid / Dual Pass and Free Explorer, or jump to another portal.</p>' +
+        '<label style="display:block;font-size:11px;font-weight:800;color:#334155;text-transform:uppercase;margin-bottom:4px;">Candidate Name</label>' +
+        '<input id="goalisb-relogin-name" type="text" value="' + savedName.replace(/"/g, "&quot;") + '" style="width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1.5px solid #94a3b8;font-size:13.5px;font-weight:600;color:#0f172a;margin-bottom:12px;" />' +
+        '<label style="display:block;font-size:11px;font-weight:800;color:#334155;text-transform:uppercase;margin-bottom:4px;">Active Subscription Tier</label>' +
+        '<select id="goalisb-relogin-tier" style="width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1.5px solid #94a3b8;font-size:13.5px;font-weight:700;color:#0f172a;background:#fff;margin-bottom:16px;">' +
+          '<option value="dual" ' + (isDual ? "selected" : "") + '>Dual Pass Active (GMAT + GRE &bull; Paid Tier)</option>' +
+          '<option value="pro" ' + (!isDual && isPro ? "selected" : "") + '>Single Portal Pro Active (Paid Tier)</option>' +
+          '<option value="free" ' + (!isPro ? "selected" : "") + '>Free Explorer Plan (Standard Heuristic Mode)</option>' +
+        '</select>' +
+        '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
+          '<button id="goalisb-relogin-submit" type="button" style="flex:1;padding:11px 16px;border-radius:11px;border:none;background:#4f46e5;color:#ffffff;font-size:13.5px;font-weight:800;cursor:pointer;">Sign In to Workspace &rarr;</button>' +
+          '<a href="http://127.0.0.1:8005" style="padding:11px 14px;border-radius:11px;border:1.5px solid #cbd5e1;background:#f8fafc;color:#334155;font-size:12.5px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;">CAT Portal (8005)</a>' +
+        '</div>' +
+      '</div>';
+
+    document.getElementById("goalisb-relogin-close").onclick = function () {
+      ov.style.setProperty("display", "none", "important");
+    };
+
+    document.getElementById("goalisb-relogin-submit").onclick = function () {
+      var nameVal = (document.getElementById("goalisb-relogin-name").value || "Senapati Roy").trim();
+      var tierVal = document.getElementById("goalisb-relogin-tier").value;
+      localStorage.setItem("goalisb_candidate_name", nameVal);
+
+      if (tierVal === "dual") {
+        localStorage.setItem("goalisb_pro_global_bundle_v1", "PRO");
+        localStorage.setItem("goalisb_pro_plan_gre_v1", "PRO");
+        localStorage.setItem("goalisb_pro_plan_gmat_v1", "PRO");
+        localStorage.setItem("user_tier", "paid");
+        localStorage.setItem("dual_pass_active", "true");
+      } else if (tierVal === "pro") {
+        localStorage.removeItem("goalisb_pro_global_bundle_v1");
+        localStorage.setItem(isGre ? "goalisb_pro_plan_gre_v1" : "goalisb_pro_plan_gmat_v1", "PRO");
+        localStorage.setItem("user_tier", "paid");
+        localStorage.setItem("dual_pass_active", "false");
+      } else {
+        localStorage.removeItem("goalisb_pro_global_bundle_v1");
+        localStorage.removeItem("goalisb_pro_plan_gre_v1");
+        localStorage.removeItem("goalisb_pro_plan_gmat_v1");
+        localStorage.setItem("user_tier", "free");
+        localStorage.setItem("dual_pass_active", "false");
+      }
+
+      var hdr = document.querySelector("header");
+      if (hdr) {
+        hdr.querySelectorAll("span, div, button").forEach(function (el) {
+          if (el.children.length === 0 && /Senapati Roy|Candidate/i.test(el.textContent || "")) {
+            el.textContent = el.textContent.replace(/Senapati Roy|Candidate/i, nameVal);
+          }
+          if (el.children.length === 0 && /Dual Pass Active|Pro Learner Active|Free Explorer|Go Pro Learner/i.test(el.textContent || "")) {
+            el.textContent = tierVal === "dual" ? "🌐 Dual Pass Active" : (tierVal === "pro" ? "👑 Pro Learner Active" : "⭐ Free Explorer Plan");
+            el.style.background = tierVal === "free" ? "#64748b" : "#10b981";
+            el.style.color = "#ffffff";
+          }
+        });
+      }
+      ov.style.setProperty("display", "none", "important");
+    };
+  };
+
+  document.addEventListener("click", function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest("button, a") : null;
+    if (!btn) return;
+    var txt = (btn.textContent || "").replace(/\s+/g, " ").trim();
+    if (/Exit\s*\/\s*Logout/i.test(txt)) {
+      window.triggerGoalisbLogout(e);
+    }
+  }, true);
 })();
