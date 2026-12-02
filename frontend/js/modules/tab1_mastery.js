@@ -173,6 +173,52 @@
   window._GMAC_QR_MODE = "theory";
   window._GMAC_QR_ANS = {};
 
+  const _gmatQrSixPillars = (mod) => {
+    const extra = {
+      "gmac_qr_alg": {
+        taxonomy: "[Cluster A: Coupled Linear & Cost-Tier Systems] Scaling coefficients to eliminate variables in 1 step and solving multi-tier enterprise pricing averages. [Cluster B: Quadratic Roots, Discriminants & Vieta] Controlling root counts via b^2 - 4ac and evaluating r1^2 + r2^2 = (r1 + r2)^2 - 2r1r2 without radicals. [Cluster C: Compound & Rational Inequalities] Mapping critical points on sign lines without multiplying by unknown-sign variables. [Cluster D: Absolute Value Intervals] Translating |x - c| <= r into symmetric distance intervals [c - r, c + r].",
+        theorems: "(i) Vieta's Root Sum & Product: For ax^2 + bx + c = 0, r1 + r2 = -b/a and r1*r2 = c/a [Domain: a != 0]. (ii) Principal Square Root Law: sqrt(x^2) = |x| >= 0, whereas x^2 = k (k > 0) has two solutions x = ±sqrt(k). (iii) Extreme-Value Interval Pairing: Max(y - x) = Max(y) - Min(x) over independent intervals.",
+        traps: "Trap 1 — Dividing Both Sides by Variable Expression (x - k): Canceling (x - 3) discards the valid root x = 3. Guardrail: Always factor (x - 3)(...) = 0 instead. | Trap 2 — Multiplying Inequalities by Negative or Unknown-Sign Denominators: Guardrail: Multiply by (x + 2)^2 > 0 or use sign intervals.",
+        triage: "Target Pace: 1.9–2.1 mins/Q (21 Qs in 45 mins, zero calculator). Back-solve from Choice (C) whenever options are ascending numbers, and bookmark max 2 time-sink items for end-of-section Review Edits (up to 3 edits allowed)."
+      },
+      "gmac_qr_rates": {
+        taxonomy: "[Cluster A: Multi-Machine Additive Rates] Combining fractional hourly rates (1/T1 + 1/T2 = 1/T_total) and solving 2x2 scaled-rate systems. [Cluster B: Constant-Mass Mixture Dilution] Equating the unchanged solute or solvent mass before and after pure addition/evaporation. [Cluster C: Alligation Teeter-Totter Ratios] Finding subgroup mixing ratios inversely proportional to concentration distance from the mean. [Cluster D: Harmonic Mean Round-Trip Speed] Computing 2*v1*v2 / (v1 + v2) on equal-distance legs.",
+        theorems: "(i) Harmonic Average Speed: v_avg = 2*v1*v2 / (v1 + v2) [Domain: equal outward and return distances]. (ii) Alligation Balance Law: w1 / w2 = (C2 - C_avg) / (C_avg - C1) [Domain: C1 <= C_avg <= C2]. (iii) Weighted Deviation Zero-Sum: sum w_i * (x_i - mean) = 0.",
+        traps: "Trap 1 — Taking the Arithmetic Mean of Outbound & Return Speeds: Averaging 40 mph and 60 mph gives 48 mph, never 50 mph. Guardrail: Use Harmonic Mean or pick LCM distance 120 miles. | Trap 2 — Tracking Changing Solute Instead of Constant Solvent During Pure Addition.",
+        triage: "Target Pace: 1.8–2.0 mins/Q. Pick smart LCM work units (e.g., LCM of 6 and 4 = 12 units) to eliminate fraction arithmetic without a calculator."
+      },
+      "gmac_qr_num": {
+        taxonomy: "[Cluster A: Unique Prime Factorization & Divisor Parity] Counting positive factors (a+1)(b+1) and recognizing that only perfect squares have an odd number of divisors. [Cluster B: Legendre's Factorial Prime Powers] Extracting highest power of prime p in n! via sum floor(n / p^k) and composite bases like 12^k = 2^(2k)*3^k. [Cluster C: Modular Remainder & Cyclic Units Digits] Replacing large bases mod d and tracking length-4 exponent cycles. [Cluster D: Consecutive Integer Divisibility & Parity] Exploiting n(n+1)(n+2) divisibility by 6 and testing p = 2 first.",
+        theorems: "(i) Legendre's Prime Exponent Law: Highest power of prime p dividing n! is floor(n/p) + floor(n/p^2) + ... [Domain: prime p]. (ii) Consecutive Product Law: Product of k consecutive integers is always divisible by k!. (iii) Perfect Square Exponent Law: Every prime factor of a perfect square has an even exponent.",
+        traps: "Trap 1 — Treating 0 or 1 as Prime, or Forgetting 2 Is Even: 2 is the only even prime, flipping parity products. Guardrail: Always test p = 2 first. | Trap 2 — Counting Only Powers of 2 Instead of Limiting Prime 3 in 12^k: Guardrail: Check the higher-power prime bottleneck.",
+        triage: "Target Pace: 1.9–2.1 mins/Q. Number Properties dominates the 705–805 adaptive ceiling—verify integer vs. real-number restrictions before locking."
+      },
+      "gmac_qr_comb": {
+        taxonomy: "[Cluster A: Disjoint Case Partitioning] Splitting 'at least / at most' committee constraints into mutually exclusive integer partitions. [Cluster B: Complementary Probability (1 - P(None))] Computing 'at least one' outcomes in 1 step. [Cluster C: Sequential Draws Without Replacement] Updating numerator and denominator by -1 per draw. [Cluster D: 2x2 Double-Set Matrix & 3-Circle Venn] Separating 'only two' from 'at least two' overlaps.",
+        theorems: "(i) Complement Probability Law: P(At least one) = 1 - P(None). (ii) 2-Set Matrix Identity: Total = A + B - Both + Neither. (iii) Indistinguishable Arrangement Law: Permutations of n items with repeats = n! / (p! * q!).",
+        traps: "Trap 1 — Double-Counting Overlaps via C(5,2)*C(7,2): Selecting 2 seniors then 2 from the remaining pool triple-counts 3-senior teams. Guardrail: Partition into disjoint (2S,2J) + (3S,1J). | Trap 2 — Confusing Order-Sensitive nPr with Unordered nCr.",
+        triage: "Target Pace: 2.0–2.2 mins/Q. Ask 'Does swapping Alice and Bob create a new outcome?' before writing any factorial."
+      },
+      "gmac_qr_func": {
+        taxonomy: "[Cluster A: Arithmetic & Geometric Series] Exploiting Mean = Median = (First + Last)/2 in evenly spaced sets and S_inf = a/(1 - r) for |r| < 1. [Cluster B: Recursive Sequence Periodicity] Computing the first 4–5 terms to expose repeating cycles or closed forms. [Cluster C: Descriptive Statistics & SD Shift Invariance] Separating location shifts (+c) from scale multiplication (*k). [Cluster D: Successive Compound Growth Multipliers] Chaining (1 + r1)(1 + r2) factors.",
+        theorems: "(i) AP Mean-Median Symmetry: In any evenly spaced set, Mean = Median = (a_1 + a_n)/2. (ii) Standard Deviation Invariance: SD(X + c) = SD(X) and SD(kX) = |k|*SD(X). (iii) Inclusive Term Count: n = (Last - First)/d + 1.",
+        traps: "Trap 1 — Off-by-One Errors in Inclusive Counting: Multiples of 4 from 12 to 96 inclusive is (96 - 12)/4 + 1 = 22 terms, NOT 21. Guardrail: Always add +1. | Trap 2 — Adding +25% and -20% Instead of Multiplying 1.25 * 0.80 = 1.00.",
+        triage: "Target Pace: 1.7–1.9 mins/Q. Note that GMAT Focus eliminates Geometry completely, increasing weight on sequences, functions, and statistics."
+      }
+    }[mod.id] || {};
+    const paras = [
+      mod.overview[0] || "",
+      mod.overview[1] || "",
+      extra.taxonomy || "",
+      extra.theorems || "",
+      extra.traps || "",
+      extra.triage || ""
+    ];
+    return typeof window.formatSixPillarBlocks === "function"
+      ? window.formatSixPillarBlocks(paras)
+      : paras.map(p => `<p>${p}</p>`).join("");
+  };
+
   window.renderTab1 = function (el) {
     const host = el || document.getElementById("main-workspace") || document.querySelector("main");
     if (!host) return;
@@ -227,7 +273,7 @@
                 <span class="text-xs font-extrabold uppercase text-indigo-600 dark:text-indigo-300">COMPREHENSIVE CHAPTER OVERVIEW &amp; CONCEPT BRIDGE</span>
                 <span class="px-2.5 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-500/20 text-indigo-700 dark:text-indigo-300 text-[10px] font-bold">${scaleChip}</span>
               </div>
-              ${mod.overview.map(p => `<p class="text-xs md:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">${p}</p>`).join("")}
+              ${_gmatQrSixPillars(mod)}
             </div>
           ` : `
             <div class="space-y-4">

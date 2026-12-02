@@ -452,6 +452,63 @@
   window._GMAC_VR_MODE = "theory";
   window._GMAC_VR_ANS = {};
 
+  const _gmatVrSixPillars = (modObj, idx) => {
+    const guides = [
+      [
+        modObj.overview[0],
+        modObj.overview[1],
+        "[Cluster A: Defender Assumptions (Ruling Out Alternative Causes)] Eliminating external confounders that would invalidate a causal conclusion. [Cluster B: Bridge Assumptions (Connecting Premise to New Conclusion Term)] Supplying the unstated link between evidence and claim. [Cluster C: Plan-Feasibility Assumptions] Confirming no fatal obstacle blocks the proposed policy.",
+        "(i) Negation Test Law: Logically negate the candidate choice ('some' -> 'none'; 'will' -> 'may not'); if the conclusion collapses, the choice is a Necessary Assumption. (ii) Modesty Law: Necessary assumptions are minimal essential requirements, rarely sweeping 'all/always' claims.",
+        "Trap 1 — Picking a Sufficient Overkill Statement That Guarantees the Conclusion Instead of One Required by It. Guardrail: Apply the Negation Test strictly. | Trap 2 — Out-of-Scope Industry Comparisons.",
+        "Target Pace: 1.8–2.0 mins/CR (23 VR questions in 45 mins, zero Sentence Correction on GMAT Focus)."
+      ],
+      [
+        modObj.overview[0],
+        modObj.overview[1],
+        "[Cluster A: Formal Conditional Chains (A -> B -> C)] Linking multi-step premises deductively. [Cluster B: Contrapositive Triggers (~B -> ~A)] Deriving guaranteed negative conclusions. [Cluster C: Exclusive Set & Quantifier Bridges] Connecting 'All X are Y' with 'No Y is Z'.",
+        "(i) Sufficient Bridge Law: Premise + Sufficient Assumption => 100% Deductive Certainty of Conclusion. (ii) Contrapositive Law: 'If A then B' is identical to 'If not B then not A' (never 'If B then A').",
+        "Trap 1 — Reversing Conditional Direction (Inferring 'If B then A' from 'All A are B'). Guardrail: Write arrows A -> B on your scratchpad. | Trap 2 — Choosing a Weakened Partial Link That Leaves Loopholes.",
+        "Target Pace: 1.7–1.9 mins/CR. Spot the unlinked term in the conclusion first and scan choices for that exact term."
+      ],
+      [
+        modObj.overview[0],
+        modObj.overview[1],
+        "[Cluster A: Causal & Self-Selection Weakening] Exposing third-factor confounders, reverse causality, or biased samples. [Cluster B: Control-Group Strengthening] Demonstrating that where the cause is absent, the effect vanishes. [Cluster C: Statistical & Rate-vs-Count Flaws] Catching shifts between percentages and raw numbers.",
+        "(i) Causal Triangulation Law: To prove X -> Y, rule out Z -> {X, Y} and Y -> X. (ii) Polarity Lock Law: Write '+S' or '-W' on your scratchpad before reading choices to prevent polarity flips.",
+        "Trap 1 — Falling for a Vivid Weakener on a Strengthen Question (or Vice Versa). Guardrail: Mark +S / -W before scanning options. | Trap 2 — Confusing Rate Per Mile/Capita with Absolute Totals.",
+        "Target Pace: 1.8–2.0 mins/CR. Eliminate choices that discuss unrelated time periods or unlinked competitor benchmarks."
+      ],
+      [
+        modObj.overview[0],
+        modObj.overview[1],
+        "[Cluster A: Boldface Structural Role Mapping] Distinguishing Main Conclusion, Intermediate Conclusion, Supporting Premise, and Opposing Concession. [Cluster B: Evaluate-the-Argument Variance Test] Selecting the question whose 'Yes' vs 'No' answers swing conclusion validity. [Cluster C: Resolve-the-Paradox Reconciliation] Explaining two conflicting facts simultaneously.",
+        "(i) 'Therefore' Direction Law: Between two boldfaced claims A and B, whichever follows 'Therefore' is the Conclusion supported by the other. (ii) Simultaneous Paradox Law: A valid resolution must allow BOTH conflicting facts to hold at once.",
+        "Trap 1 — Labeling an Intermediate Conclusion as a Pure Premise (or Main Conclusion). Guardrail: Check whether the statement both receives support AND gives support. | Trap 2 — Picking a Paradox Choice That Explains Only Half the Discrepancy.",
+        "Target Pace: 2.0–2.3 mins/CR. Boldface and Evaluate dominate the 705–805 adaptive band—map structure before reading choices."
+      ],
+      [
+        modObj.overview[0],
+        modObj.overview[1],
+        "[Cluster A: Primary Purpose & Main Idea Synthesis] Capturing the central thesis across all paragraphs without getting stuck in Paragraph-1 background. [Cluster B: Rhetorical Function & Paragraph Role] Explaining why the author cites a specific study or historical counterexample. [Cluster C: Author Attitude vs. Cited Critics] Tracking transition pivots ('However', 'Yet', 'Recent findings').",
+        "(i) Pivot-Anchor Law: The author's true thesis almost always appears immediately after a contrastive transition ('However', 'Yet', 'Nevertheless'). (ii) Function-Anchor Law: Read the claim sentence right before an example to determine its rhetorical role.",
+        "Trap 1 — Attributing a Cited Scholar's View to the Author When the Author Later Rebuts It. Guardrail: Tag claims as [Conventional View] vs. [Author]. | Trap 2 — Choosing Narrow Detail Summaries as the Passage's Primary Purpose.",
+        "Target Pace: 2.5 mins active structural read + 1.5 mins/Q (3–4 Qs per passage)."
+      ],
+      [
+        modObj.overview[0],
+        modObj.overview[1],
+        "[Cluster A: Strict Textual Inference ('Must Be True')] Deriving defensible paraphrases directly entailed by passage premises. [Cluster B: Detail & Quantifier Precision] Auditing 'fewer than 15%', 'only', 'unlike', and comparative bounds. [Cluster C: Analogous Principle Application] Applying a passage's mechanism to a new business or scientific scenario.",
+        "(i) Courtroom Warrant Law: Every valid RC Inference choice must be provable from one or two explicit sentences without outside assumptions. (ii) Quantifier Complement Law: 'Fewer than 15% contained X' strictly implies 'Over 85% lacked X'.",
+        "Trap 1 — Selecting Choices with Extreme Absolutes ('always', 'never', 'solely', 'permanently') When the Text Is Qualified. Guardrail: Eliminate absolute modifiers immediately. | Trap 2 — True-in-Passage Detail That Answers the Wrong Paragraph.",
+        "Target Pace: 1.6–1.9 mins/Q. Verify every inference word-for-word against its anchor sentence."
+      ]
+    ];
+    const paras = guides[idx] || guides[0];
+    return typeof window.formatSixPillarBlocks === "function"
+      ? window.formatSixPillarBlocks(paras)
+      : modObj.overview.map(p => `<p>${p}</p>`).join("");
+  };
+
   window.renderTab3 = function (el) {
     const host = el || document.getElementById("main-workspace") || document.querySelector("main");
     if (!host) return;
@@ -507,7 +564,7 @@
                   <span class="text-xs font-extrabold uppercase text-indigo-600">COMPREHENSIVE VERBAL OVERVIEW &amp; CONCEPT BRIDGE</span>
                   <span class="px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700 text-[10px] font-bold">${scaleChip}</span>
                 </div>
-                ${mod.overview.map(p => `<p class="text-xs md:text-sm text-slate-700 leading-relaxed">${p}</p>`).join("")}
+                ${_gmatVrSixPillars(mod, window._GMAC_VR_IDX)}
               </div>
             ` : `
               <div class="space-y-4">
