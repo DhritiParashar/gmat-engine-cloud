@@ -2,85 +2,20 @@ import hashlib, json
 from sqlalchemy import text
 
 SCHEMA_MIGRATION_SQL = [
-    try:
-        "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS source_type VARCHAR(32) DEFAULT 'OFFICIAL_PYQ'",
-    except Exception:
-        try:
-            "ALTER TABLE ipm_questions ADD COLUMN source_type VARCHAR(32) DEFAULT 'OFFICIAL_PYQ'",
-        except Exception:
-            pass
-    try:
-        "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS book_title VARCHAR(160) DEFAULT ''",
-    except Exception:
-        try:
-            "ALTER TABLE ipm_questions ADD COLUMN book_title VARCHAR(160) DEFAULT ''",
-        except Exception:
-            pass
-    try:
-        "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS chapter_name VARCHAR(160) DEFAULT ''",
-    except Exception:
-        try:
-            "ALTER TABLE ipm_questions ADD COLUMN chapter_name VARCHAR(160) DEFAULT ''",
-        except Exception:
-            pass
-    try:
-        "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS paper_slot VARCHAR(80) DEFAULT ''",
-    except Exception:
-        try:
-            "ALTER TABLE ipm_questions ADD COLUMN paper_slot VARCHAR(80) DEFAULT ''",
-        except Exception:
-            pass
-    try:
-        "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS passage_group_id VARCHAR(64) DEFAULT ''",
-    except Exception:
-        try:
-            "ALTER TABLE ipm_questions ADD COLUMN passage_group_id VARCHAR(64) DEFAULT ''",
-        except Exception:
-            pass
-    try:
-        "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS passage_order INTEGER DEFAULT 1",
-    except Exception:
-        try:
-            "ALTER TABLE ipm_questions ADD COLUMN passage_order INTEGER DEFAULT 1",
-        except Exception:
-            pass
-    try:
-        "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS solution_rubric_json TEXT DEFAULT '{}'",
-    except Exception:
-        try:
-            "ALTER TABLE ipm_questions ADD COLUMN solution_rubric_json TEXT DEFAULT '{}'",
-        except Exception:
-            pass
-    try:
-        "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS content_hash VARCHAR(64) DEFAULT ''",
-    except Exception:
-        try:
-            "ALTER TABLE ipm_questions ADD COLUMN content_hash VARCHAR(64) DEFAULT ''",
-        except Exception:
-            pass
+    "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS source_type VARCHAR(32) DEFAULT 'OFFICIAL_PYQ'",
+    "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS book_title VARCHAR(160) DEFAULT ''",
+    "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS chapter_name VARCHAR(160) DEFAULT ''",
+    "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS paper_slot VARCHAR(80) DEFAULT ''",
+    "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS passage_group_id VARCHAR(64) DEFAULT ''",
+    "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS passage_order INTEGER DEFAULT 1",
+    "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS solution_rubric_json TEXT DEFAULT '{}'",
+    "ALTER TABLE ipm_questions ADD COLUMN IF NOT EXISTS content_hash VARCHAR(64) DEFAULT ''",
     "CREATE INDEX IF NOT EXISTS idx_ipm_q_source_type ON ipm_questions (source_type)",
     "CREATE INDEX IF NOT EXISTS idx_ipm_q_chapter ON ipm_questions (chapter_name)",
     "CREATE INDEX IF NOT EXISTS idx_ipm_q_group ON ipm_questions (passage_group_id)"
 ]
 
 def ensure_postgrad_schema(engine):
-    TO_PG_SCHEMA_MIGRATION_V1
-    
-    if "postgresql" in str(engine.url).lower() or "postgres" in str(engine.url).lower():
-        with engine.begin() as m_conn:
-            for ddl in [
-                "ALTER TABLE questions ADD COLUMN IF NOT EXISTS is_pyq BOOLEAN DEFAULT FALSE",
-                "ALTER TABLE questions ADD COLUMN IF NOT EXISTS pyq_year VARCHAR(32)",
-                "ALTER TABLE questions ADD COLUMN IF NOT EXISTS pyq_exam VARCHAR(64)",
-                "ALTER TABLE questions ADD COLUMN IF NOT EXISTS source_tag VARCHAR(64)",
-                "CREATE UNIQUE INDEX IF NOT EXISTS idx_questions_q_code_unique ON questions (q_code)"
-            ]:
-                try:
-                    m_conn.execute(text(ddl))
-                except Exception:
-                    pass
-    pt Exception:
-    pass
     with engine.begin() as conn:
         for stmt in SCHEMA_MIGRATION_SQL:
             try:
