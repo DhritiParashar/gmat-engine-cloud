@@ -219,6 +219,80 @@
       : paras.map(p => `<p>${p}</p>`).join("");
   };
 
+  const _gmatQrFullElaboration = (mod) => {
+    const refMap = {
+      "gmac_qr_alg": "GMAT-MOD-ALG",
+      "gmac_qr_rates": "GMAT-MOD-RATE",
+      "gmac_qr_num": "GMAT-MOD-NUM",
+      "gmac_qr_comb": "GMAT-MOD-COMB",
+      "gmac_qr_func": "GMAT-MOD-SEQ"
+    };
+    const ref = (window.IPM_CHAPTER_REFRESHERS || {})[refMap[mod.id]] || {};
+    const metrics = ref.examMetrics || { weightage: "4–6 Qs / 21", targetPace: "2.0 mins / Q", format: "5-Choice PS (Zero Geo)", strategy: "Back-Solving & Pruning" };
+    const prereqs = ref.prerequisites || [];
+    const principles = ref.corePrinciples || [];
+    const examples = mod.examples || [];
+
+    return `
+      ${_gmatQrFullElaboration(mod)}
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2 text-xs">
+        <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <div class="text-[10px] font-bold uppercase text-slate-400">Exam Weightage</div>
+          <div class="font-extrabold text-slate-900 dark:text-white mt-0.5">${metrics.weightage}</div>
+        </div>
+        <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <div class="text-[10px] font-bold uppercase text-slate-400">Target Pace</div>
+          <div class="font-extrabold text-emerald-600 mt-0.5">${metrics.targetPace}</div>
+        </div>
+        <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <div class="text-[10px] font-bold uppercase text-slate-400">GMAT Format</div>
+          <div class="font-extrabold text-indigo-600 mt-0.5">${metrics.format}</div>
+        </div>
+        <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <div class="text-[10px] font-bold uppercase text-slate-400">705+ Strategy</div>
+          <div class="font-extrabold text-amber-600 mt-0.5">${metrics.strategy}</div>
+        </div>
+      </div>
+
+      ${prereqs.length ? `
+        <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-amber-200 dark:border-amber-800/60 space-y-2">
+          <div class="text-[11px] font-extrabold uppercase tracking-wide text-amber-700 dark:text-amber-300">Prerequisites &amp; Foundational Identities to Refresh</div>
+          <ul class="list-disc list-inside text-xs text-slate-700 dark:text-slate-300 space-y-1.5 leading-relaxed">
+            ${prereqs.map(p => `<li>${p}</li>`).join("")}
+          </ul>
+        </div>
+      ` : ""}
+
+      ${principles.length ? `
+        <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-indigo-200 dark:border-indigo-800/60 space-y-2">
+          <div class="text-[11px] font-extrabold uppercase tracking-wide text-indigo-700 dark:text-indigo-300">Core Principles, Theorems &amp; GMAC Execution Laws</div>
+          <div class="space-y-2">
+            ${principles.map((rule, i) => `
+              <div class="p-3 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs text-slate-800 dark:text-slate-200 leading-relaxed">
+                <strong class="text-indigo-700 dark:text-indigo-300">Law ${i + 1}:</strong> ${rule}
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      ` : ""}
+
+      ${examples.length ? `
+        <div class="p-4 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-800 space-y-2.5">
+          <div class="text-[11px] font-extrabold uppercase tracking-wide text-emerald-800 dark:text-emerald-300">Step-by-Step Worked Examples (${examples.length} Solved Walkthroughs)</div>
+          ${examples.map((ex, i) => `
+            <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-emerald-200 dark:border-emerald-800/60 space-y-1.5 text-xs">
+              <div class="font-extrabold text-slate-900 dark:text-white">Example ${i + 1}: ${ex.q}</div>
+              <ol class="list-decimal list-inside space-y-1 text-slate-700 dark:text-slate-300">
+                ${(ex.steps || []).map(s => `<li>${s}</li>`).join("")}
+              </ol>
+            </div>
+          `).join("")}
+        </div>
+      ` : ""}
+    `;
+  };
+
   window.renderTab1 = function (el) {
     const host = el || document.getElementById("main-workspace") || document.querySelector("main");
     if (!host) return;
