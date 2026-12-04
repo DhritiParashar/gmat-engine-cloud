@@ -176,7 +176,7 @@
       alert("Detailed item snapshot is ready immediately upon completing a mock session.");
       return;
     }
-    const candidate = (window.CURRENT_USER && window.CURRENT_USER.name) ? window.CURRENT_USER.name : "Dina Shah";
+    const candidate = (window.CURRENT_USER && window.CURRENT_USER.name) ? window.CURRENT_USER.name : "Student";
     const dateStr = st.dateStr || new Date().toLocaleDateString("en-GB");
     let correct = 0, wrong = 0, unattempted = 0;
 
