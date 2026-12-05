@@ -9,7 +9,7 @@
       sectionsLine: "GOALisB 805 Exam Simulator • QR (21 Qs • 45m) • VR (23 Qs • 45m) • DI (20 Qs • 45m) • 205–805 Scale",
       patternLine: "64 Qs | 135 Mins | Up to 3 Review Edits/Section",
       markingLine: "Computer-Adaptive (205–805 Scale) | Unanswered Penalty Active",
-      serialPrefix: "GMAT-FOCUS64",
+      serialPrefix: "GOALISB80564",
       mockTitle: "Full GOALisB 805 Exam Simulator Simulation (64 Qs • 135 Mins)",
       mockDesc: "QR (21 Qs • 45m) + VR (23 Qs • 45m) + DI (20 Qs • 45m) on the 205–805 scale with 5 choices (A–E) & up to 3 Review Edits/section.",
       qsCount: "64 Questions",
@@ -18,10 +18,10 @@
       s1: "Quantitative Reasoning (21 Qs • 45m)",
       s2: "Verbal Reasoning (23 Qs • 45m)",
       s3: "Data Insights (20 Qs • 45m)",
-      vSide: "GMAT™ FOCUS VERBAL STUDIO (23 Qs • 45m • ZERO SC)",
-      vBadge: "GMAT™ FOCUS VERBAL (CR & RC • ZERO SC)",
+      vSide: "GOALISB 805 VERBAL STUDIO (23 Qs • 45m • ZERO SC)",
+      vBadge: "GOALISB 805 VERBAL (CR & RC • ZERO SC)",
       bannerBg: "#eef2ff", bannerBorder: "#c7d2fe", bannerColor: "#312e81",
-      bannerText: "🎯 Active Track: GOALisB 805 Edition Official — 64 Qs • 135 Mins • 205–805 Scale (QR + VR + DI)",
+      bannerText: "🎯 Active Track: GOALisB 805 Edition — 64 Qs • 135 Mins • 205–805 Scale (QR + VR + DI)",
       sprints: [
         { tag: "QUANT SECTIONAL • 45 MINS", title: "Quantitative Reasoning (Zero Geometry • 21 Qs • 45m)", desc: "Problem Solving (Choices A–E) across Algebra, Arithmetic, Number Properties & Word Problems (60–90 Scale).", meta: "21 Qs • 45m" },
         { tag: "VERBAL SECTIONAL • 45 MINS", title: "Verbal Reasoning CR & RC Clinic (23 Qs • 45m)", desc: "Zero-Sentence-Correction Critical Reasoning & Analytical Reading Comprehension simulation (60–90 Scale).", meta: "23 Qs • 45m" },
@@ -574,7 +574,7 @@
               <button type="button" onclick="window._GMAC_VR_MODE='drills'; window.renderTab3();"
                 style="background-color:${!isTheory ? '#4f46e5' : '#f1f5f9'};color:${!isTheory ? '#ffffff' : '#1e293b'};"
                 class="px-4 py-2 rounded-full text-xs font-extrabold cursor-pointer">
-                Worked Walkthroughs &amp; Official VR Drills (${mod.examples.length + mod.drills.length})
+                Worked Walkthroughs &amp; Core VR Drills (${mod.examples.length + mod.drills.length})
               </button>
             </div>
 
@@ -985,7 +985,7 @@
 
             <div style="background:linear-gradient(135deg,#eef2ff,#ecfdf5);border:1px solid #a5b4fc;" class="p-4 rounded-2xl flex flex-wrap justify-between items-center gap-3 text-xs">
               <div>
-                <div class="text-[10px] font-extrabold uppercase text-indigo-700">GLOBAL GRAD SUITE &bull; GMAC GMAT &harr; ETS GRE CONCORDANCE</div>
+                <div class="text-[10px] font-extrabold uppercase text-indigo-700">GLOBAL GRAD SUITE &bull; 805 SCALE ↔ 340 SCALE CONCORDANCE</div>
                 <div class="text-sm font-black text-slate-900 mt-0.5">GOALisB 805 ${Math.min(805, Math.max(205, Math.round((205 + norm * 600 - 5) / 10) * 10 + 5))} / 805 &asymp; Equivalent ETS GRE: <span class="text-emerald-700">${greEq} / 340</span></div>
               </div>
               <a href="${greUrl}" class="px-3.5 py-2 rounded-xl bg-indigo-600 text-white font-extrabold no-underline">Compare in GRE Portal &rarr;</a>
@@ -1078,13 +1078,13 @@
       const txt = (node.textContent || "").trim();
       if (
         txt === "GMAT VERBAL REASONING MODULES (7 CHAPTERS)" ||
-        txt === "GMAT™ FOCUS VERBAL STUDIO (23 Qs • 45m • ZERO SC)" ||
+        txt === "GOALISB 805 VERBAL STUDIO (23 Qs • 45m • ZERO SC)" ||
         txt === "Core Syllabus & Topic Mastery (OG) VERBAL BANK (CR & RC)" ||
         txt === "GMAC® EXECUTIVE ASSESSMENT (EA) VERBAL (14 Qs • 30m)"
       ) {
         if (node.textContent !== m.vSide) node.textContent = m.vSide;
       }
-      if (/^(GMAT VERBAL STUDIO|GMAT™ FOCUS VERBAL|GMAC® OG VERBAL|GMAC® EA VERBAL)\s*\(CR & RC/i.test(txt)) {
+      if (/^(GMAT VERBAL STUDIO|GOALISB 805 VERBAL|GMAC® OG VERBAL|GMAC® EA VERBAL)\s*\(CR & RC/i.test(txt)) {
         const suffix = txt.includes("• MODULE") ? txt.slice(txt.indexOf("• MODULE")) : "";
         const nextTxt = suffix ? `${m.vBadge} ${suffix}` : m.vBadge;
         if (node.textContent !== nextTxt) node.textContent = nextTxt;

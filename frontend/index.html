@@ -41,7 +41,7 @@
   const _nativeAlert = window.alert ? window.alert.bind(window) : null;
   window.alert = function (msg) {
     const s = String(msg || "");
-    if (/Starting Full GMAT|Starting GMAC|GMAT-FOCUS|GMAC-OG|GMAC-EA|Proctored.*Simulation/i.test(s)) {
+    if (/Starting Full GMAT|Starting GMAC|GOALISB805|GMAC-OG|GMAC-EA|Proctored.*Simulation/i.test(s)) {
       setTimeout(() => window.startGmatUnifiedMock && window.startGmatUnifiedMock(/Sprint|Sectional/i.test(s)), 0);
       return;
     }

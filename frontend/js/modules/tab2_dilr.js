@@ -229,10 +229,10 @@
 
     const modeCfg = [
       {
-        sideHdr: "GMAT™ FOCUS DATA INSIGHTS STUDIO (5 PILLARS • 20 Qs • 45m)",
-        badge: `GMAT™ FOCUS DATA INSIGHTS • PILLAR ${window._GMAC_DI_IDX + 1} OF 5`,
+        sideHdr: "GOALISB 805 DATA INSIGHTS STUDIO (5 PILLARS • 20 Qs • 45m)",
+        badge: `GOALISB 805 DATA INSIGHTS • PILLAR ${window._GMAC_DI_IDX + 1} OF 5`,
         chip: "GOALisB 805 • 205–805 Scale",
-        note: "Official GOALisB 805 Edition: 20 Questions in 45 Minutes • 60–90 Sectional Scale • On-Screen Calculator Permitted."
+        note: "GOALisB 805 Edition: 20 Questions in 45 Minutes • 60–90 Sectional Scale • On-Screen Calculator Permitted."
       },
       {
         sideHdr: "Core Syllabus & Topic Mastery (OG) DATA INSIGHTS BANK (5 PILLARS)",
@@ -247,8 +247,8 @@
         note: "GOALisB 200 Executive Track: Integrated Reasoning (12 Questions in 30 Minutes • Multi-Source, Table, Graphics & Two-Part Analysis; DS sits in EA Quant)."
       }
     ][mIdx] || {
-      sideHdr: "GMAT™ FOCUS DATA INSIGHTS STUDIO (5 PILLARS • 20 Qs • 45m)",
-      badge: `GMAT™ FOCUS DATA INSIGHTS • PILLAR ${window._GMAC_DI_IDX + 1} OF 5`,
+      sideHdr: "GOALISB 805 DATA INSIGHTS STUDIO (5 PILLARS • 20 Qs • 45m)",
+      badge: `GOALISB 805 DATA INSIGHTS • PILLAR ${window._GMAC_DI_IDX + 1} OF 5`,
       chip: "GOALisB 805 • 205–805 Scale",
       note: ""
     };
@@ -289,7 +289,7 @@
           <div class="flex flex-wrap gap-2">
             <button type="button" onclick="window._GMAC_DI_MODE='theory'; window.renderTab2();"
               class="px-4 py-2 rounded-full text-xs font-extrabold cursor-pointer ${isTheory ? 'bg-indigo-600 text-white shadow' : 'bg-slate-100 text-slate-700'}">
-              Chapter Refresher &amp; Official Strategy
+              Chapter Refresher &amp; Core Strategy
             </button>
             <button type="button" onclick="window._GMAC_DI_MODE='drills'; window.renderTab2();"
               class="px-4 py-2 rounded-full text-xs font-extrabold cursor-pointer ${!isTheory ? 'bg-indigo-600 text-white shadow' : 'bg-slate-100 text-slate-700'}">
