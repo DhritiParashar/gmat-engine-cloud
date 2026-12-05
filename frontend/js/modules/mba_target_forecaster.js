@@ -140,7 +140,7 @@
           unit: "Focus Pts",
           fullMinQs: 64,
           bpIndex: 0,
-          fullBpTitle: "Full GMAT Focus Official Simulation (64 Qs • 135 Mins)",
+          fullBpTitle: "Full GMAT Focus Format Simulation (64 Qs • 135 Mins)",
           fullBpDesc: "QR (21 Qs • 45m) + VR (23 Qs • 45m) + DI (20 Qs • 45m) on the 205–805 scale with 5 choices (A–E) & up to 3 Review Edits/section.",
           fullMins: 135,
           sprints: [

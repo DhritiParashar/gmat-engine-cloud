@@ -76,11 +76,11 @@
   }
 
   function getMode() {
-    let key = "FOCUS", label = "GMAT™ FOCUS OFFICIAL (64 QS)", qs = 64, mins = 135, minS = 205, maxS = 805;
+    let key = "FOCUS", label = "GMAT™ Focus Format (64 QS)", qs = 64, mins = 135, minS = 205, maxS = 805;
     document.querySelectorAll("button").forEach(b => {
       if ((b.className || "").split(/\s+/).includes("bg-indigo-600")) {
         const t = txt(b);
-        if (/Official Guide/i.test(t)) { key = "OG"; label = "GMAC® OFFICIAL GUIDE LAB (45 QS)"; qs = 45; mins = 90; }
+        if (/Core Syllabus/i.test(t)) { key = "OG"; label = "Core Syllabus & Topic Mastery LAB (45 QS)"; qs = 45; mins = 90; }
         else if (/Executive Assessment/i.test(t)) { key = "EA"; label = "GMAC® EXECUTIVE ASSESSMENT (40 QS)"; qs = 40; mins = 90; minS = 100; maxS = 200; }
       }
     });
@@ -144,7 +144,7 @@ function pushItem(q, i, fallbackSec, isCurated) {
     prompt: stem,
     opts: fOpts,
     ans: Math.max(0, Math.min(fOpts.length - 1, ans)),
-    exp: String(q.explanation || "Verified GMAT™ Focus official solution.")
+    exp: String(q.explanation || "Verified GMAT™ Focus Format solution.")
   };
   all.push(item);
   if (sec === "DI") DI.push(item); else if (sec === "VR") VR.push(item); else QR.push(item);
@@ -338,7 +338,7 @@ return document.getElementById("main-workspace") || document.querySelector("main
 
     const dateParts = (att.date || new Date().toLocaleDateString()).replace(/\//g, "");
     const reportId = `GMAT-${mk}-${dateParts}-#0${idx + 1}`;
-    const modeTitle = mk === "OG" ? "GMAC® Official Guide Lab (45 Qs)" : (mk === "EA" ? "GMAC® Executive Assessment (40 Qs)" : "GMAT™ Focus Official (64 Qs)");
+    const modeTitle = mk === "OG" ? "Core Syllabus & Topic Mastery Lab (45 Qs)" : (mk === "EA" ? "GMAC® Executive Assessment (40 Qs)" : "GMAT™ Focus Format Simulator (64 Qs)");
     const allocMins = mk === "FOCUS" ? "135m 00s" : "90m 00s";
 
     const rows = review.map((r, i) => {
@@ -890,6 +890,8 @@ return document.getElementById("main-workspace") || document.querySelector("main
   }, 4000);
 })();
 <\/script>
+
+<footer style="margin-top:28px;padding:12px 16px;text-align:center;font-size:11px;color:#64748b;border-top:1px solid #e2e8f0;">GMAT™, GMAC®, and Executive Assessment™ are registered trademarks of the Graduate Management Admission Council (GMAC). GOALisB is an independent test-preparation platform and is not affiliated with, endorsed, or approved by GMAC. All practice items and simulators are original GOALisB creations.</footer>
 </body>
 </html>`);
     w.document.close();
@@ -1143,7 +1145,7 @@ if (/^[1-7]\./.test(t)) {
   return;
 }
 
-if (/GMAT™ Focus Official|Official Guide|Executive Assessment/i.test(t)) {
+if (/GMAT™ Focus Format|Core Syllabus|Executive Assessment/i.test(t)) {
   setTimeout(() => { if (getTab() === "TAB4") renderTab4Gre(true); }, 30);
   return;
 }
@@ -2436,10 +2438,10 @@ renderTab4Gre(false);
       marking: "Computer-Adaptive (205&ndash;805 Scale) | Unanswered Penalty Active"
     },
     {
-      label: "GMAC&reg; Official Guide (OG) Lab",
-      title: "GMAC&reg; Official Guide (OG) Lab",
+      label: "GMAC&reg; Core Syllabus & Topic Mastery Lab",
+      title: "GMAC&reg; Core Syllabus & Topic Mastery Lab",
       sub: "(OG 2025&ndash;26 Taxonomy)",
-      sections: "GMAC&reg; Official Guide &bull; Problem Solving &bull; Data Sufficiency &bull; MSR/TPA/GI/TA &bull; CR &amp; RC",
+      sections: "GMAC&reg; Core Syllabus &bull; Problem Solving &bull; Data Sufficiency &bull; MSR/TPA/GI/TA &bull; CR &amp; RC",
       pattern: "Official OG Difficulty Bands (Easy / Medium / Hard) | Concept + Distractor Audit",
       marking: "GMAC&reg; Official Rubric | Deep Distractor &amp; Elimination Mastery"
     },

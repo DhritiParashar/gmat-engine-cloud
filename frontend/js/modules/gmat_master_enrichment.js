@@ -47,11 +47,11 @@
   }
 
   function getMode() {
-    let key = "FOCUS", label = "GMAT™ FOCUS OFFICIAL (64 QS)", qs = 64, mins = 135, minS = 205, maxS = 805;
+    let key = "FOCUS", label = "GMAT™ Focus Format (64 QS)", qs = 64, mins = 135, minS = 205, maxS = 805;
     document.querySelectorAll("button").forEach(b => {
       if ((b.className || "").split(/\s+/).includes("bg-indigo-600")) {
         const t = txt(b);
-        if (/Official Guide/i.test(t)) { key = "OG"; label = "GMAC® OFFICIAL GUIDE LAB (45 QS)"; qs = 45; mins = 90; }
+        if (/Core Syllabus/i.test(t)) { key = "OG"; label = "Core Syllabus & Topic Mastery LAB (45 QS)"; qs = 45; mins = 90; }
         else if (/Executive Assessment/i.test(t)) { key = "EA"; label = "GMAC® EXECUTIVE ASSESSMENT (40 QS)"; qs = 40; mins = 90; minS = 100; maxS = 200; }
       }
     });

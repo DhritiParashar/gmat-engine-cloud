@@ -5,16 +5,16 @@
   const MODES = [
     {
       id: "GMAT_FOCUS",
-      short: "GMAT™ FOCUS OFFICIAL",
-      sectionsLine: "GMAT™ Focus Official • QR (21 Qs • 45m) • VR (23 Qs • 45m) • DI (20 Qs • 45m) • 205–805 Scale",
+      short: "GMAT™ Focus Format",
+      sectionsLine: "GMAT™ Focus Format • QR (21 Qs • 45m) • VR (23 Qs • 45m) • DI (20 Qs • 45m) • 205–805 Scale",
       patternLine: "64 Qs | 135 Mins | Up to 3 Review Edits/Section",
       markingLine: "Computer-Adaptive (205–805 Scale) | Unanswered Penalty Active",
       serialPrefix: "GMAT-FOCUS64",
-      mockTitle: "Full GMAT™ Focus Official Simulation (64 Qs • 135 Mins)",
+      mockTitle: "Full GMAT™ Focus Format Simulation (64 Qs • 135 Mins)",
       mockDesc: "QR (21 Qs • 45m) + VR (23 Qs • 45m) + DI (20 Qs • 45m) on the 205–805 scale with 5 choices (A–E) & up to 3 Review Edits/section.",
       qsCount: "64 Questions",
       clockStr: "135:00 Minutes (Paused)",
-      scaleName: "GMAT™ Focus Official (205–805 Scale)",
+      scaleName: "GMAT™ Focus Format (205–805 Scale)",
       s1: "Quantitative Reasoning (21 Qs • 45m)",
       s2: "Verbal Reasoning (23 Qs • 45m)",
       s3: "Data Insights (20 Qs • 45m)",
@@ -32,24 +32,24 @@
     {
       id: "GMAC_OG",
       short: "GMAC® OG LAB",
-      sectionsLine: "GMAC® Official Guide • Problem Solving • Data Sufficiency • MSR/TPA/GI/TA • CR & RC",
+      sectionsLine: "Core Syllabus & Topic Mastery • Problem Solving • Data Sufficiency • MSR/TPA/GI/TA • CR & RC",
       patternLine: "Official OG Difficulty Bands (Easy / Medium / Hard) | Concept + Distractor Audit",
       markingLine: "GMAC® Official Rubric | Deep Distractor & Elimination Mastery",
       serialPrefix: "GMAC-OG45",
-      mockTitle: "GMAC® Official Guide (OG) Mixed Benchmark (45 Qs • 90 Mins)",
-      mockDesc: "Official Guide Problem Solving + Data Sufficiency + MSR/TPA + CR/RC calibrated across Easy, Medium & Hard OG bands.",
+      mockTitle: "Core Syllabus & Topic Mastery (OG) Mixed Benchmark (45 Qs • 90 Mins)",
+      mockDesc: "Core Syllabus Problem Solving + Data Sufficiency + MSR/TPA + CR/RC calibrated across Easy, Medium & Hard OG bands.",
       qsCount: "45 Questions",
       clockStr: "90:00 Minutes (Paused)",
-      scaleName: "GMAC® Official Guide Accuracy (0–100%)",
+      scaleName: "Core Syllabus & Topic Mastery Accuracy (0–100%)",
       s1: "OG Quantitative Reasoning (15 Qs)",
       s2: "OG Verbal CR & RC (15 Qs)",
       s3: "OG Data Insights & DS (15 Qs)",
-      vSide: "GMAC® OFFICIAL GUIDE (OG) VERBAL BANK (CR & RC)",
+      vSide: "Core Syllabus & Topic Mastery (OG) VERBAL BANK (CR & RC)",
       vBadge: "GMAC® OG VERBAL (CR & RC • ZERO SC)",
       bannerBg: "#fef3c7", bannerBorder: "#fcd34d", bannerColor: "#78350f",
-      bannerText: "📚 Active Track: GMAC® Official Guide (OG) Lab — Official Question-Bank Taxonomy & Distractor Audit",
+      bannerText: "📚 Active Track: Core Syllabus & Topic Mastery Lab — Official Question-Bank Taxonomy & Distractor Audit",
       sprints: [
-        { tag: "OG QUANT • 30 MINS", title: "OG Problem Solving Hard-Band Drill (15 Qs • 30m)", desc: "Official Guide 705+ level algebraic modeling, rates, combinatorics & number properties.", meta: "15 Qs • 30m" },
+        { tag: "OG QUANT • 30 MINS", title: "OG Problem Solving Hard-Band Drill (15 Qs • 30m)", desc: "Core Syllabus 705+ level algebraic modeling, rates, combinatorics & number properties.", meta: "15 Qs • 30m" },
         { tag: "OG DATA SUFFICIENCY • 30 MINS", title: "OG Data Sufficiency AD/BCE Mastery Set (15 Qs • 30m)", desc: "Pure Value & Yes/No statement sufficiency drills calibrated to official GMAC C-trap patterns.", meta: "15 Qs • 30m" },
         { tag: "OG DATA INSIGHTS • 30 MINS", title: "OG MSR, Two-Part & Graphics Clinic (15 Qs • 30m)", desc: "Multi-tabbed synthesis, coupled two-part grids & scatter/table interpretation drills.", meta: "15 Qs • 30m" },
         { tag: "OG VERBAL • 30 MINS", title: "OG Critical Reasoning & RC Inference Lab (15 Qs • 30m)", desc: "Necessary/Sufficient assumptions, flaw analysis & dense passage inference.", meta: "15 Qs • 30m" }
@@ -62,7 +62,7 @@
       patternLine: "40 Qs | 90 Mins (30m/Section) | Multi-Stage Adaptive (No Review Edits)",
       markingLine: "100–200 EA Scale (152+ EMBA / Wharton / Columbia / ISB PGPpro Benchmark)",
       serialPrefix: "GMAC-EA40",
-      mockTitle: "GMAC® Executive Assessment (EA) Simulation (40 Qs • 90 Mins)",
+      mockTitle: "Executive Assessment (EA) Prep Track Simulation (40 Qs • 90 Mins)",
       mockDesc: "Integrated Reasoning (12 Qs • 30m) + Verbal (14 Qs • 30m) + Quant (14 Qs • 30m) on the 100–200 Executive Assessment scale.",
       qsCount: "40 Questions",
       clockStr: "90:00 Minutes (Paused)",
@@ -73,7 +73,7 @@
       vSide: "GMAC® EXECUTIVE ASSESSMENT (EA) VERBAL (14 Qs • 30m)",
       vBadge: "GMAC® EA VERBAL (CR & RC • 14 Qs)",
       bannerBg: "#ecfdf5", bannerBorder: "#6ee7b7", bannerColor: "#064e3b",
-      bannerText: "🎓 Active Track: GMAC® Executive Assessment (EA) — 40 Qs • 90 Mins • 100–200 Scale (EMBA / ISB PGPpro)",
+      bannerText: "🎓 Active Track: Executive Assessment (EA) Prep Track — 40 Qs • 90 Mins • 100–200 Scale (EMBA / ISB PGPpro)",
       sprints: [
         { tag: "EA INTEGRATED REASONING • 30 MINS", title: "EA Integrated Reasoning Sprint (12 Qs • 30m)", desc: "Multi-Source Reasoning, Table Analysis, Graphics Interpretation & Two-Part Analysis (IR drives EA routing).", meta: "12 Qs • 30m" },
         { tag: "EA VERBAL • 30 MINS", title: "EA Verbal Reasoning Sprint (14 Qs • 30m)", desc: "Critical Reasoning & Reading Comprehension calibrated for Executive Assessment multi-stage routing.", meta: "14 Qs • 30m" },
@@ -906,7 +906,7 @@
       const pct = Math.round(50 + norm * 50);
       scoreTxt = `${pct}% OG`;
       pctTxt = pct >= 85 ? "Hard Band Ready" : (pct >= 70 ? "Medium Band Solid" : "Foundation Build");
-      tierTxt = "GMAC® Official Guide 2025–26 Mastery Readiness";
+      tierTxt = "Core Syllabus & Topic Mastery 2025–26 Mastery Readiness";
     } else {
       const ea = Math.min(200, Math.max(100, Math.round(100 + norm * 100)));
       scoreTxt = `${ea} / 200 EA`;
@@ -1023,8 +1023,8 @@
         btn.style.setProperty("border-color", isAct ? "#4f46e5" : "#cbd5e1", "important");
         btn.style.setProperty("box-shadow", isAct ? "0 4px 10px rgba(79,70,229,0.28)" : "none", "important");
       }
-      if (t.includes("Focus Official") || t.includes("Official Guide (OG)") || t.includes("Executive Assessment (EA)")) {
-        const mNum = t.includes("Official Guide") ? 1 : (t.includes("Executive Assessment") ? 2 : 0);
+      if (t.includes("Focus Official") || t.includes("Core Syllabus (OG-Aligned)") || t.includes("Executive Assessment (EA)")) {
+        const mNum = t.includes("Core Syllabus") ? 1 : (t.includes("Executive Assessment") ? 2 : 0);
         const isAct = mNum === modeIdx;
         btn.classList.remove("bg-indigo-600", "text-white", "bg-white", "text-slate-700");
         btn.style.setProperty("background-color", isAct ? "#4f46e5" : "#ffffff", "important");
@@ -1045,7 +1045,7 @@
     document.querySelectorAll("header div").forEach(el => {
       if (el.children.length === 0) {
         const st = (el.textContent || "").trim();
-        if (st.startsWith("QR (21 Qs") || st.startsWith("GMAT™ Focus Official •") || st.startsWith("GMAC® Official Guide •") || st.startsWith("GMAC® Executive Assessment •")) {
+        if (st.startsWith("QR (21 Qs") || st.startsWith("GMAT™ Focus Format •") || st.startsWith("Core Syllabus & Topic Mastery •") || st.startsWith("GMAC® Executive Assessment •")) {
           if (el.textContent !== m.sectionsLine) el.textContent = m.sectionsLine;
         }
       }
@@ -1079,7 +1079,7 @@
       if (
         txt === "GMAT VERBAL REASONING MODULES (7 CHAPTERS)" ||
         txt === "GMAT™ FOCUS VERBAL STUDIO (23 Qs • 45m • ZERO SC)" ||
-        txt === "GMAC® OFFICIAL GUIDE (OG) VERBAL BANK (CR & RC)" ||
+        txt === "Core Syllabus & Topic Mastery (OG) VERBAL BANK (CR & RC)" ||
         txt === "GMAC® EXECUTIVE ASSESSMENT (EA) VERBAL (14 Qs • 30m)"
       ) {
         if (node.textContent !== m.vSide) node.textContent = m.vSide;
@@ -1137,10 +1137,10 @@
         return;
       }
 
-      if (t.includes("Focus Official") || t.includes("Official Guide (OG)") || t.includes("Executive Assessment (EA)")) {
+      if (t.includes("Focus Official") || t.includes("Core Syllabus (OG-Aligned)") || t.includes("Executive Assessment (EA)")) {
         e.preventDefault();
         e.stopImmediatePropagation();
-        const mIdx = t.includes("Official Guide") ? 1 : (t.includes("Executive Assessment") ? 2 : 0);
+        const mIdx = t.includes("Core Syllabus") ? 1 : (t.includes("Executive Assessment") ? 2 : 0);
         window.selectExamMode(mIdx);
         return;
       }

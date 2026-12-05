@@ -7,7 +7,7 @@
 // ==============================================================================
 (function () {
   const GMAT_BLUEPRINTS = [
-    { id: "GMAT_FULL", count: 64, tag: "FULL 205–805 ADAPTIVE MOCK", title: "1. Full GMAT Focus Official Simulation (64 Qs • 135 Mins)", desc: "QR (21 Qs • 45m) + VR (23 Qs • 45m) + DI (20 Qs • 45m) on the 205–805 scale with 5 choices (A–E) & up to 3 Review Edits/section.", mins: 135, secFilter: "ALL" },
+    { id: "GMAT_FULL", count: 64, tag: "FULL 205–805 ADAPTIVE MOCK", title: "1. Full GMAT Focus Format Simulation (64 Qs • 135 Mins)", desc: "QR (21 Qs • 45m) + VR (23 Qs • 45m) + DI (20 Qs • 45m) on the 205–805 scale with 5 choices (A–E) & up to 3 Review Edits/section.", mins: 135, secFilter: "ALL" },
     { id: "GMAT_QR",   count: 21, tag: "SECTIONAL • 45 MINS",        title: "2. Quantitative Reasoning (Zero Geometry • 21 Qs • 45 Mins)", desc: "Problem Solving (Choices A–E) across Algebra, Arithmetic, Number Properties & Word Problems (60–90 Scale).", mins: 45, secFilter: "QR" },
     { id: "GMAT_VR",   count: 23, tag: "SECTIONAL • 45 MINS",        title: "3. Verbal Reasoning CR & RC Clinic (23 Qs • 45 Mins)", desc: "Zero-Sentence-Correction Critical Reasoning & Analytical Reading Comprehension simulation (60–90 Scale).", mins: 45, secFilter: "VR" },
     { id: "GMAT_DI",   count: 20, tag: "DATA INSIGHTS • 45 MINS",    title: "4. Data Insights Deep Clinic (20 Qs • 45 Mins)", desc: "Data Sufficiency (AD/BCE), Multi-Source Reasoning, Two-Part Analysis & Graphics Interpretation (60–90 Scale).", mins: 45, secFilter: "DI" },
@@ -112,7 +112,7 @@
             q: stem,
             opts: opts.slice(0, 5),
             ans: Math.min(4, Math.max(0, ansIdx)),
-            exp: q.explanation || q.solution || "Verified PostgreSQL GMAT Focus official solution."
+            exp: q.explanation || q.solution || "Verified PostgreSQL GMAT™ Focus Format solution."
           });
         });
       }

@@ -301,7 +301,7 @@
     const isTheory = window._GMAC_QR_MODE === "theory";
 
     const sideHeader = mIdx === 1
-      ? "GMAC® OFFICIAL GUIDE (OG) QUANT TAXONOMY (5 PILLARS)"
+      ? "Core Syllabus & Topic Mastery (OG) QUANT TAXONOMY (5 PILLARS)"
       : (mIdx === 2 ? "GMAC® EXECUTIVE ASSESSMENT (EA) QUANT (14 Qs • 30m)" : "GMAT™ FOCUS QUANTITATIVE (5 PILLARS • ZERO GEO)");
     const pillarPrefix = mIdx === 1
       ? `GMAC® OG QUANT • PILLAR ${window._GMAC_QR_IDX + 1} OF 5`
