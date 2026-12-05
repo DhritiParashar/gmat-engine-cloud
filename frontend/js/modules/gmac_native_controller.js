@@ -1,5 +1,5 @@
 // ==============================================================================
-// AUTHORITATIVE GMAC / GMAT FOCUS / OG / EA NATIVE TAB & MODE CONTROLLER
+// AUTHORITATIVE GMAC / 805 EDITION / OG / EA NATIVE TAB & MODE CONTROLLER
 // ==============================================================================
 (function () {
   const MODES = [
@@ -536,7 +536,7 @@
     const m = MODES[mIdx] || MODES[0];
     const mod = VR_PILLARS[window._GMAC_VR_IDX] || VR_PILLARS[0];
     const isTheory = window._GMAC_VR_MODE === "theory";
-    const scaleChip = mIdx === 1 ? "OG 2025–26 Verbal Rubric" : (mIdx === 2 ? "EA 100–200 Scale" : "GMAT Focus 205–805");
+    const scaleChip = mIdx === 1 ? "OG 2025–26 Verbal Rubric" : (mIdx === 2 ? "EA 100–200 Scale" : "GOALisB 805 Scale");
 
     host.innerHTML = `
       <div class="space-y-4">

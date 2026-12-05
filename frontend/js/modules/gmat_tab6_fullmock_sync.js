@@ -1,5 +1,5 @@
 // ==============================================================================
-// GMAT FOCUS EDITION (205-805) FULL-LENGTH-MOCK-ONLY SCORE FORECASTER (TAB 6)
+// 805 EDITION EDITION (205-805) FULL-LENGTH-MOCK-ONLY SCORE FORECASTER (TAB 6)
 // - Calibrated strictly from completed Full-Length 64-Q Mocks (score > 0)
 // - Excludes practice drills, sectional sprints, and 0-score unattempted runs
 // ==============================================================================

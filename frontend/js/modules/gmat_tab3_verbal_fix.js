@@ -1,5 +1,5 @@
 // ==============================================================================
-// GMAT FOCUS TAB 3: FULL-DEPTH VERBAL STUDIO (CR & RC • ZERO SENTENCE CORRECTION)
+// 805 EDITION TAB 3: FULL-DEPTH VERBAL STUDIO (CR & RC • ZERO SENTENCE CORRECTION)
 // - 7 Verbal Modules x 5 Worked Official-Style GMAT Walkthroughs (35 Examples)
 // - Independent Left & Right Split-Pane Scrolling + 8 Live PostgreSQL Drills/Mod
 // - Attached Bottom Live PostgreSQL Worked PYQs (6) & Practice Pool (8)

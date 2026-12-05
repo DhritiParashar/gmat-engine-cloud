@@ -1,5 +1,5 @@
 // ==============================================================================
-// GMAC OFFICIAL GMAT FOCUS / OG / EA — TAB 1: QUANTITATIVE REASONING (ZERO GEOMETRY)
+// GMAC OFFICIAL 805 EDITION / OG / EA — TAB 1: QUANTITATIVE REASONING (ZERO GEOMETRY)
 // ==============================================================================
 (function () {
   const QR_PILLARS = [
@@ -10,7 +10,7 @@
       ogMeta: "OG 2025–26 Quant Bank • Easy / Medium / Hard Discriminators",
       eaMeta: "EA Quant (14 Qs • 30m) • Core Algebraic Sufficiency & Systems",
       overview: [
-        "GMAT Focus Quantitative Reasoning (21 questions in 45 minutes, 60–90 sectional scale, zero on-screen calculator) eliminates pure Geometry entirely and moves Data Sufficiency into Data Insights. Algebraic Modeling tests multi-variable systems, quadratic roots, and absolute-value inequalities.",
+        "GOALisB 805 Quantitative Reasoning (21 questions in 45 minutes, 60–90 sectional scale, zero on-screen calculator) eliminates pure Geometry entirely and moves Data Sufficiency into Data Insights. Algebraic Modeling tests multi-variable systems, quadratic roots, and absolute-value inequalities.",
         "Concept Bridge: Because GMAT Focus is question-adaptive and allows up to 3 answer edits per section, an early careless sign error caps your difficulty trajectory. Back-solve from Choice (C) when options are clean integers, and test boundary/negative cases on inequalities."
       ],
       examples: [
@@ -302,11 +302,11 @@
 
     const sideHeader = mIdx === 1
       ? "Core Syllabus & Topic Mastery (OG) QUANT TAXONOMY (5 PILLARS)"
-      : (mIdx === 2 ? "GMAC® EXECUTIVE ASSESSMENT (EA) QUANT (14 Qs • 30m)" : "GMAT™ FOCUS QUANTITATIVE (5 PILLARS • ZERO GEO)");
+      : (mIdx === 2 ? "GMAC® EXECUTIVE ASSESSMENT (EA) QUANT (14 Qs • 30m)" : "GOALisB 805 QUANTITATIVE (5 PILLARS • ZERO GEO)");
     const pillarPrefix = mIdx === 1
       ? `GMAC® OG QUANT • PILLAR ${window._GMAC_QR_IDX + 1} OF 5`
-      : (mIdx === 2 ? `GMAC® EA QUANT • PILLAR ${window._GMAC_QR_IDX + 1} OF 5` : `GMAT™ FOCUS QR • PILLAR ${window._GMAC_QR_IDX + 1} OF 5`);
-    const scaleChip = mIdx === 1 ? "OG 2025–26 Rubric" : (mIdx === 2 ? "EA 100–200 Scale" : "GMAT Focus 205–805");
+      : (mIdx === 2 ? `GMAC® EA QUANT • PILLAR ${window._GMAC_QR_IDX + 1} OF 5` : `GOALisB 805 QR • PILLAR ${window._GMAC_QR_IDX + 1} OF 5`);
+    const scaleChip = mIdx === 1 ? "OG 2025–26 Rubric" : (mIdx === 2 ? "EA 100–200 Scale" : "GOALisB 805 Scale");
     host.style.scrollMarginTop = "220px";
 
     host.innerHTML = `

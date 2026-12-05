@@ -1,5 +1,5 @@
 // ==============================================================================
-// GMAC OFFICIAL GMAT FOCUS EDITION — TAB 2: DATA INSIGHTS STUDIO (DS, MSR, TPA, GI, TA)
+// GMAC OFFICIAL 805 EDITION EDITION — TAB 2: DATA INSIGHTS STUDIO (DS, MSR, TPA, GI, TA)
 // ==============================================================================
 (function () {
   const DI_PILLARS = [

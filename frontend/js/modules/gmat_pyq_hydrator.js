@@ -1,5 +1,5 @@
 // ==============================================================================
-// GMAT FOCUS LIVE POSTGRESQL PYQ & PRACTICE HYDRATOR + TAB 4-6 VISIBILITY GUARD
+// 805 EDITION LIVE POSTGRESQL PYQ & PRACTICE HYDRATOR + TAB 4-6 VISIBILITY GUARD
 // ==============================================================================
 (function () {
   const SYNONYM_MAP = {

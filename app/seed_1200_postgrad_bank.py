@@ -166,7 +166,7 @@ def build_gre_1200() -> list:
 
 def build_gmat_1200() -> list:
     recs = []
-    # 1. GMAT Focus Quantitative Reasoning (Zero Geometry) - 420 items
+    # 1. GOALisB 805 Quantitative Reasoning (Zero Geometry) - 420 items
     for i in range(1, 421):
         kind = i % 6
         if kind == 0:
@@ -213,7 +213,7 @@ def build_gmat_1200() -> list:
             exp = f"x^2 - 5x + {14 - rhs} = 0 => x = {x_val} (for x > 2), so 2x + 3 = {2 * x_val + 3}."
         recs.append({
             "q_code": f"GMAT1200_QR_{i:04d}", "source_type": "OFFICIAL_PYQ", "section": "QUANT_CORE",
-            "topic": "Quantitative Reasoning (Zero Geometry)", "chapter_name": "GMAT Focus QR 86+ Bank",
+            "topic": "Quantitative Reasoning (Zero Geometry)", "chapter_name": "GOALisB 805 QR 86+ Bank",
             "exam_tags": "GMAT_FOCUS,ALL", "q_type": "MCQ", "difficulty": "705+ Hard" if i % 3 == 0 else "Moderate",
             "prompt": prompt, "options": opts, "answer": "0", "explanation": exp,
             "pyq_exam": "GMAT Focus", "pyq_year": str(2023 + (i % 4))
@@ -249,7 +249,7 @@ def build_gmat_1200() -> list:
             exp = f"Operating profit = ${rev}M * {margin}% = ${ebitda}M."
             recs.append({
                 "q_code": f"GMAT1200_DI_{i:04d}", "source_type": "OFFICIAL_PYQ", "section": "DILR",
-                "topic": "Data Insights (MSR & TPA)", "chapter_name": "GMAT Focus DI 85+ Bank",
+                "topic": "Data Insights (MSR & TPA)", "chapter_name": "GOALisB 805 DI 85+ Bank",
                 "exam_tags": "GMAT_FOCUS,ALL", "q_type": "MCQ", "difficulty": "705+ Hard" if i % 2 == 0 else "Moderate",
                 "prompt": prompt, "options": opts, "answer": ans, "explanation": exp,
                 "pyq_exam": "GMAT Focus", "pyq_year": str(2023 + (i % 4))
@@ -265,7 +265,7 @@ def build_gmat_1200() -> list:
             exp = f"0.60 * {tot} * ${c1} = ${exp_cost:,}."
             recs.append({
                 "q_code": f"GMAT1200_DI_{i:04d}", "source_type": "TEXTBOOK_CHAPTER", "section": "DILR",
-                "topic": "Two-Part Analysis", "chapter_name": "GMAT Focus DI 85+ Bank",
+                "topic": "Two-Part Analysis", "chapter_name": "GOALisB 805 DI 85+ Bank",
                 "exam_tags": "GMAT_FOCUS,ALL", "q_type": "MCQ", "difficulty": "705+ Hard",
                 "prompt": prompt, "options": opts, "answer": ans, "explanation": exp,
                 "pyq_exam": "GMAT Focus", "pyq_year": "2026"
@@ -273,7 +273,7 @@ def build_gmat_1200() -> list:
             continue
         recs.append({
             "q_code": f"GMAT1200_DI_{i:04d}", "source_type": "OFFICIAL_PYQ", "section": "DILR",
-            "topic": "Data Sufficiency", "chapter_name": "GMAT Focus DI 85+ Bank",
+            "topic": "Data Sufficiency", "chapter_name": "GOALisB 805 DI 85+ Bank",
             "exam_tags": "GMAT_FOCUS,ALL", "q_type": "MCQ", "difficulty": "705+ Hard" if i % 3 == 0 else "Moderate",
             "prompt": prompt, "options": ds_opts, "answer": ans, "explanation": exp,
             "pyq_exam": "GMAT Focus", "pyq_year": str(2023 + (i % 4))

@@ -1,5 +1,5 @@
 // ==============================================================================
-// AUTHORITATIVE GMAT FOCUS MODE-SYNC ENGINE (STANDARD | DI_CLINIC | SPRINT_705)
+// AUTHORITATIVE 805 EDITION MODE-SYNC ENGINE (STANDARD | DI_CLINIC | SPRINT_705)
 // ==============================================================================
 (function () {
   window._ACTIVE_GMAT_MODE = window._ACTIVE_GMAT_MODE || "STANDARD";
@@ -180,7 +180,7 @@
           <div class="lg:col-span-5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm space-y-4">
             <div class="flex items-start justify-between gap-2">
               <div>
-                <span class="text-[10px] font-extrabold uppercase tracking-wider text-indigo-600">GMAT FOCUS READINESS ENGINE (205–805 SCALE)</span>
+                <span class="text-[10px] font-extrabold uppercase tracking-wider text-indigo-600">805 EDITION READINESS ENGINE (205–805 SCALE)</span>
                 <h2 class="text-xl font-extrabold text-slate-900 dark:text-white mt-0.5">Score, Percentile &amp; Adaptive Forecaster</h2>
                 <p class="text-[11px] text-slate-500 mt-0.5">Calculated strictly from <strong>${fullLogs.length} Full-Length GMAT Mock(s)</strong></p>
               </div>

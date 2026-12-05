@@ -134,8 +134,8 @@
       const configs = {
         STANDARD: {
           key: "goalisb_gmat_target_STANDARD_v1",
-          badge: "GMAT FOCUS STANDARD",
-          kicker: "GMAT FOCUS READINESS ENGINE (205–805 SCALE)",
+          badge: "805 EDITION STANDARD",
+          kicker: "805 EDITION READINESS ENGINE (205–805 SCALE)",
           title: "Score, Percentile & Adaptive Forecaster",
           unit: "Focus Pts",
           fullMinQs: 64,
@@ -1198,7 +1198,7 @@
 
 
 // ==============================================================================
-// CLEAN GMAT FOCUS PROCTORED EXAM RUNNER, LEDGER ACTIONS & TOP-SUMMARY PDF MARKSHEET
+// CLEAN 805 EDITION PROCTORED EXAM RUNNER, LEDGER ACTIONS & TOP-SUMMARY PDF MARKSHEET
 // ==============================================================================
 (function () {
   function resolveActiveGmatMode() {
@@ -1475,8 +1475,8 @@
 <body>
   <div class="top">
     <div>
-      <div class="eng">GOALisB GMAT FOCUS EVALUATION ENGINE</div>
-      <div class="ttl">OFFICIAL GMAT FOCUS DIAGNOSTIC MARKSHEET</div>
+      <div class="eng">GOALisB 805 EDITION EVALUATION ENGINE</div>
+      <div class="ttl">OFFICIAL 805 EDITION DIAGNOSTIC MARKSHEET</div>
       <div class="meta"><strong>Candidate:</strong> ${candidate} &nbsp;|&nbsp; <strong>Assessment Serial ID:</strong> ${rec.serialId} &nbsp;|&nbsp; <strong>Date:</strong> ${rec.date}</div>
     </div>
     <div class="right">
@@ -1548,7 +1548,7 @@
     runner.innerHTML = `
       <div class="sticky top-2 z-30 p-3.5 rounded-xl bg-slate-950/95 border border-slate-700 flex flex-wrap items-center justify-between gap-3 shadow-lg">
         <div>
-          <span class="px-2.5 py-0.5 rounded bg-emerald-600 text-white font-extrabold text-[10px] uppercase">ACTIVE PROCTORED GMAT FOCUS SESSION (${paper.length} QUESTIONS)</span>
+          <span class="px-2.5 py-0.5 rounded bg-emerald-600 text-white font-extrabold text-[10px] uppercase">ACTIVE PROCTORED 805 EDITION SESSION (${paper.length} QUESTIONS)</span>
           <h3 class="text-base sm:text-lg font-black text-white mt-1">GMAT Focus ${modeKey} Simulation (${paper.length} Qs &bull; ${totalMins} Mins Allocated)</h3>
         </div>
         <div class="flex flex-wrap items-center gap-2">

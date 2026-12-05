@@ -1,5 +1,5 @@
 // ==============================================================================
-// GMAT FOCUS TAB 4: FULL CAT-PARITY PROCTORED MOCK ENGINE (205-805 SCALE)
+// 805 EDITION TAB 4: FULL CAT-PARITY PROCTORED MOCK ENGINE (205-805 SCALE)
 // - Live PostgreSQL (/api/questions?limit=500) + Flattened GMAT_OFFICIAL_BANK
 // - 5 Blueprints, Question Palette (1..N), Up to 3 Review Edits/Section
 // - Exit Without Submission, Clear Response, Submit & Official Marksheet PDF
@@ -215,8 +215,8 @@
       <head><title>GMAT_Focus_Marksheet_${st.serialId}_${candidate.replace(/\s+/g, "_")}</title></head>
       <body style="font-family:Arial,Helvetica,sans-serif; color:#0f172a; margin:24px;">
         <div style="border-bottom:2px solid #1e3a8a; padding-bottom:12px; margin-bottom:16px;">
-          <div style="font-size:11px; font-weight:800; color:#4f46e5;">GOALISB GMAT FOCUS EVALUATION ENGINE (205–805 SCALE)</div>
-          <h1 style="margin:4px 0; font-size:20px;">OFFICIAL GMAT FOCUS DIAGNOSTIC MARKSHEET</h1>
+          <div style="font-size:11px; font-weight:800; color:#4f46e5;">GOALISB 805 EDITION EVALUATION ENGINE (205–805 SCALE)</div>
+          <h1 style="margin:4px 0; font-size:20px;">OFFICIAL 805 EDITION DIAGNOSTIC MARKSHEET</h1>
           <div style="font-size:12px; color:#334155;"><strong>Candidate:</strong> ${candidate} &nbsp;|&nbsp; <strong>Serial ID:</strong> ${st.serialId} &nbsp;|&nbsp; <strong>Date:</strong> ${dateStr}</div>
         </div>
         <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px; margin-bottom:18px; font-size:12px;">
@@ -532,7 +532,7 @@
     if (stage) {
       stage.innerHTML = `
         <div class="p-6 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 space-y-4">
-          <div class="text-xs font-extrabold uppercase text-emerald-700">${isFull ? "FULL-LENGTH GMAT FOCUS DIAGNOSTIC SCORECARD (LOGGED TO LEDGER & TAB 6)" : "SECTIONAL / SPRINT SCORECARD (NOT LOGGED TO COMPOSITE FORECAST)"}</div>
+          <div class="text-xs font-extrabold uppercase text-emerald-700">${isFull ? "FULL-LENGTH 805 EDITION DIAGNOSTIC SCORECARD (LOGGED TO LEDGER & TAB 6)" : "SECTIONAL / SPRINT SCORECARD (NOT LOGGED TO COMPOSITE FORECAST)"}</div>
           <h3 class="text-2xl font-extrabold text-slate-900 dark:text-white">${st.bp.title} &bull; ${st.serialId}</h3>
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
             <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border"><div class="text-slate-400 font-bold">ESTIMATED 205–805</div><div class="text-lg font-extrabold text-indigo-600">${scaled205} / 805</div></div>

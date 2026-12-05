@@ -161,7 +161,7 @@ window.IPM_TRAPS_CLINIC.push(
 
   // +12 DI & LR TRAPS (Brings DI & LR from 6 -> 18 Traps)
   {
-    id: "tc_d07", domain: "DI & LR", examTag: "OMETs / GMAT Focus DI", penalty: "-1 Mark in MCQ",
+    id: "tc_d07", domain: "DI & LR", examTag: "OMETs / GOALisB 805 DI", penalty: "-1 Mark in MCQ",
     title: "Comparing Pie Chart Percentage Shares Without Checking Total Pie Size",
     trapScenario: "Sector A is 30% in 2025 pie and 25% in 2026 pie -> Student concludes Sector A revenue fell.",
     whyItFails: "If the 2026 total pie grew from Rs. 100 Cr to Rs. 200 Cr, 25% of 200 (50 Cr) > 30% of 100 (30 Cr).",

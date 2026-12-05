@@ -1,9 +1,9 @@
-// EXHAUSTIVE GMAC GMAT FOCUS EDITION BANK (5 QUANT PILLARS + CR/RC + DATA INSIGHTS)
+// EXHAUSTIVE GMAC 805 EDITION EDITION BANK (5 QUANT PILLARS + CR/RC + DATA INSIGHTS)
 window.IPM_DEEP_MODULES = [];
 window.IPM_HIGHER_MATH = [];
 window.IPM_CHAPTER_REFRESHERS = {};
 window.IPM_CHAPTER_REFRESHERS["GMAT-MOD-ALG"] = {
-  "overview": "GMAT Focus Quantitative Reasoning (21 questions in 45 minutes, question-adaptive on the 60–90 sectional scale) eliminates Geometry entirely and moves Data Sufficiency to Data Insights. Algebraic Modeling forms the core of Problem Solving: translating multi-stakeholder business constraints into linear/quadratic systems, analyzing absolute-value intervals, and testing boundary inequalities without falling for extraneous roots.",
+  "overview": "GOALisB 805 Quantitative Reasoning (21 questions in 45 minutes, question-adaptive on the 60–90 sectional scale) eliminates Geometry entirely and moves Data Sufficiency to Data Insights. Algebraic Modeling forms the core of Problem Solving: translating multi-stakeholder business constraints into linear/quadratic systems, analyzing absolute-value intervals, and testing boundary inequalities without falling for extraneous roots.",
   "prerequisites": [
     "Quadratic Discriminant & Roots: ax^2 + bx + c = 0 has roots [-b ± sqrt(b^2 - 4ac)] / (2a); sum = -b/a, product = c/a.",
     "Difference of Squares & Cubes: a^2 - b^2 = (a - b)(a + b); a^3 ± b^3 = (a ± b)(a^2 ∓ ab + b^2).",
