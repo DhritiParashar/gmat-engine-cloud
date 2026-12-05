@@ -47,7 +47,7 @@
   }
 
   function getMode() {
-    let key = "FOCUS", label = "GMAT™ Focus Format (64 QS)", qs = 64, mins = 135, minS = 205, maxS = 805;
+    let key = "FOCUS", label = "GOALisB 805 Exam Simulator (64 QS)", qs = 64, mins = 135, minS = 205, maxS = 805;
     document.querySelectorAll("button").forEach(b => {
       if ((b.className || "").split(/\s+/).includes("bg-indigo-600")) {
         const t = txt(b);

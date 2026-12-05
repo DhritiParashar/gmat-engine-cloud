@@ -112,7 +112,7 @@
             q: stem,
             opts: opts.slice(0, 5),
             ans: Math.min(4, Math.max(0, ansIdx)),
-            exp: q.explanation || q.solution || "Verified PostgreSQL GMAT™ Focus Format solution."
+            exp: q.explanation || q.solution || "Verified PostgreSQL GOALisB 805 Exam Simulator solution."
           });
         });
       }

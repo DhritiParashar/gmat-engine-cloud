@@ -5,16 +5,16 @@
   const MODES = [
     {
       id: "GMAT_FOCUS",
-      short: "GMAT™ Focus Format",
-      sectionsLine: "GMAT™ Focus Format • QR (21 Qs • 45m) • VR (23 Qs • 45m) • DI (20 Qs • 45m) • 205–805 Scale",
+      short: "GOALisB 805 Exam Simulator",
+      sectionsLine: "GOALisB 805 Exam Simulator • QR (21 Qs • 45m) • VR (23 Qs • 45m) • DI (20 Qs • 45m) • 205–805 Scale",
       patternLine: "64 Qs | 135 Mins | Up to 3 Review Edits/Section",
       markingLine: "Computer-Adaptive (205–805 Scale) | Unanswered Penalty Active",
       serialPrefix: "GMAT-FOCUS64",
-      mockTitle: "Full GMAT™ Focus Format Simulation (64 Qs • 135 Mins)",
+      mockTitle: "Full GOALisB 805 Exam Simulator Simulation (64 Qs • 135 Mins)",
       mockDesc: "QR (21 Qs • 45m) + VR (23 Qs • 45m) + DI (20 Qs • 45m) on the 205–805 scale with 5 choices (A–E) & up to 3 Review Edits/section.",
       qsCount: "64 Questions",
       clockStr: "135:00 Minutes (Paused)",
-      scaleName: "GMAT™ Focus Format (205–805 Scale)",
+      scaleName: "GOALisB 805 Exam Simulator (205–805 Scale)",
       s1: "Quantitative Reasoning (21 Qs • 45m)",
       s2: "Verbal Reasoning (23 Qs • 45m)",
       s3: "Data Insights (20 Qs • 45m)",
@@ -47,7 +47,7 @@
       vSide: "Core Syllabus & Topic Mastery (OG) VERBAL BANK (CR & RC)",
       vBadge: "GMAC® OG VERBAL (CR & RC • ZERO SC)",
       bannerBg: "#fef3c7", bannerBorder: "#fcd34d", bannerColor: "#78350f",
-      bannerText: "📚 Active Track: Core Syllabus & Topic Mastery Lab — Official Question-Bank Taxonomy & Distractor Audit",
+      bannerText: "📚 Active Track: GOALisB Core Syllabus Lab — Official Question-Bank Taxonomy & Distractor Audit",
       sprints: [
         { tag: "OG QUANT • 30 MINS", title: "OG Problem Solving Hard-Band Drill (15 Qs • 30m)", desc: "Core Syllabus 705+ level algebraic modeling, rates, combinatorics & number properties.", meta: "15 Qs • 30m" },
         { tag: "OG DATA SUFFICIENCY • 30 MINS", title: "OG Data Sufficiency AD/BCE Mastery Set (15 Qs • 30m)", desc: "Pure Value & Yes/No statement sufficiency drills calibrated to official GMAC C-trap patterns.", meta: "15 Qs • 30m" },
@@ -62,7 +62,7 @@
       patternLine: "40 Qs | 90 Mins (30m/Section) | Multi-Stage Adaptive (No Review Edits)",
       markingLine: "100–200 EA Scale (152+ EMBA / Wharton / Columbia / ISB PGPpro Benchmark)",
       serialPrefix: "GMAC-EA40",
-      mockTitle: "Executive Assessment (EA) Prep Track Simulation (40 Qs • 90 Mins)",
+      mockTitle: "GOALisB 200 Executive Track Simulation (40 Qs • 90 Mins)",
       mockDesc: "Integrated Reasoning (12 Qs • 30m) + Verbal (14 Qs • 30m) + Quant (14 Qs • 30m) on the 100–200 Executive Assessment scale.",
       qsCount: "40 Questions",
       clockStr: "90:00 Minutes (Paused)",
@@ -73,7 +73,7 @@
       vSide: "GMAC® EXECUTIVE ASSESSMENT (EA) VERBAL (14 Qs • 30m)",
       vBadge: "GMAC® EA VERBAL (CR & RC • 14 Qs)",
       bannerBg: "#ecfdf5", bannerBorder: "#6ee7b7", bannerColor: "#064e3b",
-      bannerText: "🎓 Active Track: Executive Assessment (EA) Prep Track — 40 Qs • 90 Mins • 100–200 Scale (EMBA / ISB PGPpro)",
+      bannerText: "🎓 Active Track: GOALisB 200 Executive Track — 40 Qs • 90 Mins • 100–200 Scale (EMBA / ISB PGPpro)",
       sprints: [
         { tag: "EA INTEGRATED REASONING • 30 MINS", title: "EA Integrated Reasoning Sprint (12 Qs • 30m)", desc: "Multi-Source Reasoning, Table Analysis, Graphics Interpretation & Two-Part Analysis (IR drives EA routing).", meta: "12 Qs • 30m" },
         { tag: "EA VERBAL • 30 MINS", title: "EA Verbal Reasoning Sprint (14 Qs • 30m)", desc: "Critical Reasoning & Reading Comprehension calibrated for Executive Assessment multi-stage routing.", meta: "14 Qs • 30m" },
@@ -1045,7 +1045,7 @@
     document.querySelectorAll("header div").forEach(el => {
       if (el.children.length === 0) {
         const st = (el.textContent || "").trim();
-        if (st.startsWith("QR (21 Qs") || st.startsWith("GMAT™ Focus Format •") || st.startsWith("Core Syllabus & Topic Mastery •") || st.startsWith("GMAC® Executive Assessment •")) {
+        if (st.startsWith("QR (21 Qs") || st.startsWith("GOALisB 805 Exam Simulator •") || st.startsWith("Core Syllabus & Topic Mastery •") || st.startsWith("GMAC® Executive Assessment •")) {
           if (el.textContent !== m.sectionsLine) el.textContent = m.sectionsLine;
         }
       }

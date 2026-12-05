@@ -212,7 +212,7 @@
       const t = (btn.textContent || "").trim();
       const isOn = btn.className.includes("bg-indigo-600") || btn.className.includes("text-white");
       if (!isOn) return;
-      if (t.includes("GMAT™ Focus Format") || t.includes("GMAT Focus Format")) idx = 0;
+      if (t.includes("GOALisB 805 Exam Simulator") || t.includes("GMAT Focus Format")) idx = 0;
       else if (t.includes("Core Syllabus (OG-Aligned)")) idx = 1;
       else if (t.includes("Executive Assessment (EA)")) idx = 2;
     });
@@ -238,13 +238,13 @@
         sideHdr: "Core Syllabus & Topic Mastery (OG) DATA INSIGHTS BANK (5 PILLARS)",
         badge: `GMAC® OG DATA INSIGHTS • PILLAR ${window._GMAC_DI_IDX + 1} OF 5`,
         chip: "GMAC® OG 2025–26 Rubric",
-        note: "Core Syllabus & Topic Mastery Lab: Calibrated across Easy, Medium & Hard OG difficulty bands with official distractor audits."
+        note: "GOALisB Core Syllabus Lab: Calibrated across Easy, Medium & Hard OG difficulty bands with official distractor audits."
       },
       {
         sideHdr: "GMAC® EXECUTIVE ASSESSMENT (EA) INTEGRATED REASONING (12 Qs • 30m)",
         badge: `GMAC® EA INTEGRATED REASONING • PILLAR ${window._GMAC_DI_IDX + 1} OF 5`,
         chip: "GMAC® EA • 100–200 Scale",
-        note: "Executive Assessment (EA) Prep Track: Integrated Reasoning (12 Questions in 30 Minutes • Multi-Source, Table, Graphics & Two-Part Analysis; DS sits in EA Quant)."
+        note: "GOALisB 200 Executive Track: Integrated Reasoning (12 Questions in 30 Minutes • Multi-Source, Table, Graphics & Two-Part Analysis; DS sits in EA Quant)."
       }
     ][mIdx] || {
       sideHdr: "GMAT™ FOCUS DATA INSIGHTS STUDIO (5 PILLARS • 20 Qs • 45m)",
