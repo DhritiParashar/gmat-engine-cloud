@@ -41,7 +41,7 @@
   const _nativeAlert = window.alert ? window.alert.bind(window) : null;
   window.alert = function (msg) {
     const s = String(msg || "");
-    if (/Starting Full GMAT|Starting GMAC|GOALISB805|GMAC-OG|GMAC-EA|Proctored.*Simulation/i.test(s)) {
+    if (/Starting Full GMAT|Starting GMAC|GOALISB805|GOALISB-CORE|GMAC-EA|Proctored.*Simulation/i.test(s)) {
       setTimeout(() => window.startGmatUnifiedMock && window.startGmatUnifiedMock(/Sprint|Sectional/i.test(s)), 0);
       return;
     }
@@ -81,7 +81,7 @@
       if ((b.className || "").split(/\s+/).includes("bg-indigo-600")) {
         const t = txt(b);
         if (/Core Syllabus/i.test(t)) { key = "OG"; label = "Core Syllabus & Topic Mastery LAB (45 QS)"; qs = 45; mins = 90; }
-        else if (/Executive Assessment/i.test(t)) { key = "EA"; label = "GMAC® EXECUTIVE ASSESSMENT (40 QS)"; qs = 40; mins = 90; minS = 100; maxS = 200; }
+        else if (/Executive Assessment/i.test(t)) { key = "EA"; label = "EXECUTIVE ASSESSMENT (40 QS)"; qs = 40; mins = 90; minS = 100; maxS = 200; }
       }
     });
     return { key, label, qs, mins, minS, maxS };
@@ -417,7 +417,7 @@ return document.getElementById("main-workspace") || document.querySelector("main
   <div class="hdr">
     <div>
       <div class="brand">GOALisB GMAT Master Official Mock Score Report</div>
-      <div class="sub">GMAC&reg; Computer-Adaptive Examination Pattern &bull; Unanswered Penalty Active</div>
+      <div class="sub">Computer-Adaptive Examination Pattern &bull; Unanswered Penalty Active</div>
     </div>
     <div class="rep-box">
       <div>REPORT ID: ${esc(reportId)}</div>
@@ -457,7 +457,7 @@ return document.getElementById("main-workspace") || document.querySelector("main
     </div>
   </div>
 
-  <div class="sec-hdr">GMAC&reg; SECTION-WISE SCALED SCORE &amp; PERCENTILE SUMMARY</div>
+  <div class="sec-hdr">SECTION-WISE SCALED SCORE &amp; PERCENTILE SUMMARY</div>
   <table style="font-size:9.5px;">
     <thead>
       <tr>
@@ -2104,7 +2104,7 @@ renderTab4Gre(false);
 
   const TAB_SECTION_MAP = {
     tab1: {
-      label: "GMAC® Quantitative Reasoning",
+      label: "Quantitative Reasoning",
       sections: ["QUANT_SA", "QUANT_MCQ", "HIGHER_MATH", "QUANT_CORE"],
       topics: ["ALL", "Percentages", "Ratios", "Rates", "Functions", "Sequences", "Probability", "Number", "Algebra", "Exponents"]
     },
@@ -2442,9 +2442,9 @@ renderTab4Gre(false);
       label: "GOALisB Core Syllabus Lab",
       title: "GOALisB Core Syllabus Lab",
       sub: "(OG 2025&ndash;26 Taxonomy)",
-      sections: "GMAC&reg; Core Syllabus &bull; Problem Solving &bull; Data Sufficiency &bull; MSR/TPA/GI/TA &bull; CR &amp; RC",
-      pattern: "Official OG Difficulty Bands (Easy / Medium / Hard) | Concept + Distractor Audit",
-      marking: "GMAC&reg; Official Rubric | Deep Distractor &amp; Elimination Mastery"
+      sections: "Core Syllabus &bull; Problem Solving &bull; Data Sufficiency &bull; MSR/TPA/GI/TA &bull; CR &amp; RC",
+      pattern: "Core Difficulty Bands (Easy / Medium / Hard) | Concept + Distractor Audit",
+      marking: "Core Diagnostic Rubric | Deep Distractor &amp; Elimination Mastery"
     },
     {
       label: "GOALisB 200 Executive Track",

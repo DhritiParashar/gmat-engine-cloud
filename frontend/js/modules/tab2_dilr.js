@@ -1,5 +1,5 @@
 // ==============================================================================
-// GMAC OFFICIAL 805 EDITION EDITION — TAB 2: DATA INSIGHTS STUDIO (DS, MSR, TPA, GI, TA)
+// OFFICIAL 805 EDITION EDITION — TAB 2: DATA INSIGHTS STUDIO (DS, MSR, TPA, GI, TA)
 // ==============================================================================
 (function () {
   const DI_PILLARS = [
@@ -7,14 +7,14 @@
       id: "gmac_di_ds",
       title: "Data Sufficiency (DS): Value & Yes/No Statement Logic",
       meta: "6–8 Qs per Test • AD / BCE Elimination Grid • Pure Algebraic & Logical Sufficiency",
-      badge: "GMAC DATA INSIGHTS • PILLAR 1 OF 5",
+      badge: "DATA INSIGHTS • PILLAR 1 OF 5",
       overview: [
         "Data Sufficiency (DS) on the GOALisB 805 Edition sits exclusively inside the 20-question Data Insights section (45 minutes, on-screen basic calculator permitted). Unlike Quantitative Reasoning, DS never asks you to compute a final numeric answer unless doing so is required to verify uniqueness.",
         "Every DS problem presents a question stem followed by Statements (1) and (2). Master the AD / BCE decision grid: test Statement (1) alone first. If (1) is sufficient, eliminate B, C, and E immediately (leaving only A or D). If (1) is insufficient, eliminate A and D immediately (leaving only B, C, or E)."
       ],
       principles: [
         "Value vs. Yes/No Sufficiency: For a Value question ('What is x?'), a statement is sufficient ONLY if it yields a single unique numerical value. For a Yes/No question ('Is x > 0?'), a definite 'Always Yes' OR a definite 'Always No' are BOTH sufficient.",
-        "The 'C-Trap' (False Combination): Never combine Statements (1) and (2) before testing Statement (2) completely alone. GMAC frequently embeds the answer inside Statement (2) while baiting test-takers into assuming both equations are needed.",
+        "The 'C-Trap' (False Combination): Never combine Statements (1) and (2) before testing Statement (2) completely alone. frequently embeds the answer inside Statement (2) while baiting test-takers into assuming both equations are needed.",
         "Zero Geometry on GOALisB 805: GOALisB 805 eliminated pure Euclidean Geometry. DS questions focus on algebra, inequalities, integer properties, rates, ratios, sets, and business word problems."
       ],
       examples: [
@@ -66,7 +66,7 @@
       id: "gmac_di_msr",
       title: "Multi-Source Reasoning (MSR): Tabbed Text, Tables & Charts",
       meta: "1–2 Caselets (3–6 Qs) • Cross-Tab Synthesis • Qualitative + Quantitative",
-      badge: "GMAC DATA INSIGHTS • PILLAR 2 OF 5",
+      badge: "DATA INSIGHTS • PILLAR 2 OF 5",
       overview: [
         "Multi-Source Reasoning (MSR) presents 2 to 3 clickable tabs (e.g., Email Memo, Financial Table, Operational Policy) alongside 3 dependent questions, including Dichotomous Yes/No or True/False triplets where all 3 rows must be correct to earn credit.",
         "High-scoring test-takers spend 45 seconds mapping which tab holds which variable before reading any question, preventing frantic tab-switching under the 2.25 min/question DI clock."
@@ -81,7 +81,7 @@
           steps: [
             "Cost for 480 units = 480 * $120 + $1,800 = $57,600 + $1,800 = $59,400.",
             "Cost for 500 units = 500 * $120 + $0 = $60,000.",
-            "Ordering 480 units saves $600 despite paying freight—a classic GMAC threshold cliff trap."
+            "Ordering 480 units saves $600 despite paying freight—a classic threshold cliff trap."
           ]
         }
       ],
@@ -98,7 +98,7 @@
       id: "gmac_di_tpa",
       title: "Two-Part Analysis (TPA): Coupled Algebraic & Trade-Off Grids",
       meta: "4–5 Qs per Test • 2-Column Radio Matrix • Simultaneous Constraints",
-      badge: "GMAC DATA INSIGHTS • PILLAR 3 OF 5",
+      badge: "DATA INSIGHTS • PILLAR 3 OF 5",
       overview: [
         "Two-Part Analysis (TPA) presents a short quantitative or logical scenario followed by a 2-column selection table (e.g., Column 1 = Rate A, Column 2 = Rate B; or Column 1 = Strengthens, Column 2 = Weakens). Both columns must be answered correctly to score.",
         "In quantitative TPA, the two columns are almost always linked by a single equation (such as weighted average, mixture concentration, or joint work rate), allowing rapid back-solving from the 5–6 listed candidate values."
@@ -129,13 +129,13 @@
       id: "gmac_di_gi",
       title: "Graphics Interpretation (GI): Scatter, Bubble & Trend Prompts",
       meta: "3–4 Qs per Test • Embedded Drop-Down Sentences • Visual Slope & Median Reads",
-      badge: "GMAC DATA INSIGHTS • PILLAR 4 OF 5",
+      badge: "DATA INSIGHTS • PILLAR 4 OF 5",
       overview: [
         "Graphics Interpretation (GI) displays a scatter plot, bubble chart, stacked bar, or box-and-whisker diagram paired with 2 fill-in-the-blank drop-down statements.",
         "Use visual estimation first: check the diagonal y = x reference line on scatter plots to count points above/below parity in seconds without reading individual coordinates."
       ],
       principles: [
-        "Check Axis Origins & Scales: GMAC routinely starts the Y-axis at a non-zero baseline (e.g., 40 instead of 0) or uses logarithmic intervals to distort apparent bar heights.",
+        "Check Axis Origins & Scales: routinely starts the Y-axis at a non-zero baseline (e.g., 40 instead of 0) or uses logarithmic intervals to distort apparent bar heights.",
         "Bubble Size = Third Variable: In bubble charts, X and Y represent two metrics while bubble area encodes the third—always inspect the legend before comparing magnitudes."
       ],
       examples: [
@@ -160,7 +160,7 @@
       id: "gmac_di_ta",
       title: "Table Analysis (TA): Sortable Spreadsheet True/False Inference",
       meta: "3–4 Qs per Test • Interactive Column Sort • Median, Range & Conditional Filtering",
-      badge: "GMAC DATA INSIGHTS • PILLAR 5 OF 5",
+      badge: "DATA INSIGHTS • PILLAR 5 OF 5",
       overview: [
         "Table Analysis (TA) gives a sortable multi-column dataset (15–25 rows) and 3 True/False statements. Sorting by the target column immediately reveals the minimum, maximum, and median (middle row) without manual scanning.",
         "For an odd number of rows N, the median after sorting is row (N + 1) / 2; for even N, it is the average of rows N/2 and N/2 + 1."
@@ -236,14 +236,14 @@
       },
       {
         sideHdr: "Core Syllabus & Topic Mastery (OG) DATA INSIGHTS BANK (5 PILLARS)",
-        badge: `GMAC® OG DATA INSIGHTS • PILLAR ${window._GMAC_DI_IDX + 1} OF 5`,
-        chip: "GMAC® OG 2025–26 Rubric",
-        note: "GOALisB Core Syllabus Lab: Calibrated across Easy, Medium & Hard OG difficulty bands with official distractor audits."
+        badge: `CORE SYLLABUS DATA INSIGHTS • PILLAR ${window._GMAC_DI_IDX + 1} OF 5`,
+        chip: "Core 2025–26 Rubric",
+        note: "GOALisB Core Syllabus Lab: Calibrated across Easy, Medium & Hard OG difficulty bands with structured distractor audits."
       },
       {
-        sideHdr: "GMAC® EXECUTIVE ASSESSMENT (EA) INTEGRATED REASONING (12 Qs • 30m)",
-        badge: `GMAC® EA INTEGRATED REASONING • PILLAR ${window._GMAC_DI_IDX + 1} OF 5`,
-        chip: "GMAC® EA • 100–200 Scale",
+        sideHdr: "GOALISB 200 EXECUTIVE TRACK INTEGRATED REASONING (12 Qs • 30m)",
+        badge: `GOALISB 200 EA INTEGRATED REASONING • PILLAR ${window._GMAC_DI_IDX + 1} OF 5`,
+        chip: "GOALisB 200 EA • 100–200 Scale",
         note: "GOALisB 200 Executive Track: Integrated Reasoning (12 Questions in 30 Minutes • Multi-Source, Table, Graphics & Two-Part Analysis; DS sits in EA Quant)."
       }
     ][mIdx] || {

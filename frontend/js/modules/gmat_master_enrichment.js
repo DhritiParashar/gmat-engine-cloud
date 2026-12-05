@@ -52,7 +52,7 @@
       if ((b.className || "").split(/\s+/).includes("bg-indigo-600")) {
         const t = txt(b);
         if (/Core Syllabus/i.test(t)) { key = "OG"; label = "Core Syllabus & Topic Mastery LAB (45 QS)"; qs = 45; mins = 90; }
-        else if (/Executive Assessment/i.test(t)) { key = "EA"; label = "GMAC® EXECUTIVE ASSESSMENT (40 QS)"; qs = 40; mins = 90; minS = 100; maxS = 200; }
+        else if (/Executive Assessment/i.test(t)) { key = "EA"; label = "EXECUTIVE ASSESSMENT (40 QS)"; qs = 40; mins = 90; minS = 100; maxS = 200; }
       }
     });
     return { key, label, qs, mins, minS, maxS };

@@ -91,8 +91,8 @@ window.renderTab3VarcVocab = function () {
   container.innerHTML = `
     <div class="space-y-8">
       <div class="p-4 rounded-xl bg-indigo-950 text-white">
-        <h2 class="text-xl font-bold">GMAC GOALisB 805 Edition — Verbal (CR &amp; RC) &amp; Data Insights Studio (205–805 Scale)</h2>
-        <p class="text-xs text-slate-300 mt-1">100% aligned with GMAC GOALisB 805 specifications: Critical Reasoning &amp; Reading Comprehension only in Verbal (zero grammar or vocab drills), plus Data Sufficiency &amp; Two-Part Analysis in Data Insights.</p>
+        <h2 class="text-xl font-bold">GOALisB 805 Edition — Verbal (CR &amp; RC) &amp; Data Insights Studio (205–805 Scale)</h2>
+        <p class="text-xs text-slate-300 mt-1">100% aligned with GOALisB 805 specifications: Critical Reasoning &amp; Reading Comprehension only in Verbal (zero grammar or vocab drills), plus Data Sufficiency &amp; Two-Part Analysis in Data Insights.</p>
       </div>
       <section class="space-y-4"><h3 class="text-lg font-bold">1. Verbal Reasoning — Critical Reasoning (Weaken, Assumption, Evaluate)</h3>${crHtml}</section>
       <section class="space-y-4"><h3 class="text-lg font-bold">2. Data Insights — Data Sufficiency &amp; Two-Part Analysis</h3>${diHtml}</section>
@@ -120,7 +120,7 @@ window.checkGmatTpa = function (idx, id) {
   const exp = document.getElementById(`exp_${id}`);
   if (!c1 || !c2) { res.textContent = "Select one radio button in BOTH columns."; return; }
   const ok = parseInt(c1.value, 10) === q.correctRow1 && parseInt(c2.value, 10) === q.correctRow2;
-  res.textContent = ok ? "Correct! Both coupled constraints satisfied." : "Incorrect — GMAC awards zero partial credit on Two-Part Analysis.";
+  res.textContent = ok ? "Correct! Both coupled constraints satisfied." : "Incorrect — awards zero partial credit on Two-Part Analysis.";
   res.className = ok ? "text-xs font-bold text-emerald-600" : "text-xs font-bold text-rose-600";
   exp.classList.remove("hidden");
 };

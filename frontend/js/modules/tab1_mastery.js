@@ -1,5 +1,5 @@
 // ==============================================================================
-// GMAC OFFICIAL 805 EDITION / OG / EA — TAB 1: QUANTITATIVE REASONING (ZERO GEOMETRY)
+// OFFICIAL 805 EDITION / OG / EA — TAB 1: QUANTITATIVE REASONING (ZERO GEOMETRY)
 // ==============================================================================
 (function () {
   const QR_PILLARS = [
@@ -140,7 +140,7 @@
       ogMeta: "OG Algebra & Word Problems • Recursive Sequences & Profit/Margin",
       eaMeta: "EA Quant • Business Growth & Symbol Functions",
       overview: [
-        "Custom symbol functions, recursive sequences, and compound percentage growth round out the 5 GMAC Quantitative Reasoning pillars.",
+        "Custom symbol functions, recursive sequences, and compound percentage growth round out the 5 Quantitative Reasoning pillars.",
         "Concept Bridge: For recursive sequences asking for the 50th or 100th term, compute the first 4 to 5 terms to spot the repeating cycle or constant difference."
       ],
       examples: [
@@ -266,7 +266,7 @@
 
       ${principles.length ? `
         <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-indigo-200 dark:border-indigo-800/60 space-y-2">
-          <div class="text-[11px] font-extrabold uppercase tracking-wide text-indigo-700 dark:text-indigo-300">Core Principles, Theorems &amp; GMAC Execution Laws</div>
+          <div class="text-[11px] font-extrabold uppercase tracking-wide text-indigo-700 dark:text-indigo-300">Core Principles, Theorems &amp; Execution Laws</div>
           <div class="space-y-2">
             ${principles.map((rule, i) => `
               <div class="p-3 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs text-slate-800 dark:text-slate-200 leading-relaxed">
@@ -301,12 +301,12 @@
     const isTheory = window._GMAC_QR_MODE === "theory";
 
     const sideHeader = mIdx === 1
-      ? "Core Syllabus & Topic Mastery (OG) QUANT TAXONOMY (5 PILLARS)"
-      : (mIdx === 2 ? "GMAC® EXECUTIVE ASSESSMENT (EA) QUANT (14 Qs • 30m)" : "GOALisB 805 QUANTITATIVE (5 PILLARS • ZERO GEO)");
+      ? "Core Syllabus & Topic Mastery (OG) QUANT MODULES (5 PILLARS)"
+      : (mIdx === 2 ? "GOALISB 200 EXECUTIVE TRACK QUANT (14 Qs • 30m)" : "GOALisB 805 QUANTITATIVE (5 PILLARS • ZERO GEO)");
     const pillarPrefix = mIdx === 1
-      ? `GMAC® OG QUANT • PILLAR ${window._GMAC_QR_IDX + 1} OF 5`
-      : (mIdx === 2 ? `GMAC® EA QUANT • PILLAR ${window._GMAC_QR_IDX + 1} OF 5` : `GOALisB 805 QR • PILLAR ${window._GMAC_QR_IDX + 1} OF 5`);
-    const scaleChip = mIdx === 1 ? "OG 2025–26 Rubric" : (mIdx === 2 ? "EA 100–200 Scale" : "GOALisB 805 Scale");
+      ? `CORE SYLLABUS QUANT • PILLAR ${window._GMAC_QR_IDX + 1} OF 5`
+      : (mIdx === 2 ? `GOALISB 200 EA QUANT • PILLAR ${window._GMAC_QR_IDX + 1} OF 5` : `GOALisB 805 QR • PILLAR ${window._GMAC_QR_IDX + 1} OF 5`);
+    const scaleChip = mIdx === 1 ? "Core 2025–26 Rubric" : (mIdx === 2 ? "EA 100–200 Scale" : "GOALisB 805 Scale");
     host.style.scrollMarginTop = "220px";
 
     host.innerHTML = `

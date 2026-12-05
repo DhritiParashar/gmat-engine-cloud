@@ -1,4 +1,4 @@
-// EXHAUSTIVE GMAC 805 EDITION EDITION BANK (5 QUANT PILLARS + CR/RC + DATA INSIGHTS)
+// EXHAUSTIVE 805 EDITION EDITION BANK (5 QUANT PILLARS + CR/RC + DATA INSIGHTS)
 window.IPM_DEEP_MODULES = [];
 window.IPM_HIGHER_MATH = [];
 window.IPM_CHAPTER_REFRESHERS = {};
@@ -60,7 +60,7 @@ window.IPM_CHAPTER_REFRESHERS["GMAT-MOD-ALG"] = {
   ]
 };
 window.IPM_CHAPTER_REFRESHERS["GMAT-MOD-RATE"] = {
-  "overview": "GMAC routinely tests multi-machine work rates, relative travel speeds, dilution/concentration mixtures, and weighted-average balance points. Using inverse rate addition (1/T = 1/T_1 + 1/T_2) and the Alligation balance law solves 700+ level problems in under 90 seconds.",
+  "overview": "routinely tests multi-machine work rates, relative travel speeds, dilution/concentration mixtures, and weighted-average balance points. Using inverse rate addition (1/T = 1/T_1 + 1/T_2) and the Alligation balance law solves 700+ level problems in under 90 seconds.",
   "prerequisites": [
     "Work-Rate Fundamental Identity: Work = Rate * Time; combined rate of independent workers equals the sum of individual rates.",
     "Harmonic Mean Speed: For two equal distances traveled at v_1 and v_2, average speed = 2*v_1*v_2 / (v_1 + v_2).",
@@ -130,7 +130,7 @@ window.IPM_CHAPTER_REFRESHERS["GMAT-MOD-NUM"] = {
   ]
 };
 window.IPM_CHAPTER_REFRESHERS["GMAT-MOD-COMB"] = {
-  "overview": "GMAC tests constrained committee selections, sequential probability without replacement, and 2-set/3-set Venn matrices. Partitioning 'at least / at most' conditions into mutually exclusive cases prevents double-counting errors.",
+  "overview": "tests constrained committee selections, sequential probability without replacement, and 2-set/3-set Venn matrices. Partitioning 'at least / at most' conditions into mutually exclusive cases prevents double-counting errors.",
   "prerequisites": [
     "Permutations vs Combinations: nPr = n!/(n - r)! (order matters); nCr = n!/[r!(n - r)!] (order irrelevant).",
     "Complementary Probability: P(At least one) = 1 - P(None).",
@@ -182,7 +182,7 @@ window.IPM_CHAPTER_REFRESHERS["GMAT-MOD-SEQ"] = {
 window.IPM_QUANT_CORE = [
   {
     "id": "GMAT-MOD-ALG",
-    "pillar": "GMAC FOCUS QUANTITATIVE • PILLAR 1",
+    "pillar": "FOCUS QUANTITATIVE • PILLAR 1",
     "title": "Algebraic Modeling, Linear/Quadratic Systems & Inequalities",
     "weightage": "High Yield • ~5–6 Qs per Section (Zero Geometry on GOALisB 805)",
     "concepts": [
@@ -244,7 +244,7 @@ window.IPM_QUANT_CORE = [
   },
   {
     "id": "GMAT-MOD-RATE",
-    "pillar": "GMAC FOCUS QUANTITATIVE • PILLAR 2",
+    "pillar": "FOCUS QUANTITATIVE • PILLAR 2",
     "title": "Rates, Work, Mixtures & Weighted Averages",
     "weightage": "High Yield • ~5–6 Qs per Section (205–805 Scale)",
     "concepts": [
@@ -306,7 +306,7 @@ window.IPM_QUANT_CORE = [
   },
   {
     "id": "GMAT-MOD-NUM",
-    "pillar": "GMAC FOCUS QUANTITATIVE • PILLAR 3",
+    "pillar": "FOCUS QUANTITATIVE • PILLAR 3",
     "title": "Number Properties, Prime Factorization, Remainders & Parity",
     "weightage": "705–805 Core • ~4–5 Qs per Section",
     "concepts": [
@@ -368,7 +368,7 @@ window.IPM_QUANT_CORE = [
   },
   {
     "id": "GMAT-MOD-COMB",
-    "pillar": "GMAC FOCUS QUANTITATIVE • PILLAR 4",
+    "pillar": "FOCUS QUANTITATIVE • PILLAR 4",
     "title": "Combinatorics, Probability & Overlapping Sets",
     "weightage": "705–805 Differentiator • ~3–4 Qs per Section",
     "concepts": [
@@ -411,7 +411,7 @@ window.IPM_QUANT_CORE = [
   },
   {
     "id": "GMAT-MOD-SEQ",
-    "pillar": "GMAC FOCUS QUANTITATIVE • PILLAR 5",
+    "pillar": "FOCUS QUANTITATIVE • PILLAR 5",
     "title": "Sequences, Statistics (Mean/Median/SD) & Functions",
     "weightage": "Core Quant • ~3–4 Qs per Section",
     "concepts": [

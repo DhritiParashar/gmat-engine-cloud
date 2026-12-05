@@ -1,5 +1,5 @@
 // ==============================================================================
-// AUTHORITATIVE GMAC / 805 EDITION / OG / EA NATIVE TAB & MODE CONTROLLER
+// AUTHORITATIVE / 805 EDITION / OG / EA NATIVE TAB & MODE CONTROLLER
 // ==============================================================================
 (function () {
   const MODES = [
@@ -31,11 +31,11 @@
     },
     {
       id: "GMAC_OG",
-      short: "GMAC® OG LAB",
+      short: "CORE SYLLABUS LAB",
       sectionsLine: "Core Syllabus & Topic Mastery • Problem Solving • Data Sufficiency • MSR/TPA/GI/TA • CR & RC",
-      patternLine: "Official OG Difficulty Bands (Easy / Medium / Hard) | Concept + Distractor Audit",
-      markingLine: "GMAC® Official Rubric | Deep Distractor & Elimination Mastery",
-      serialPrefix: "GMAC-OG45",
+      patternLine: "Core Difficulty Bands (Easy / Medium / Hard) | Concept + Distractor Audit",
+      markingLine: "Core Diagnostic Rubric | Deep Distractor & Elimination Mastery",
+      serialPrefix: "GOALISB-CORE45",
       mockTitle: "Core Syllabus & Topic Mastery (OG) Mixed Benchmark (45 Qs • 90 Mins)",
       mockDesc: "Core Syllabus Problem Solving + Data Sufficiency + MSR/TPA + CR/RC calibrated across Easy, Medium & Hard OG bands.",
       qsCount: "45 Questions",
@@ -45,19 +45,19 @@
       s2: "OG Verbal CR & RC (15 Qs)",
       s3: "OG Data Insights & DS (15 Qs)",
       vSide: "Core Syllabus & Topic Mastery (OG) VERBAL BANK (CR & RC)",
-      vBadge: "GMAC® OG VERBAL (CR & RC • ZERO SC)",
+      vBadge: "CORE SYLLABUS VERBAL (CR & RC • ZERO SC)",
       bannerBg: "#fef3c7", bannerBorder: "#fcd34d", bannerColor: "#78350f",
-      bannerText: "📚 Active Track: GOALisB Core Syllabus Lab — Official Question-Bank Taxonomy & Distractor Audit",
+      bannerText: "📚 Active Track: GOALisB Core Syllabus Lab — Core Question-Bank Pattern & Distractor Audit",
       sprints: [
         { tag: "OG QUANT • 30 MINS", title: "OG Problem Solving Hard-Band Drill (15 Qs • 30m)", desc: "Core Syllabus 705+ level algebraic modeling, rates, combinatorics & number properties.", meta: "15 Qs • 30m" },
-        { tag: "OG DATA SUFFICIENCY • 30 MINS", title: "OG Data Sufficiency AD/BCE Mastery Set (15 Qs • 30m)", desc: "Pure Value & Yes/No statement sufficiency drills calibrated to official GMAC C-trap patterns.", meta: "15 Qs • 30m" },
+        { tag: "OG DATA SUFFICIENCY • 30 MINS", title: "OG Data Sufficiency AD/BCE Mastery Set (15 Qs • 30m)", desc: "Pure Value & Yes/No statement sufficiency drills calibrated to high-frequency C-trap patterns.", meta: "15 Qs • 30m" },
         { tag: "OG DATA INSIGHTS • 30 MINS", title: "OG MSR, Two-Part & Graphics Clinic (15 Qs • 30m)", desc: "Multi-tabbed synthesis, coupled two-part grids & scatter/table interpretation drills.", meta: "15 Qs • 30m" },
         { tag: "OG VERBAL • 30 MINS", title: "OG Critical Reasoning & RC Inference Lab (15 Qs • 30m)", desc: "Necessary/Sufficient assumptions, flaw analysis & dense passage inference.", meta: "15 Qs • 30m" }
       ]
     },
     {
       id: "GMAC_EA",
-      short: "GMAC® EA",
+      short: "GOALisB 200 EA",
       sectionsLine: "GOALisB 200 Executive Track • Integrated Reasoning (12 Qs) • Verbal (14 Qs) • Quant (14 Qs)",
       patternLine: "40 Qs | 90 Mins (30m/Section) | Multi-Stage Adaptive (No Review Edits)",
       markingLine: "100–200 EA Scale (152+ EMBA / Wharton / Columbia / ISB PGPpro Benchmark)",
@@ -70,8 +70,8 @@
       s1: "EA Quantitative (14 Qs • 30m)",
       s2: "EA Verbal (14 Qs • 30m)",
       s3: "EA Integrated Reasoning (12 Qs • 30m)",
-      vSide: "GMAC® EXECUTIVE ASSESSMENT (EA) VERBAL (14 Qs • 30m)",
-      vBadge: "GMAC® EA VERBAL (CR & RC • 14 Qs)",
+      vSide: "GOALISB 200 EXECUTIVE TRACK VERBAL (14 Qs • 30m)",
+      vBadge: "GOALISB 200 EA VERBAL (CR & RC • 14 Qs)",
       bannerBg: "#ecfdf5", bannerBorder: "#6ee7b7", bannerColor: "#064e3b",
       bannerText: "🎓 Active Track: GOALisB 200 Executive Track — 40 Qs • 90 Mins • 100–200 Scale (EMBA / ISB PGPpro)",
       sprints: [
@@ -99,10 +99,10 @@
     { id: "qr12", sec: "QR", title: "12. Ratio Part-to-Whole vs. Part-to-Part Mix-Up", trap: "Treating a 2:3 ratio of Men to Women as 2/3 of the total group.", why: "A 2:3 part-to-part ratio means Men represent 2/(2 + 3) = 2/5 of the whole.", fix: "Immediately write total parts = 2x + 3x = 5x." },
 
     // 12 DI / IR TRAPS
-    { id: "di1", sec: "DI", title: "13. Data Sufficiency 'C-Trap' (Premature Combination)", trap: "Combining Statements (1) and (2) immediately because neither looks complete at first glance.", why: "GMAC embeds single-variable sufficiency inside Statement (2) while baiting test-takers into picking C.", fix: "Enforce the AD / BCE grid: test Statement (1) alone, then Statement (2) completely alone before combining." },
+    { id: "di1", sec: "DI", title: "13. Data Sufficiency 'C-Trap' (Premature Combination)", trap: "Combining Statements (1) and (2) immediately because neither looks complete at first glance.", why: "embeds single-variable sufficiency inside Statement (2) while baiting test-takers into picking C.", fix: "Enforce the AD / BCE grid: test Statement (1) alone, then Statement (2) completely alone before combining." },
     { id: "di2", sec: "DI", title: "14. Treating 'Always No' as Insufficient in Yes/No DS", trap: "Marking Statement (1) insufficient because it proves x is NEVER positive.", why: "In Yes/No DS, a definite 'Always No' answers the question unambiguously and is 100% sufficient.", fix: "Ask: 'Does this statement yield one consistent answer (Always Yes or Always No)?' If yes, it is sufficient." },
-    { id: "di3", sec: "DI", title: "15. Partial-Credit Assumption on MSR / Table Analysis", trap: "Rushing through the 3rd row of a Dichotomous Yes/No grid after solving rows 1 and 2.", why: "GMAC awards zero partial credit on multi-part DI/IR items; 2/3 correct scores 0.", fix: "Verify exact boundary words ('at least', 'strictly greater than', 'median') on all 3 rows." },
-    { id: "di4", sec: "DI", title: "16. Misreading Non-Zero Y-Axis Baselines in Graphics", trap: "Assuming a bar twice as tall represents 2x the underlying value.", why: "GMAC truncates chart axes (e.g., starting at 45 instead of 0) to bait visual ratio errors.", fix: "Read exact tick values on both axes before computing ratios or percentage differences." },
+    { id: "di3", sec: "DI", title: "15. Partial-Credit Assumption on MSR / Table Analysis", trap: "Rushing through the 3rd row of a Dichotomous Yes/No grid after solving rows 1 and 2.", why: "awards zero partial credit on multi-part DI/IR items; 2/3 correct scores 0.", fix: "Verify exact boundary words ('at least', 'strictly greater than', 'median') on all 3 rows." },
+    { id: "di4", sec: "DI", title: "16. Misreading Non-Zero Y-Axis Baselines in Graphics", trap: "Assuming a bar twice as tall represents 2x the underlying value.", why: "truncates chart axes (e.g., starting at 45 instead of 0) to bait visual ratio errors.", fix: "Read exact tick values on both axes before computing ratios or percentage differences." },
     { id: "di5", sec: "DI", title: "17. Carrying Statement (1) Facts Into Statement (2)", trap: "Remembering 'x > 0' from Statement (1) while evaluating Statement (2) alone.", why: "Contaminates Statement (2) and causes false 'D' selections.", fix: "Physically cover Statement (1) when testing Statement (2) in isolation." },
     { id: "di6", sec: "DI", title: "18. Unsorted Median Eyeballing in Table Analysis", trap: "Picking the middle row of an unsorted 19-row table as the median.", why: "The median requires ascending/descending rank order.", fix: "Click the target column header to sort first, then read row (N + 1)/2." },
     { id: "di7", sec: "DI", title: "19. Bubble Chart Area vs. Radius Misinterpretation", trap: "Reading only X and Y coordinates while ignoring bubble size.", why: "In 3-variable bubble charts, bubble area encodes the third metric.", fix: "Check the bubble-size legend before answering comparative magnitude prompts." },
@@ -114,17 +114,17 @@
 
     // 12 VR TRAPS
     { id: "vr1", sec: "VR", title: "25. Confusing Sufficient vs. Necessary Assumptions in CR", trap: "Picking an extreme answer choice that guarantees the conclusion rather than one required by it.", why: "Necessary Assumptions are modest essential links; Sufficient Assumptions are overkill.", fix: "Apply the Negation Test: logically negate the choice—if the argument collapses, it is Necessary." },
-    { id: "vr2", sec: "VR", title: "26. Out-of-Scope Comparison in CR Strengthen/Weaken", trap: "Selecting an option introducing an unlinked industry benchmark or unrelated time period.", why: "GMAC distractors sound plausible in real business life but fail to alter the premises-to-conclusion link.", fix: "Check whether the choice directly touches the causal bridge between evidence and conclusion." },
-    { id: "vr3", sec: "VR", title: "27. Extreme Wording in Reading Comprehension Inference", trap: "Choosing RC options containing 'always', 'never', 'solely', or 'proves' when the passage is qualified.", why: "GMAC RC inference questions reward defensible, text-anchored paraphrases over sweeping claims.", fix: "Eliminate absolute modifiers unless explicitly supported verbatim in the passage." },
+    { id: "vr2", sec: "VR", title: "26. Out-of-Scope Comparison in CR Strengthen/Weaken", trap: "Selecting an option introducing an unlinked industry benchmark or unrelated time period.", why: "distractors sound plausible in real business life but fail to alter the premises-to-conclusion link.", fix: "Check whether the choice directly touches the causal bridge between evidence and conclusion." },
+    { id: "vr3", sec: "VR", title: "27. Extreme Wording in Reading Comprehension Inference", trap: "Choosing RC options containing 'always', 'never', 'solely', or 'proves' when the passage is qualified.", why: "RC inference questions reward defensible, text-anchored paraphrases over sweeping claims.", fix: "Eliminate absolute modifiers unless explicitly supported verbatim in the passage." },
     { id: "vr4", sec: "VR", title: "28. Reversing Conditional Logic (If A -> B vs. If B -> A)", trap: "Inferring 'If B, then A' from a premise stating 'All A are B'.", why: "Formal conditional statements only guarantee the contrapositive ('If not B, then not A').", fix: "Write A -> B explicitly and eliminate any choice asserting B -> A." },
     { id: "vr5", sec: "VR", title: "29. Picking a Weakener on a Strengthen Question (Polarity Flip)", trap: "Getting drawn to a vivid choice that attacks the conclusion when the stem asks to strengthen.", why: "High-impact weakeners feel topically relevant and trick rushed readers.", fix: "Write '+S' or '-W' on your scratchpad before reading choices." },
     { id: "vr6", sec: "VR", title: "30. Boldface Role Confusion (Premise vs. Intermediate Conclusion)", trap: "Labeling a statement that supports the main conclusion as 'the main conclusion' because it has sub-evidence.", why: "An Intermediate Conclusion is supported by a premise AND in turn supports the final conclusion.", fix: "Apply the 'Therefore' test between the two boldfaced statements." },
-    { id: "vr7", sec: "VR", title: "31. True-in-Passage but Wrong-Paragraph Trap in RC", trap: "Selecting a factual detail from Paragraph 3 to answer a question about Paragraph 1's purpose.", why: "GMAC tests structural function, not mere keyword recognition.", fix: "Verify which paragraph the stem anchors to before evaluating options." },
+    { id: "vr7", sec: "VR", title: "31. True-in-Passage but Wrong-Paragraph Trap in RC", trap: "Selecting a factual detail from Paragraph 3 to answer a question about Paragraph 1's purpose.", why: "tests structural function, not mere keyword recognition.", fix: "Verify which paragraph the stem anchors to before evaluating options." },
     { id: "vr8", sec: "VR", title: "32. Correlation-to-Causation Flaw Blindness", trap: "Missing that the author assumed X caused Y simply because X preceded Y.", why: "Ignores reverse causality (Y caused X) and third-factor common causes (Z caused both).", fix: "Look for an alternative cause or reverse-causality option on Flaw & Weaken stems." },
     { id: "vr9", sec: "VR", title: "33. Percentage vs. Raw Number Fallacy in CR", trap: "Concluding more total accidents occurred because accident rate per mile rose.", why: "If total miles driven fell sharply, total accidents could actually decrease.", fix: "Check whether the stimulus shifts between rates/percentages and absolute counts." },
     { id: "vr10", sec: "VR", title: "34. Resolve-the-Paradox Choice That Explains Only One Side", trap: "Picking a choice that explains why Fact A happened while leaving Fact B mysterious.", why: "A valid Paradox resolution must allow BOTH seemingly contradictory facts to be true simultaneously.", fix: "Test whether the choice bridges both sides of the discrepancy." },
     { id: "vr11", sec: "VR", title: "35. Sampling Bias Overlooked in Survey Arguments", trap: "Accepting a voluntary online poll as representative of all consumers.", why: "Self-selected respondents systematically differ from the broader target population.", fix: "Check whether the sample group represents the conclusion's population." },
-    { id: "vr12", sec: "VR", title: "36. Author's Tone vs. Cited Critic's Tone in RC", trap: "Attributing a harsh critique mentioned in the passage to the author when the author later rebuts it.", why: "GMAC passages frequently introduce a conventional view only to overturn it in Paragraph 2.", fix: "Track transition pivots ('However', 'Yet', 'Recent evidence suggests')." }
+    { id: "vr12", sec: "VR", title: "36. Author's Tone vs. Cited Critic's Tone in RC", trap: "Attributing a harsh critique mentioned in the passage to the author when the author later rebuts it.", why: "passages frequently introduce a conventional view only to overturn it in Paragraph 2.", fix: "Track transition pivots ('However', 'Yet', 'Recent evidence suggests')." }
   ];
 
   window._ACTIVE_MODE_IDX = Number(window._ACTIVE_MODE_IDX || 0);
@@ -237,7 +237,7 @@
     window.diagnoseGmacChapterTrap();
   };
 
-  // Native Tab 3: 100% GMAC / GOALisB 805 / OG / EA Verbal Studio (CR & RC Only — Zero CAT/TITA/SC)
+  // Native Tab 3: 100% / GOALisB 805 / OG / EA Verbal Studio (CR & RC Only — Zero CAT/TITA/SC)
   const VR_PILLARS = [
     {
       id: "gmac_vr_na",
@@ -515,7 +515,7 @@
       ${_gmatVrSixPillars(modObj, idx)}
       ${examples.length ? `
         <div class="p-4 rounded-xl bg-emerald-50/70 border border-emerald-200 space-y-2.5 mt-3">
-          <div class="text-[11px] font-extrabold uppercase tracking-wide text-emerald-800">Step-by-Step GMAC Logic Walkthroughs (${examples.length} Solved Examples)</div>
+          <div class="text-[11px] font-extrabold uppercase tracking-wide text-emerald-800">Step-by-Step Logic Walkthroughs (${examples.length} Solved Examples)</div>
           ${examples.map((ex, i) => `
             <div class="p-3.5 rounded-xl bg-white border border-emerald-200 space-y-1.5 text-xs">
               <div class="font-extrabold text-slate-900">Example ${i + 1}: ${ex.q}</div>
@@ -536,7 +536,7 @@
     const m = MODES[mIdx] || MODES[0];
     const mod = VR_PILLARS[window._GMAC_VR_IDX] || VR_PILLARS[0];
     const isTheory = window._GMAC_VR_MODE === "theory";
-    const scaleChip = mIdx === 1 ? "OG 2025–26 Verbal Rubric" : (mIdx === 2 ? "EA 100–200 Scale" : "GOALisB 805 Scale");
+    const scaleChip = mIdx === 1 ? "Core Verbal Rubric" : (mIdx === 2 ? "EA 100–200 Scale" : "GOALisB 805 Scale");
 
     host.innerHTML = `
       <div class="space-y-4">
@@ -588,7 +588,7 @@
               </div>
             ` : `
               <div class="space-y-4">
-                <div class="text-xs font-extrabold uppercase text-emerald-700">Step-by-Step GMAC Logic Walkthrough</div>
+                <div class="text-xs font-extrabold uppercase text-emerald-700">Step-by-Step Logic Walkthrough</div>
                 ${mod.examples.map((ex, i) => `
                   <div class="p-4 rounded-xl bg-emerald-50/60 border border-emerald-200 space-y-2 text-xs">
                     <div class="font-bold text-slate-900">Example ${i + 1}: ${ex.q}</div>
@@ -692,7 +692,7 @@
 
           <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap justify-between items-center gap-3 text-xs">
             <div class="flex items-center gap-2">
-              <span class="font-extrabold text-indigo-700 uppercase">GMAC SECTION ORDER:</span>
+              <span class="font-extrabold text-indigo-700 uppercase">SECTION ORDER:</span>
               <select class="px-3 py-1.5 rounded-lg border border-slate-300 bg-white font-semibold text-slate-800">
                 ${mIdx === 2
                   ? '<option>1. Integrated Reasoning &rarr; Verbal &rarr; Quant (Official EA Fixed Order)</option>'
@@ -770,7 +770,7 @@
     `;
   };
 
-  // Tab 6: Full 36-Trap GMAC Clinic (12 QR + 12 DI/IR + 12 VR)
+  // Tab 6: Full 36-Trap Clinic (12 QR + 12 DI/IR + 12 VR)
   window.renderTab6 = function (el) {
     const host = el || document.getElementById("main-workspace") || document.querySelector("main");
     if (!host) return;
@@ -785,13 +785,13 @@
       <div class="space-y-4">
         <div style="background:${m.bannerBg};border:1px solid ${m.bannerBorder};color:${m.bannerColor};" class="px-4 py-2.5 rounded-xl text-xs font-extrabold flex flex-wrap justify-between items-center gap-2">
           <span>${m.bannerText}</span>
-          <span>GMAC Adaptive &amp; Unanswered-Penalty Shield</span>
+          <span>Adaptive &amp; Unanswered-Penalty Shield</span>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
           <div class="lg:col-span-8 bg-white border border-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
             <div>
-              <div class="text-[11px] font-extrabold uppercase tracking-wider text-rose-600">GMAC ADAPTIVE &amp; UNANSWERED-PENALTY SHIELD (${m.short})</div>
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-rose-600">ADAPTIVE &amp; UNANSWERED-PENALTY SHIELD (${m.short})</div>
               <h2 class="text-xl font-black text-slate-900 mt-0.5">Trap Doctor Clinic (36 High-Frequency Traps &bull; 12 Per Section)</h2>
               <p class="text-xs text-slate-600 mt-1">Mastered &amp; Defused: <strong>${defused.size} / 36</strong> traps across QR, ${midLabel}, VR.</p>
             </div>
@@ -1080,11 +1080,11 @@
         txt === "GMAT VERBAL REASONING MODULES (7 CHAPTERS)" ||
         txt === "GOALISB 805 VERBAL STUDIO (23 Qs • 45m • ZERO SC)" ||
         txt === "Core Syllabus & Topic Mastery (OG) VERBAL BANK (CR & RC)" ||
-        txt === "GMAC® EXECUTIVE ASSESSMENT (EA) VERBAL (14 Qs • 30m)"
+        txt === "GOALISB 200 EXECUTIVE TRACK VERBAL (14 Qs • 30m)"
       ) {
         if (node.textContent !== m.vSide) node.textContent = m.vSide;
       }
-      if (/^(GMAT VERBAL STUDIO|GOALISB 805 VERBAL|GMAC® OG VERBAL|GMAC® EA VERBAL)\s*\(CR & RC/i.test(txt)) {
+      if (/^(GMAT VERBAL STUDIO|GOALISB 805 VERBAL|CORE SYLLABUS VERBAL|GOALISB 200 EA VERBAL)\s*\(CR & RC/i.test(txt)) {
         const suffix = txt.includes("• MODULE") ? txt.slice(txt.indexOf("• MODULE")) : "";
         const nextTxt = suffix ? `${m.vBadge} ${suffix}` : m.vBadge;
         if (node.textContent !== nextTxt) node.textContent = nextTxt;

@@ -34,7 +34,7 @@
           q: `${q.stimulus ? q.stimulus + "\n\n" : ""}${q.prompt}`,
           opts: q.options.slice(0, 5),
           ans: typeof q.correct === "number" ? q.correct : 0,
-          exp: q.explanation || "Official GMAC Critical Reasoning solution."
+          exp: q.explanation || "Official Critical Reasoning solution."
         });
       }
     });
@@ -50,7 +50,7 @@
             q: `${p.passage ? p.passage + "\n\n" : ""}${q.prompt}`,
             opts: q.options.slice(0, 5),
             ans: typeof q.correct === "number" ? q.correct : 0,
-            exp: q.explanation || "Official GMAC Reading Comprehension solution."
+            exp: q.explanation || "Official Reading Comprehension solution."
           });
         }
       });
@@ -66,7 +66,7 @@
           q: q.stem,
           opts: q.options.slice(0, 5),
           ans: typeof q.correct === "number" ? q.correct : 0,
-          exp: q.explanation || "Official GMAC Data Insights solution."
+          exp: q.explanation || "Official Data Insights solution."
         });
       }
     });
@@ -198,7 +198,7 @@
           </div>
           <div style="font-size:12px; font-weight:600; color:#0f172a; margin-bottom:6px; white-space:pre-line;">${q.q}</div>
           <div style="font-size:11px; color:#334155;"><strong>Your Response:</strong> ${subText}</div>
-          <div style="font-size:11px; color:#065f46;"><strong>Official GMAC Answer:</strong> ${offText}</div>
+          <div style="font-size:11px; color:#065f46;"><strong>Official Answer:</strong> ${offText}</div>
           <div style="font-size:11px; color:#475569; margin-top:4px;"><strong>Explanation:</strong> ${q.exp}</div>
         </div>
       `;

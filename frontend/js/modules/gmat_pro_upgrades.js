@@ -1,9 +1,9 @@
 // ==============================================================================
 // GOALisB GMAT PRO UPGRADES:
 // 1. In-Portal Freemium vs. Go Pro Learner (INR / USD Dual-Currency Checkout)
-// 2. Pre-Mock 6-Permutation GMAC Section Order Selector
+// 2. Pre-Mock 6-Permutation Section Order Selector
 // 3. DI-Only On-Screen Calculator (Locked during QR & VR)
-// 4. GMAT Superscore Tracker (August 2026 GMAC Max QR + Max VR + Max DI)
+// 4. GMAT Superscore Tracker (August 2026 Max QR + Max VR + Max DI)
 // ==============================================================================
 (function () {
   const PRO_KEY = "goalisb_pro_plan_gmat_v1";
@@ -81,7 +81,7 @@
           <div>
             <span style="display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(245,158,11,0.18);color:#fcd34d;font-size:10px;font-weight:800;text-transform:uppercase;">GLOBAL GRAD SUITE &bull; FREEMIUM VS. GO PRO LEARNER</span>
             <h3 style="margin:6px 0 2px;font-size:20px;font-weight:900;color:#ffffff;">Upgrade Your GMAT Exam (205–805) Preparation</h3>
-            <p style="margin:0;font-size:12px;color:#94a3b8;">Same portal, zero data loss—unlock unlimited adaptive simulations, 6 GMAC section orders, DI calculator &amp; Superscore tracking.</p>
+            <p style="margin:0;font-size:12px;color:#94a3b8;">Same portal, zero data loss—unlock unlimited adaptive simulations, 6 section orders, DI calculator &amp; Superscore tracking.</p>
           </div>
           <div style="display:flex;align-items:center;gap:8px;">
             <div style="display:inline-flex;background:#020617;border:1px solid #334155;border-radius:10px;padding:3px;">
@@ -131,7 +131,7 @@
               <div style="font-size:22px;font-weight:900;color:#fff;margin:4px 0;">${singlePrice} <span style="font-size:11px;font-weight:500;color:#cbd5e1;">/ 6 Months</span></div>
               <ul style="margin:10px 0 0;padding-left:16px;color:#f8fafc;line-height:1.65;">
                 <li><strong>Unlimited</strong> 64-Q Adaptive GMAT Mocks</li>
-                <li>All <strong>6 GMAC Section Orders</strong> &amp; DI Calculator</li>
+                <li>All <strong>6 Section Orders</strong> &amp; DI Calculator</li>
                 <li><strong>GMAT Superscore</strong> (Max QR+VR+DI) Analytics</li>
                 <li>Full Unwatermarked 64-Q PDF Marksheet &amp; Script</li>
                 <li>Unlimited Socratic AI Trap &amp; Doubt Breakdowns</li>
@@ -215,7 +215,7 @@
   };
 
   // ----------------------------------------------------------------------------
-  // 3. PRE-MOCK 6-PERMUTATION GMAC SECTION ORDER SELECTOR
+  // 3. PRE-MOCK 6-PERMUTATION SECTION ORDER SELECTOR
   // ----------------------------------------------------------------------------
   window._GMAT_SECTION_ORDER = window._GMAT_SECTION_ORDER || "QR-VR-DI";
   const SECTION_ORDERS = [
@@ -229,7 +229,7 @@
 
   window.setGmatSectionOrder = function (val) {
     if (val !== "QR-VR-DI" && !window.isGmatProLearner()) {
-      window.openGmatProModal("Customizing GMAC Section Order (" + val.replace(/-/g, " → ") + ") is unlocked in Go Pro Learner.");
+      window.openGmatProModal("Customizing Section Order (" + val.replace(/-/g, " → ") + ") is unlocked in Go Pro Learner.");
       const sel = document.getElementById("gmat-sec-order-select");
       if (sel) sel.value = "QR-VR-DI";
       window._GMAT_SECTION_ORDER = "QR-VR-DI";
@@ -301,7 +301,7 @@
       const ss = window.computeGmatSuperscore();
       bar.innerHTML = `
         <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
-          <span style="font-weight:800;color:#4338ca;text-transform:uppercase;font-size:11px;">GMAC Section Order:</span>
+          <span style="font-weight:800;color:#4338ca;text-transform:uppercase;font-size:11px;">Section Order:</span>
           <select id="gmat-sec-order-select" onchange="window.setGmatSectionOrder(this.value)"
             style="border:1px solid #94a3b8;border-radius:10px;padding:6px 10px;font-weight:700;font-size:12px;background:#fff;color:#0f172a;">
             ${SECTION_ORDERS.map(([val, lbl]) => `<option value="${val}" ${window._GMAT_SECTION_ORDER === val ? "selected" : ""}>${lbl}</option>`).join("")}
@@ -346,7 +346,7 @@
       card.style.cssText = "padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#eef2ff,#ecfdf5);border:1px solid #a5b4fc;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;font-size:12px;";
       card.innerHTML = `
         <div>
-          <div style="font-size:10px;font-weight:800;color:#4338ca;text-transform:uppercase;">AUGUST 2026 GMAC FEATURE &bull; GMAT SUPERSCORE TRACKER</div>
+          <div style="font-size:10px;font-weight:800;color:#4338ca;text-transform:uppercase;">AUGUST 2026 FEATURE &bull; GMAT SUPERSCORE TRACKER</div>
           <div style="font-size:14px;font-weight:900;color:#0f172a;margin-top:2px;">
             ${ss ? `Composite Superscore: <span style="color:#047857;">${ss.superscore805} / 805</span> (Best QR ${ss.maxQR} + Best VR ${ss.maxVR} + Best DI ${ss.maxDI})` : "Complete 2+ Full Mocks to Combine Peak QR, VR & DI Sections"}
           </div>

@@ -4,9 +4,9 @@ window.formatSixPillarBlocks = function (paras) {
   const badges = [
     { num: "01", title: "First-Principles Conceptual Foundation", cls: "border-indigo-300 dark:border-indigo-500/30 bg-indigo-50/70 dark:bg-indigo-950/30", tag: "text-indigo-700 dark:text-indigo-300" },
     { num: "02", title: "Deep Concept Bridge: Standard Routine vs. 705+ Execution", cls: "border-emerald-300 dark:border-emerald-500/30 bg-emerald-50/70 dark:bg-emerald-950/30", tag: "text-emerald-700 dark:text-emerald-300" },
-    { num: "03", title: "Complete Sub-Topic & GMAC Pattern Taxonomy", cls: "border-sky-300 dark:border-sky-500/30 bg-sky-50/70 dark:bg-sky-950/30", tag: "text-sky-700 dark:text-sky-300" },
+    { num: "03", title: "Complete Sub-Topic & Pattern Taxonomy", cls: "border-sky-300 dark:border-sky-500/30 bg-sky-50/70 dark:bg-sky-950/30", tag: "text-sky-700 dark:text-sky-300" },
     { num: "04", title: "Annotated Theorems, Identities & Validity Domains", cls: "border-violet-300 dark:border-violet-500/30 bg-violet-50/70 dark:bg-violet-950/30", tag: "text-violet-700 dark:text-violet-300" },
-    { num: "05", title: "GMAC Adaptive Trap Anatomy & Guardrails", cls: "border-rose-300 dark:border-rose-500/30 bg-rose-50/70 dark:bg-rose-950/30", tag: "text-rose-700 dark:text-rose-300" },
+    { num: "05", title: "Adaptive Trap Anatomy & Guardrails", cls: "border-rose-300 dark:border-rose-500/30 bg-rose-50/70 dark:bg-rose-950/30", tag: "text-rose-700 dark:text-rose-300" },
     { num: "06", title: "Exam-Day Triage, Review Edits & Pacing Protocol", cls: "border-amber-300 dark:border-amber-500/30 bg-amber-50/70 dark:bg-amber-950/30", tag: "text-amber-700 dark:text-amber-300" }
   ];
 

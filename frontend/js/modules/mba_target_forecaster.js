@@ -206,7 +206,7 @@
         diffLabel: "Adaptive Pool Calibration",
         diffs: [
           { val: "TOUGH", label: "705+ Hard Adaptive (+15 Eq.)", adj: 15 },
-          { val: "MODERATE", label: "Standard GMAC Adaptive (0 Eq.)", adj: 0 },
+          { val: "MODERATE", label: "Standard Adaptive (0 Eq.)", adj: 0 },
           { val: "EASY", label: "High-Cutoff Pool (-10 Eq.)", adj: -10 }
         ],
         catLabel: "Applicant Pool",
@@ -381,7 +381,7 @@
         diffLabel: "Adaptive Window Difficulty",
         diffs: [
           { val: "TOUGH", label: "Tough Adaptive Window (+12 Eq.)", adj: 12 },
-          { val: "MODERATE", label: "Standard GMAC Window (0 Eq.)", adj: 0 },
+          { val: "MODERATE", label: "Standard Window (0 Eq.)", adj: 0 },
           { val: "EASY", label: "High-Cutoff Window (-8 Eq.)", adj: -8 }
         ],
         catLabel: "Target Campus Track",
