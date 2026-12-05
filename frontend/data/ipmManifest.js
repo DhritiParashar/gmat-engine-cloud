@@ -1,11 +1,11 @@
 window.IPM_MANIFEST = {
   brand: "GOALisB GMAT Master",
-  tagline: "Adaptive Prep for GMAT Focus Edition (205–805 Scale) • M7, INSEAD, LBS & ISB",
+  tagline: "Adaptive Prep for GOALisB 805 Edition (205–805 Scale) • M7, INSEAD, LBS & ISB",
 
   examModes: {
     ALL_IIM_MASTER: {
       id: "ALL_IIM_MASTER",
-      label: "GMAT Focus Standard (64 Qs)",
+      label: "GOALisB 805 Standard (64 Qs)",
       badge: "205–805 Scale",
       campuses: [
         "Harvard Business School", "Stanford GSB", "Wharton", "INSEAD",

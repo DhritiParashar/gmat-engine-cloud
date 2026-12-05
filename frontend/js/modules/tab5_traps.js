@@ -79,7 +79,7 @@ window.renderTrapClinic5 = function (el) {
           ["VR", "RC Extreme Quantifier Distortion: Falling for 'all', 'never', or 'solely' when the text says 'some' or 'typically'."],
           ["VR", "CR Evaluate Question Variance: Picking an answer that has zero impact on the conclusion whether answered 'Yes' or 'No'."],
           ["VR", "CR Flaw Description Mismatch: Mislabeling a 'circular reasoning' flaw as an 'ad hominem' or 'false dilemma'."],
-          ["VR", "Adaptive Q1–Q6 Rush Penalty: Rushing the opening 6 questions and depressing the GMAT Focus adaptive trajectory."],
+          ["VR", "Adaptive Q1–Q6 Rush Penalty: Rushing the opening 6 questions and depressing the GOALisB 805 adaptive trajectory."],
           ["DI", "Data Sufficiency C-Trap: Jumping to Choice C (Both Together) when Statement (1) or (2) ALONE was already sufficient."],
           ["DI", "Data Sufficiency Value vs. Yes/No Confusion: Treating 'No, x is definitely not > 5' as insufficient in a Yes/No question (a definite 'No' IS sufficient!)."],
           ["DI", "Data Sufficiency Carryover Contamination: Importing numbers from Statement (1) while evaluating Statement (2) alone."],
@@ -91,7 +91,7 @@ window.renderTrapClinic5 = function (el) {
           ["DI", "Percent Points vs. Percentage Change: Confusing a rise from 10% to 12% (+2 percentage points) with a +2% relative increase (+20% relative)."],
           ["DI", "Unstated Integer Constraint in DS: Assuming 'x + y = 10' restricts x and y to positive integers when decimals/negatives are allowed."],
           ["DI", "Review-and-Edit Budget Blowout: Spending 5 minutes at the end re-solving a question you already solved cleanly."],
-          ["DI", "Leaving Final DI Questions Blank: GMAT Focus imposes a severe score penalty for unanswered questions at time expiry."]
+          ["DI", "Leaving Final DI Questions Blank: GOALisB 805 imposes a severe score penalty for unanswered questions at time expiry."]
         ]
       : [
           ["Quant", "QC Boundary Trap (0, 1, Negatives, Fractions): Testing only x = 2 and x = 3 in Quantitative Comparison."],

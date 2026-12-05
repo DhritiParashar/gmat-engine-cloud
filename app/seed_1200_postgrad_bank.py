@@ -216,10 +216,10 @@ def build_gmat_1200() -> list:
             "topic": "Quantitative Reasoning (Zero Geometry)", "chapter_name": "GOALisB 805 QR 86+ Bank",
             "exam_tags": "GMAT_FOCUS,ALL", "q_type": "MCQ", "difficulty": "705+ Hard" if i % 3 == 0 else "Moderate",
             "prompt": prompt, "options": opts, "answer": "0", "explanation": exp,
-            "pyq_exam": "GMAT Focus", "pyq_year": str(2023 + (i % 4))
+            "pyq_exam": "GOALisB 805", "pyq_year": str(2023 + (i % 4))
         })
 
-    # 2. GMAT Focus Data Insights (DS, MSR, TPA, Graphics/Tables) - 390 items
+    # 2. GOALisB 805 Data Insights (DS, MSR, TPA, Graphics/Tables) - 390 items
     ds_opts = [
         "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
         "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
@@ -252,7 +252,7 @@ def build_gmat_1200() -> list:
                 "topic": "Data Insights (MSR & TPA)", "chapter_name": "GOALisB 805 DI 85+ Bank",
                 "exam_tags": "GMAT_FOCUS,ALL", "q_type": "MCQ", "difficulty": "705+ Hard" if i % 2 == 0 else "Moderate",
                 "prompt": prompt, "options": opts, "answer": ans, "explanation": exp,
-                "pyq_exam": "GMAT Focus", "pyq_year": str(2023 + (i % 4))
+                "pyq_exam": "GOALisB 805", "pyq_year": str(2023 + (i % 4))
             })
             continue
         else:
@@ -268,7 +268,7 @@ def build_gmat_1200() -> list:
                 "topic": "Two-Part Analysis", "chapter_name": "GOALisB 805 DI 85+ Bank",
                 "exam_tags": "GMAT_FOCUS,ALL", "q_type": "MCQ", "difficulty": "705+ Hard",
                 "prompt": prompt, "options": opts, "answer": ans, "explanation": exp,
-                "pyq_exam": "GMAT Focus", "pyq_year": "2026"
+                "pyq_exam": "GOALisB 805", "pyq_year": "2026"
             })
             continue
         recs.append({
@@ -276,10 +276,10 @@ def build_gmat_1200() -> list:
             "topic": "Data Sufficiency", "chapter_name": "GOALisB 805 DI 85+ Bank",
             "exam_tags": "GMAT_FOCUS,ALL", "q_type": "MCQ", "difficulty": "705+ Hard" if i % 3 == 0 else "Moderate",
             "prompt": prompt, "options": ds_opts, "answer": ans, "explanation": exp,
-            "pyq_exam": "GMAT Focus", "pyq_year": str(2023 + (i % 4))
+            "pyq_exam": "GOALisB 805", "pyq_year": str(2023 + (i % 4))
         })
 
-    # 3. GMAT Focus Verbal Reasoning (Zero Sentence Correction: CR & RC only) - 390 items
+    # 3. GOALisB 805 Verbal Reasoning (Zero Sentence Correction: CR & RC only) - 390 items
     vr_bank = [
         ("Critical Reasoning — Weaken", "Argument: 'Employees who use standing desks report 18% higher afternoon alertness; therefore, replacing all office chairs with standing desks will raise company-wide productivity by 18%.' Which weakens the argument?", ["Self-selected standing-desk users were already the most energetic employees.", "Standing desks cost 30% more than ergonomic chairs.", "Some employees prefer morning meetings.", "Office lighting was upgraded two years ago."], "0", "Reveals self-selection bias between desk choice and baseline energy."),
         ("Critical Reasoning — Assumption", "Argument: 'Switching our fleet to electric vans will cut delivery fuel expenses by 40% next year.' Required assumption?", ["Commercial electricity tariffs will not surge enough to offset gasoline savings.", "Electric vans have larger cargo bays.", "Competitors also use electric vehicles.", "Drivers require one week of training."], "0", "If electricity costs spike, total energy expense will not drop by 40%."),
@@ -290,10 +290,10 @@ def build_gmat_1200() -> list:
         top, stem, opts, ans, exp = vr_bank[i % len(vr_bank)]
         recs.append({
             "q_code": f"GMAT1200_VR_{i:04d}", "source_type": "OFFICIAL_PYQ", "section": "VARC",
-            "topic": top, "chapter_name": "GMAT Focus Verbal (CR & RC)",
+            "topic": top, "chapter_name": "GOALisB 805 Verbal (CR & RC)",
             "exam_tags": "GMAT_FOCUS,ALL", "q_type": "MCQ", "difficulty": "705+ Hard" if i % 2 == 0 else "Moderate",
             "prompt": f"[GMAT {top} #{i}] {stem}", "options": opts, "answer": ans, "explanation": exp,
-            "pyq_exam": "GMAT Focus", "pyq_year": str(2023 + (i % 4))
+            "pyq_exam": "GOALisB 805", "pyq_year": str(2023 + (i % 4))
         })
     return recs
 

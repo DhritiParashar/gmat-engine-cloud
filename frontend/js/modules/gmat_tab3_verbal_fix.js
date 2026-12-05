@@ -128,7 +128,7 @@
       sub: "4–5 Qs per Test • 5 Worked Causal, Sampling & Baseline Walkthroughs",
       topicTag: "Weaken",
       keywords: ["weaken", "undermine", "flaw", "vulnerable", "criticism"],
-      overview: "Weaken and Flaw questions expose the hidden vulnerability between evidence and conclusion. Over 70% of GMAT Focus Weaken items exploit either Causal Fallacies (confusing correlation with causation) or Unrepresentative Samples.",
+      overview: "Weaken and Flaw questions expose the hidden vulnerability between evidence and conclusion. Over 70% of GOALisB 805 Weaken items exploit either Causal Fallacies (confusing correlation with causation) or Unrepresentative Samples.",
       bridge: "Concept Bridge (3-Prong Causal Dismantling): To break 'X caused Y', introduce (1) Third-Factor Confounder Z causing both X and Y, (2) Reverse Causation (Y caused X), or (3) High X without Y.",
       prereq: "Prerequisites & Core Identities: Accept all stated facts in the stimulus as 100% true. Never pick an answer that merely attacks a minor premise rather than the inferential leap.",
       rules: [
@@ -187,7 +187,7 @@
       keywords: ["strengthen", "support", "evaluate", "useful to know"],
       overview: "Strengthen questions ask for new evidence that makes the conclusion significantly more plausible. Evaluate questions ask for a neutral question whose 'Yes' answer strengthens and 'No' answer weakens (the Variance Test).",
       bridge: "Concept Bridge (The Variance Test for Evaluate): Test any Evaluate choice by plugging in 'Yes' vs. 'No'. Only the correct choice splits the argument in two opposite directions.",
-      prereq: "Prerequisites & Core Identities: Ruling out a major alternative cause or establishing a clean control group is the single highest-yield Strengthen pattern on GMAT Focus.",
+      prereq: "Prerequisites & Core Identities: Ruling out a major alternative cause or establishing a clean control group is the single highest-yield Strengthen pattern on GOALisB 805.",
       rules: [
         "Rule 1 (Rule Out Alternative Cause): If X -> Y is claimed, showing that Z (the obvious rival cause) did NOT occur strongly reinforces X -> Y.",
         "Rule 2 (Control Group Confirmation): Showing that a matched group WITHOUT X did NOT experience Y validates X's causal impact.",
@@ -438,7 +438,7 @@
           ans: typeof q.correct_index === "number"
             ? q.correct_index
             : Math.max(0, ["A", "B", "C", "D", "E"].indexOf(String(q.answer || q.correct_option || "A").trim().toUpperCase()[0])),
-          exp: q.explanation || q.solution || "Verified GMAT Focus PostgreSQL solution.",
+          exp: q.explanation || q.solution || "Verified GOALisB 805 PostgreSQL solution.",
           topic: q.topic || q.subtopic || "Critical Reasoning",
           source: "PostgreSQL Live DB"
         })).filter(it => it.q && it.opts.length >= 4 && !/sentence correction|grammatically/i.test(it.q));
@@ -485,7 +485,7 @@
       q: q.question || q.stem || "",
       opts: q.options || [],
       ans: typeof q.correctIndex === "number" ? q.correctIndex : (typeof q.ans === "number" ? q.ans : 0),
-      exp: q.explanation || q.solution || "Official GMAT Focus Verbal solution.",
+      exp: q.explanation || q.solution || "Official GOALisB 805 Verbal solution.",
       topic: q.topic || "Critical Reasoning",
       source: "GMAT Official Bank"
     }));
@@ -578,7 +578,7 @@
         ${activeDrills.map((d, di) => `
           <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 space-y-2.5">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-extrabold text-indigo-600 uppercase">GMAT Focus Drill ${di + 1}</span>
+              <span class="text-xs font-extrabold text-indigo-600 uppercase">GOALisB 805 Drill ${di + 1}</span>
               <span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold">${d.source || "PostgreSQL Live DB"}</span>
             </div>
             <p class="text-sm font-bold text-slate-900 dark:text-white leading-relaxed">${d.q}</p>

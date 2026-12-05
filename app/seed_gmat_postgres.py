@@ -22,7 +22,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (2x)/2 = (3y)/3 = 3, yielding maximum 243.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q002",
@@ -44,7 +44,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (3x)/2 = (4y)/3 = 4, yielding maximum 192.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q003",
@@ -66,7 +66,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (3x)/2 = (5y)/3 = 5, yielding maximum 300.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q004",
@@ -88,7 +88,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (4x)/3 = (3y)/2 = 4, yielding maximum 192.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q005",
@@ -110,7 +110,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (5x)/2 = (2y)/3 = 5, yielding maximum 1688.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q006",
@@ -132,7 +132,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (2x)/3 = (5y)/2 = 5, yielding maximum 1688.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q007",
@@ -154,7 +154,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (3x)/4 = (2y)/2 = 3, yielding maximum 2304.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q008",
@@ -176,7 +176,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (4x)/2 = (5y)/2 = 4, yielding maximum 10.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q009",
@@ -198,7 +198,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (6x)/2 = (4y)/3 = 6, yielding maximum 364.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q010",
@@ -220,7 +220,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (2x)/3 = (4y)/3 = 4, yielding maximum 5832.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q011",
@@ -242,7 +242,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (5x)/3 = (3y)/2 = 5, yielding maximum 300.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q012",
@@ -264,7 +264,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (3x)/3 = (4y)/2 = 5, yielding maximum 781.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q013",
@@ -286,7 +286,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (2x)/2 = (6y)/4 = 4, yielding maximum 809.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q014",
@@ -308,7 +308,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (7x)/2 = (3y)/5 = 5, yielding maximum 82016.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q015",
@@ -330,7 +330,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Weighted AM-GM sets (4x)/3 = (6y)/3 = 5, yielding maximum 824.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q016",
@@ -352,7 +352,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 80 * (1 - 8/80) * (1 - 16/80) = 57.6 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q017",
@@ -374,7 +374,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 90 * (1 - 9/90) * (1 - 18/90) = 64.8 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q018",
@@ -396,7 +396,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 100 * (1 - 10/100) * (1 - 20/100) = 72 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q019",
@@ -418,7 +418,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 120 * (1 - 12/120) * (1 - 24/120) = 86.4 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q020",
@@ -440,7 +440,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 60 * (1 - 6/60) * (1 - 12/60) = 43.2 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q021",
@@ -462,7 +462,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 75 * (1 - 15/75) * (1 - 25/75) = 40 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q022",
@@ -484,7 +484,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 60 * (1 - 12/60) * (1 - 15/60) = 36 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q023",
@@ -506,7 +506,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 100 * (1 - 20/100) * (1 - 25/100) = 60 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q024",
@@ -528,7 +528,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 80 * (1 - 16/80) * (1 - 20/80) = 48 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q025",
@@ -550,7 +550,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 90 * (1 - 18/90) * (1 - 30/90) = 48 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q026",
@@ -572,7 +572,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 120 * (1 - 24/120) * (1 - 30/120) = 72 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q027",
@@ -594,7 +594,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 150 * (1 - 15/150) * (1 - 30/150) = 108 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q028",
@@ -616,7 +616,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 200 * (1 - 20/200) * (1 - 40/200) = 144 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q029",
@@ -638,7 +638,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 64 * (1 - 8/64) * (1 - 16/64) = 42 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q030",
@@ -660,7 +660,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 72 * (1 - 9/72) * (1 - 18/72) = 47.25 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q031",
@@ -682,7 +682,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 100 * (1 - 15/100) * (1 - 20/100) = 68 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q032",
@@ -704,7 +704,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 80 * (1 - 10/80) * (1 - 20/80) = 52.5 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q033",
@@ -726,7 +726,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 120 * (1 - 20/120) * (1 - 30/120) = 75 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q034",
@@ -748,7 +748,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 90 * (1 - 15/90) * (1 - 18/90) = 60 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q035",
@@ -770,7 +770,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 100 * (1 - 25/100) * (1 - 20/100) = 60 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q036",
@@ -792,7 +792,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 50 * (1 - 10/50) * (1 - 10/50) = 32 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q037",
@@ -814,7 +814,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 80 * (1 - 20/80) * (1 - 20/80) = 45 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q038",
@@ -836,7 +836,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 100 * (1 - 30/100) * (1 - 30/100) = 49 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q039",
@@ -858,7 +858,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 120 * (1 - 30/120) * (1 - 40/120) = 60 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q040",
@@ -880,7 +880,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Remaining = 200 * (1 - 40/200) * (1 - 50/200) = 120 liters.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q041",
@@ -902,7 +902,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 240 gives 20 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q042",
@@ -924,7 +924,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 360 gives 24 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q043",
@@ -946,7 +946,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 480 gives 24 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q044",
@@ -968,7 +968,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 540 gives 24 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q045",
@@ -990,7 +990,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 600 gives 24 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q046",
@@ -1012,7 +1012,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 720 gives 30 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q047",
@@ -1034,7 +1034,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 840 gives 32 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q048",
@@ -1056,7 +1056,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 900 gives 27 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q049",
@@ -1078,7 +1078,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 960 gives 28 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q050",
@@ -1100,7 +1100,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 1080 gives 32 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q051",
@@ -1122,7 +1122,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 1200 gives 30 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q052",
@@ -1144,7 +1144,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 1440 gives 36 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q053",
@@ -1166,7 +1166,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 1800 gives 36 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q054",
@@ -1188,7 +1188,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 2160 gives 40 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q055",
@@ -1210,7 +1210,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 2520 gives 48 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q056",
@@ -1232,7 +1232,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 300 gives 18 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q057",
@@ -1254,7 +1254,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 420 gives 24 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q058",
@@ -1276,7 +1276,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 660 gives 24 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q059",
@@ -1298,7 +1298,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 780 gives 24 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q060",
@@ -1320,7 +1320,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 1000 gives 16 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q061",
@@ -1342,7 +1342,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 1260 gives 36 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q062",
@@ -1364,7 +1364,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 1320 gives 32 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q063",
@@ -1386,7 +1386,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 1500 gives 24 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q064",
@@ -1408,7 +1408,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 1680 gives 40 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q065",
@@ -1430,7 +1430,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 1920 gives 32 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q066",
@@ -1452,7 +1452,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 2000 gives 20 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q067",
@@ -1474,7 +1474,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 2100 gives 36 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q068",
@@ -1496,7 +1496,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 2400 gives 36 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q069",
@@ -1518,7 +1518,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 2700 gives 36 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q070",
@@ -1540,7 +1540,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 3000 gives 32 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q071",
@@ -1562,7 +1562,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 3200 gives 24 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q072",
@@ -1584,7 +1584,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 3360 gives 48 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q073",
@@ -1606,7 +1606,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 3600 gives 45 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q074",
@@ -1628,7 +1628,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 3960 gives 48 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q075",
@@ -1650,7 +1650,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 4200 gives 48 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q076",
@@ -1672,7 +1672,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 4500 gives 36 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q077",
@@ -1694,7 +1694,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 4800 gives 42 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q078",
@@ -1716,7 +1716,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 5040 gives 60 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q079",
@@ -1738,7 +1738,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 5400 gives 48 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q080",
@@ -1760,7 +1760,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 6000 gives 40 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q081",
@@ -1782,7 +1782,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 6300 gives 54 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q082",
@@ -1804,7 +1804,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 7200 gives 54 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q083",
@@ -1826,7 +1826,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 7560 gives 64 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q084",
@@ -1848,7 +1848,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 8400 gives 60 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q085",
@@ -1870,7 +1870,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 9000 gives 48 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q086",
@@ -1892,7 +1892,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 9600 gives 48 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q087",
@@ -1914,7 +1914,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 10080 gives 72 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q088",
@@ -1936,7 +1936,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 10800 gives 60 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q089",
@@ -1958,7 +1958,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 12600 gives 72 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q090",
@@ -1980,7 +1980,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Prime factorization of 14400 gives 63 positive divisors.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q091",
@@ -1989,7 +1989,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 1)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2002,7 +2002,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q092",
@@ -2011,7 +2011,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 1)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2024,7 +2024,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q093",
@@ -2033,7 +2033,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 1)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -2046,7 +2046,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q094",
@@ -2055,7 +2055,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 1)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -2068,7 +2068,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q095",
@@ -2077,7 +2077,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 1)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -2090,7 +2090,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q096",
@@ -2099,7 +2099,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 2)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2112,7 +2112,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q097",
@@ -2121,7 +2121,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 2)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2134,7 +2134,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q098",
@@ -2143,7 +2143,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 2)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -2156,7 +2156,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q099",
@@ -2165,7 +2165,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 2)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -2178,7 +2178,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q100",
@@ -2187,7 +2187,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 2)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -2200,7 +2200,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q101",
@@ -2209,7 +2209,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 3)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2222,7 +2222,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q102",
@@ -2231,7 +2231,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 3)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2244,7 +2244,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q103",
@@ -2253,7 +2253,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 3)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -2266,7 +2266,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q104",
@@ -2275,7 +2275,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 3)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -2288,7 +2288,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q105",
@@ -2297,7 +2297,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 3)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -2310,7 +2310,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q106",
@@ -2319,7 +2319,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 4)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2332,7 +2332,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q107",
@@ -2341,7 +2341,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 4)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2354,7 +2354,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q108",
@@ -2363,7 +2363,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 4)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -2376,7 +2376,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q109",
@@ -2385,7 +2385,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 4)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -2398,7 +2398,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q110",
@@ -2407,7 +2407,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 4)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -2420,7 +2420,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q111",
@@ -2429,7 +2429,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 5)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2442,7 +2442,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q112",
@@ -2451,7 +2451,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 5)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2464,7 +2464,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q113",
@@ -2473,7 +2473,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 5)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -2486,7 +2486,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q114",
@@ -2495,7 +2495,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 5)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -2508,7 +2508,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q115",
@@ -2517,7 +2517,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 5)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -2530,7 +2530,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q116",
@@ -2539,7 +2539,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 6)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2552,7 +2552,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q117",
@@ -2561,7 +2561,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 6)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2574,7 +2574,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q118",
@@ -2583,7 +2583,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 6)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -2596,7 +2596,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q119",
@@ -2605,7 +2605,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 6)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -2618,7 +2618,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q120",
@@ -2627,7 +2627,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 6)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -2640,7 +2640,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q121",
@@ -2649,7 +2649,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 7)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2662,7 +2662,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q122",
@@ -2671,7 +2671,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 7)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2684,7 +2684,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q123",
@@ -2693,7 +2693,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 7)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -2706,7 +2706,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q124",
@@ -2715,7 +2715,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 7)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -2728,7 +2728,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q125",
@@ -2737,7 +2737,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 7)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -2750,7 +2750,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q126",
@@ -2759,7 +2759,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 8)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2772,7 +2772,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q127",
@@ -2781,7 +2781,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 8)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2794,7 +2794,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q128",
@@ -2803,7 +2803,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 8)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -2816,7 +2816,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q129",
@@ -2825,7 +2825,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 8)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -2838,7 +2838,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q130",
@@ -2847,7 +2847,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 8)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -2860,7 +2860,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q131",
@@ -2869,7 +2869,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 9)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2882,7 +2882,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q132",
@@ -2891,7 +2891,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 9)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2904,7 +2904,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q133",
@@ -2913,7 +2913,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 9)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -2926,7 +2926,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q134",
@@ -2935,7 +2935,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 9)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -2948,7 +2948,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q135",
@@ -2957,7 +2957,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 9)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -2970,7 +2970,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q136",
@@ -2979,7 +2979,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 10)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -2992,7 +2992,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q137",
@@ -3001,7 +3001,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 10)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3014,7 +3014,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q138",
@@ -3023,7 +3023,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 10)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -3036,7 +3036,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q139",
@@ -3045,7 +3045,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 10)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -3058,7 +3058,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q140",
@@ -3067,7 +3067,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 10)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -3080,7 +3080,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q141",
@@ -3089,7 +3089,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 11)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3102,7 +3102,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q142",
@@ -3111,7 +3111,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 11)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3124,7 +3124,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q143",
@@ -3133,7 +3133,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 11)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -3146,7 +3146,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q144",
@@ -3155,7 +3155,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 11)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -3168,7 +3168,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q145",
@@ -3177,7 +3177,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 11)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -3190,7 +3190,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q146",
@@ -3199,7 +3199,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 12)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3212,7 +3212,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q147",
@@ -3221,7 +3221,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 12)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3234,7 +3234,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q148",
@@ -3243,7 +3243,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 12)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -3256,7 +3256,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q149",
@@ -3265,7 +3265,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 12)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -3278,7 +3278,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q150",
@@ -3287,7 +3287,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 12)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -3300,7 +3300,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q151",
@@ -3309,7 +3309,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 13)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3322,7 +3322,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q152",
@@ -3331,7 +3331,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 13)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3344,7 +3344,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q153",
@@ -3353,7 +3353,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 13)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -3366,7 +3366,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q154",
@@ -3375,7 +3375,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 13)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -3388,7 +3388,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q155",
@@ -3397,7 +3397,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 13)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -3410,7 +3410,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q156",
@@ -3419,7 +3419,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 14)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3432,7 +3432,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q157",
@@ -3441,7 +3441,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 14)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3454,7 +3454,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q158",
@@ -3463,7 +3463,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 14)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -3476,7 +3476,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q159",
@@ -3485,7 +3485,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 14)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -3498,7 +3498,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q160",
@@ -3507,7 +3507,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 14)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -3520,7 +3520,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q161",
@@ -3529,7 +3529,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 15)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3542,7 +3542,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q162",
@@ -3551,7 +3551,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 15)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3564,7 +3564,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q163",
@@ -3573,7 +3573,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 15)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -3586,7 +3586,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q164",
@@ -3595,7 +3595,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 15)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -3608,7 +3608,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q165",
@@ -3617,7 +3617,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 15)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -3630,7 +3630,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q166",
@@ -3639,7 +3639,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 16)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3652,7 +3652,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q167",
@@ -3661,7 +3661,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 16)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3674,7 +3674,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q168",
@@ -3683,7 +3683,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 16)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -3696,7 +3696,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q169",
@@ -3705,7 +3705,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 16)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -3718,7 +3718,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q170",
@@ -3727,7 +3727,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 16)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -3740,7 +3740,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q171",
@@ -3749,7 +3749,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Algebra) (Case 17)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Is integer x > 0?\n(1) x^2 > 16\n(2) x^3 < 27",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3762,7 +3762,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "x = -5 satisfies both (-5)^2 = 25 > 16 and (-5)^3 = -125 < 27, whereas x = 2.5 fails (1) and x = -6 works => insufficient.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q172",
@@ -3771,7 +3771,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Data Sufficiency (Number Theory) (Case 17)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "If n is a positive integer, is n divisible by 12?\n(1) n is divisible by 6\n(2) n is divisible by 4",
     "options": [
       "Statement (1) ALONE is sufficient",
@@ -3784,7 +3784,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "lcm(6, 4) = 12 => combining (1) and (2) guarantees divisibility by 12.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q173",
@@ -3793,7 +3793,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Multi-Source Reasoning (Finance) (Case 17)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Tab 1: Division A revenue grew 20% to $120M while operating margin compressed from 25% to 20%.\nTab 2: Division B revenue fell 10% from $100M while operating margin expanded from 15% to 20%.\nWhat is the net change in combined operating profit?",
     "options": [
       "-$3.0M",
@@ -3806,7 +3806,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Div A: $24M vs $25M (-$1M). Div B: $18M vs $15M (+$3M). Net change = +$2.0M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q174",
@@ -3815,7 +3815,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Graphics & Table Interpretation (Case 17)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A firm's market share declines from 25% to 20% while total addressable industry revenue expands by 40%. By what percentage did the firm's absolute revenue change?",
     "options": [
       "-10%",
@@ -3828,7 +3828,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.20 * 140 = 28 vs initial 25 => (28 - 25)/25 = +12%.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q175",
@@ -3837,7 +3837,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "DI \u2022 Two-Part Analysis (Optimization) (Case 17)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "A fund allocates $100M across Senior Debt (yield 6%) and Mezzanine Notes (yield 11%) to earn exactly $8.2M annual interest. How much is allocated to Mezzanine Notes?",
     "options": [
       "$36M",
@@ -3850,7 +3850,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "0.06*(100 - M) + 0.11*M = 8.2 => 0.05*M = 2.2 => M = $44M.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q176",
@@ -3859,7 +3859,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 1)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -3872,7 +3872,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q177",
@@ -3881,7 +3881,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 1)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -3894,7 +3894,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q178",
@@ -3903,7 +3903,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 1)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -3916,7 +3916,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q179",
@@ -3925,7 +3925,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 1)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -3938,7 +3938,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q180",
@@ -3947,7 +3947,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 1)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -3960,7 +3960,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q181",
@@ -3969,7 +3969,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 2)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -3982,7 +3982,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q182",
@@ -3991,7 +3991,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 2)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -4004,7 +4004,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q183",
@@ -4013,7 +4013,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 2)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -4026,7 +4026,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q184",
@@ -4035,7 +4035,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 2)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -4048,7 +4048,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q185",
@@ -4057,7 +4057,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 2)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -4070,7 +4070,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q186",
@@ -4079,7 +4079,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 3)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -4092,7 +4092,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q187",
@@ -4101,7 +4101,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 3)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -4114,7 +4114,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q188",
@@ -4123,7 +4123,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 3)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -4136,7 +4136,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q189",
@@ -4145,7 +4145,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 3)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -4158,7 +4158,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q190",
@@ -4167,7 +4167,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 3)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -4180,7 +4180,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q191",
@@ -4189,7 +4189,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 4)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -4202,7 +4202,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q192",
@@ -4211,7 +4211,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 4)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -4224,7 +4224,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q193",
@@ -4233,7 +4233,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 4)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -4246,7 +4246,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q194",
@@ -4255,7 +4255,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 4)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -4268,7 +4268,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q195",
@@ -4277,7 +4277,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 4)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -4290,7 +4290,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q196",
@@ -4299,7 +4299,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 5)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -4312,7 +4312,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q197",
@@ -4321,7 +4321,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 5)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -4334,7 +4334,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q198",
@@ -4343,7 +4343,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 5)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -4356,7 +4356,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q199",
@@ -4365,7 +4365,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 5)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -4378,7 +4378,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q200",
@@ -4387,7 +4387,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 5)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -4400,7 +4400,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q201",
@@ -4409,7 +4409,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 6)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -4422,7 +4422,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q202",
@@ -4431,7 +4431,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 6)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -4444,7 +4444,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q203",
@@ -4453,7 +4453,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 6)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -4466,7 +4466,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q204",
@@ -4475,7 +4475,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 6)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -4488,7 +4488,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q205",
@@ -4497,7 +4497,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 6)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -4510,7 +4510,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q206",
@@ -4519,7 +4519,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 7)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -4532,7 +4532,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q207",
@@ -4541,7 +4541,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 7)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -4554,7 +4554,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q208",
@@ -4563,7 +4563,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 7)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -4576,7 +4576,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q209",
@@ -4585,7 +4585,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 7)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -4598,7 +4598,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q210",
@@ -4607,7 +4607,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 7)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -4620,7 +4620,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q211",
@@ -4629,7 +4629,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 8)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -4642,7 +4642,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q212",
@@ -4651,7 +4651,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 8)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -4664,7 +4664,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q213",
@@ -4673,7 +4673,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 8)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -4686,7 +4686,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q214",
@@ -4695,7 +4695,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 8)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -4708,7 +4708,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q215",
@@ -4717,7 +4717,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 8)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -4730,7 +4730,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q216",
@@ -4739,7 +4739,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 9)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -4752,7 +4752,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q217",
@@ -4761,7 +4761,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 9)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -4774,7 +4774,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q218",
@@ -4783,7 +4783,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 9)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -4796,7 +4796,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q219",
@@ -4805,7 +4805,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 9)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -4818,7 +4818,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q220",
@@ -4827,7 +4827,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 9)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -4840,7 +4840,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q221",
@@ -4849,7 +4849,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 10)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -4862,7 +4862,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q222",
@@ -4871,7 +4871,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 10)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -4884,7 +4884,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q223",
@@ -4893,7 +4893,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 10)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -4906,7 +4906,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q224",
@@ -4915,7 +4915,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 10)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -4928,7 +4928,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q225",
@@ -4937,7 +4937,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 10)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -4950,7 +4950,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q226",
@@ -4959,7 +4959,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 11)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -4972,7 +4972,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q227",
@@ -4981,7 +4981,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 11)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -4994,7 +4994,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q228",
@@ -5003,7 +5003,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 11)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -5016,7 +5016,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q229",
@@ -5025,7 +5025,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 11)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -5038,7 +5038,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q230",
@@ -5047,7 +5047,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 11)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -5060,7 +5060,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q231",
@@ -5069,7 +5069,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 12)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -5082,7 +5082,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q232",
@@ -5091,7 +5091,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 12)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -5104,7 +5104,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q233",
@@ -5113,7 +5113,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 12)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -5126,7 +5126,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q234",
@@ -5135,7 +5135,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 12)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -5148,7 +5148,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q235",
@@ -5157,7 +5157,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 12)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -5170,7 +5170,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q236",
@@ -5179,7 +5179,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 13)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -5192,7 +5192,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q237",
@@ -5201,7 +5201,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 13)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -5214,7 +5214,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q238",
@@ -5223,7 +5223,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 13)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -5236,7 +5236,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q239",
@@ -5245,7 +5245,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 13)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -5258,7 +5258,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q240",
@@ -5267,7 +5267,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 13)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -5280,7 +5280,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q241",
@@ -5289,7 +5289,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 14)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -5302,7 +5302,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q242",
@@ -5311,7 +5311,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 14)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -5324,7 +5324,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q243",
@@ -5333,7 +5333,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 14)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -5346,7 +5346,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q244",
@@ -5355,7 +5355,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 14)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -5368,7 +5368,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q245",
@@ -5377,7 +5377,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 14)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -5390,7 +5390,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q246",
@@ -5399,7 +5399,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 15)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -5412,7 +5412,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q247",
@@ -5421,7 +5421,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 15)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -5434,7 +5434,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q248",
@@ -5443,7 +5443,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 15)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -5456,7 +5456,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q249",
@@ -5465,7 +5465,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 15)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -5478,7 +5478,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q250",
@@ -5487,7 +5487,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 15)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -5500,7 +5500,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q251",
@@ -5509,7 +5509,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 16)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -5522,7 +5522,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q252",
@@ -5531,7 +5531,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 16)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -5544,7 +5544,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q253",
@@ -5553,7 +5553,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 16)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -5566,7 +5566,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q254",
@@ -5575,7 +5575,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 16)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -5588,7 +5588,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q255",
@@ -5597,7 +5597,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 16)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -5610,7 +5610,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q256",
@@ -5619,7 +5619,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Boldface) (Set 17)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Economist: **Central banks increasingly deploy forward guidance to anchor long-term bond yields during liquidity traps.** However, prolonged commitments to near-zero rates encourage excessive leverage among non-bank intermediaries. **Therefore, aggressive yield-curve suppression creates intertemporal systemic fragility.**\n\nIn the argument above, the two boldfaced portions play which of the following roles?",
     "options": [
       "The first states a policy practice whose unintended risk the argument analyzes; the second states the argument's main conclusion.",
@@ -5632,7 +5632,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Boldface 1 introduces the policy context; Boldface 2 ('Therefore...') states the main conclusion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q257",
@@ -5641,7 +5641,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Assumption) (Set 17)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Argument: Every top-decile mutual fund manager in our five-year study holds an advanced quantitative degree. Therefore, hiring portfolio managers with advanced quantitative degrees will guarantee top-decile fund performance.\n\nWhich of the following is an assumption on which the argument depends?",
     "options": [
       "Possessing an advanced quantitative degree is sufficient, rather than merely common among survivors, to produce top-decile returns.",
@@ -5654,7 +5654,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "The argument assumes a trait observed among winners guarantees future winning (necessity-vs-sufficiency assumption).",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q258",
@@ -5663,7 +5663,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Philosophy of Science) (Set 17)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Structural realists contend that what survives across scientific revolutions is not the ontology of unobservable objects\u2014such as caloric fluid or luminiferous ether\u2014but the mathematical and relational structure captured by the equations.\n\nQuestion: Which finding would most strengthen structural realism?",
     "options": [
       "Demonstrating that historical caloric equations are mathematically isomorphic to modern heat-transfer equations.",
@@ -5676,7 +5676,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Mathematical isomorphism across paradigm shifts directly validates structural continuity.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q259",
@@ -5685,7 +5685,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Academic RC (Epistemology of AI) (Set 17)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Passage: Unlike stable biochemical pathways, socio-technical environments exhibit reflexive drift: when human agents adapt their behavior to game an opaque predictive algorithm, historical statistical correlations collapse without warning.\n\nQuestion: Which scenario best illustrates 'reflexive drift'?",
     "options": [
       "Loan applicants alter superficial spending habits after inferring an opaque credit-scoring algorithm's proxy variables.",
@@ -5698,7 +5698,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Strategic behavioral adaptation to game an opaque model directly exemplifies reflexive drift.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   },
   {
     "q_code": "GMAT26-Q260",
@@ -5707,7 +5707,7 @@ GMAT_2026_QUESTIONS = [
     "topic": "VR \u2022 Critical Reasoning (Weaken) (Set 17)",
     "exam_tags": "GMAT_FOCUS",
     "q_type": "MCQ",
-    "difficulty": "GMAT Focus 725+",
+    "difficulty": "GOALisB 805 725+",
     "prompt": "Proposal: City planners argue that widening arterial highways by two lanes will permanently eliminate peak-hour commuter gridlock.\n\nWhich of the following, if true, most seriously weakens the planners' projection?",
     "options": [
       "Expanded road capacity rapidly induces latent drivers to switch from public transit to private cars, restoring congestion within three years.",
@@ -5720,7 +5720,7 @@ GMAT_2026_QUESTIONS = [
     "explanation": "Induced demand directly undermines the claim that widening roads permanently eliminates congestion.",
     "is_pyq": False,
     "pyq_year": "2026",
-    "pyq_exam": "GMAT Focus"
+    "pyq_exam": "GOALisB 805"
   }
 ]
 
@@ -5735,11 +5735,11 @@ def _build_480_expansion(base_list):
         opts = [f"{val}", f"{round(val + 1.25, 2)}", f"{round(val + 2.5, 2)}", f"{round(max(0.5, val - 1.1), 2)}", f"{round(val + 3.75, 2)}"]
         out.append({
             "q_code": f"GMAT_FOCUS-EXP-{i:03d}", "source_tag": "GMAT_FOCUS_BANK480", "section": sec,
-            "topic": f"GMAT Focus • Adaptive Calibration Set #{i}", "exam_tags": "GMAT_FOCUS", "q_type": "MCQ",
+            "topic": f"GOALisB 805 • Adaptive Calibration Set #{i}", "exam_tags": "GMAT_FOCUS", "q_type": "MCQ",
             "difficulty": "99%ile Adaptive",
-            "prompt": f"[GMAT Focus Pool #{i}] Two automated pipelines operating independently complete a batch in {a} hours and {b} hours respectively. Working together at constant rates, how many hours are required?",
+            "prompt": f"[GOALisB 805 Pool #{i}] Two automated pipelines operating independently complete a batch in {a} hours and {b} hours respectively. Working together at constant rates, how many hours are required?",
             "options": opts, "answer": "0", "explanation": f"Combined rate = 1/{a} + 1/{b} => Time = ({a}*{b})/({a}+{b}) = {val} hours.",
-            "is_pyq": False, "pyq_year": "2026", "pyq_exam": "GMAT Focus"
+            "is_pyq": False, "pyq_year": "2026", "pyq_exam": "GOALisB 805"
         })
     return out
 

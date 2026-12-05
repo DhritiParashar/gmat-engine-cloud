@@ -36,7 +36,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-app = FastAPI(title="GOALisB GMAT Focus Master Engine API", version="1.0.0")
+app = FastAPI(title="GOALisB GOALisB 805 Master Engine API", version="1.0.0")
 
 app.add_middleware(
     CORSMiddleware,
@@ -380,7 +380,7 @@ class CreateVoucherReq(BaseModel):
 @app.post("/api/doubt")
 def solve_doubt(req: DoubtRequest):
     system_prompt = (
-        "You are an expert GMAT Focus 755+ Adaptive Tutor. "
+        "You are an expert GOALisB 805 755+ Adaptive Tutor. "
         "Never jump straight to a dry answer. Provide: "
         "(1) Core Concept & Trap Warning (especially negative marking -1 vs SA 0 penalty), "
         "(2) Step-by-Step Derivation, and (3) A 30-Second Exam Shortcut."

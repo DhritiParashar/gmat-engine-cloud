@@ -140,7 +140,7 @@
           unit: "Focus Pts",
           fullMinQs: 64,
           bpIndex: 0,
-          fullBpTitle: "Full GMAT Focus Format Simulation (64 Qs • 135 Mins)",
+          fullBpTitle: "Full GOALisB 805 Format Simulation (64 Qs • 135 Mins)",
           fullBpDesc: "QR (21 Qs • 45m) + VR (23 Qs • 45m) + DI (20 Qs • 45m) on the 205–805 scale with 5 choices (A–E) & up to 3 Review Edits/section.",
           fullMins: 135,
           sprints: [
@@ -1252,7 +1252,7 @@
         q: String(qText),
         opts: cleanOpts,
         ans: Math.max(0, Math.min(4, ansIdx)),
-        rationale: String(raw.explanation || raw.solution || raw.rationale || "Apply GMAT Focus quantitative/logical elimination to confirm the keyed choice.")
+        rationale: String(raw.explanation || raw.solution || raw.rationale || "Apply GOALisB 805 quantitative/logical elimination to confirm the keyed choice.")
       });
     }
 
@@ -1328,7 +1328,7 @@
 
   window.resetMbaOfficialMockLogs = function () {
     const modeKey = resolveActiveGmatMode();
-    if (!confirm(`Clear all logged ${modeKey} GMAT Focus mocks from the Official Mock Ledger? Next attempt will restart from #01.`)) return;
+    if (!confirm(`Clear all logged ${modeKey} GOALisB 805 mocks from the Official Mock Ledger? Next attempt will restart from #01.`)) return;
     try {
       const hist = JSON.parse(localStorage.getItem("ipm_mock_history_v1") || "[]");
       const kept = Array.isArray(hist) ? hist.filter(m => String(m.mode || m.modeKey || "").toUpperCase() !== String(modeKey).toUpperCase() && !/GMAT/i.test(String(m.serialId || ""))) : [];
@@ -1549,7 +1549,7 @@
       <div class="sticky top-2 z-30 p-3.5 rounded-xl bg-slate-950/95 border border-slate-700 flex flex-wrap items-center justify-between gap-3 shadow-lg">
         <div>
           <span class="px-2.5 py-0.5 rounded bg-emerald-600 text-white font-extrabold text-[10px] uppercase">ACTIVE PROCTORED 805 EDITION SESSION (${paper.length} QUESTIONS)</span>
-          <h3 class="text-base sm:text-lg font-black text-white mt-1">GMAT Focus ${modeKey} Simulation (${paper.length} Qs &bull; ${totalMins} Mins Allocated)</h3>
+          <h3 class="text-base sm:text-lg font-black text-white mt-1">GOALisB 805 ${modeKey} Simulation (${paper.length} Qs &bull; ${totalMins} Mins Allocated)</h3>
         </div>
         <div class="flex flex-wrap items-center gap-2">
           <span id="univProctoredClock" class="px-3.5 py-1.5 rounded-xl bg-amber-950 border border-amber-500 text-amber-300 font-mono font-black text-sm">${totalMins}:00</span>
@@ -1689,7 +1689,7 @@
         modeKey: modeKey,
         isProctored: true,
         isSectional: false,
-        blueprint: `Full GMAT Focus ${modeKey} Simulation (${paper.length} Qs)`,
+        blueprint: `Full GOALisB 805 ${modeKey} Simulation (${paper.length} Qs)`,
         score: scaled805,
         scaled205: scaled805,
         maxScore: 805,
@@ -1725,7 +1725,7 @@
         banner.className = "mt-4 p-5 rounded-2xl bg-emerald-950/60 border border-emerald-500 flex flex-wrap items-center justify-between gap-3 text-xs";
         banner.innerHTML = `
           <div>
-            <div class="font-extrabold uppercase text-emerald-400">Proctored GMAT Focus Mock Saved &bull; ${serialId}</div>
+            <div class="font-extrabold uppercase text-emerald-400">Proctored GOALisB 805 Mock Saved &bull; ${serialId}</div>
             <div class="text-xl font-black text-white mt-0.5">Score Awarded: ${scaled805} / 805 (QR ${s1} • VR ${s2} • DI ${s3} &bull; ${accuracy}% Accuracy &bull; ${correct}C / ${wrong}W / ${unattempted}U)</div>
             <div class="text-slate-300 mt-0.5">Time Allocated: <strong>${entry.timeAllocatedStr}</strong> &bull; Time Taken: <strong>${entry.timeTakenStr}</strong> &bull; Pace: <strong>${pacePerQ}s/Q</strong></div>
           </div>

@@ -34,7 +34,7 @@
           correctIndex: typeof q.correct_index === "number"
             ? q.correct_index
             : Math.max(0, ["A", "B", "C", "D", "E"].indexOf(String(q.answer || q.correct_option || "A").trim().toUpperCase()[0])),
-          explanation: q.explanation || q.solution || "Verified PostgreSQL GMAT Focus step-by-step solution."
+          explanation: q.explanation || q.solution || "Verified PostgreSQL GOALisB 805 step-by-step solution."
         })).filter(it => it.question && it.options.length >= 4 && !/triangle|circle|polygon|geometry|sentence correction/i.test(it.question));
       }
     } catch (_) {}
@@ -62,7 +62,7 @@
     }
     pyqBox.classList.remove("hidden");
 
-    // Rename Matrices chip to Rates & Work for GMAT Focus syllabus accuracy
+    // Rename Matrices chip to Rates & Work for GOALisB 805 syllabus accuracy
     pyqBox.querySelectorAll("button").forEach(btn => {
       if ((btn.textContent || "").trim() === "Matrices") {
         btn.textContent = "Rates & Work";

@@ -91,8 +91,8 @@ window.renderTab3VarcVocab = function () {
   container.innerHTML = `
     <div class="space-y-8">
       <div class="p-4 rounded-xl bg-indigo-950 text-white">
-        <h2 class="text-xl font-bold">GMAC GMAT Focus Edition — Verbal (CR &amp; RC) &amp; Data Insights Studio (205–805 Scale)</h2>
-        <p class="text-xs text-slate-300 mt-1">100% aligned with GMAC GMAT Focus specifications: Critical Reasoning &amp; Reading Comprehension only in Verbal (zero grammar or vocab drills), plus Data Sufficiency &amp; Two-Part Analysis in Data Insights.</p>
+        <h2 class="text-xl font-bold">GMAC GOALisB 805 Edition — Verbal (CR &amp; RC) &amp; Data Insights Studio (205–805 Scale)</h2>
+        <p class="text-xs text-slate-300 mt-1">100% aligned with GMAC GOALisB 805 specifications: Critical Reasoning &amp; Reading Comprehension only in Verbal (zero grammar or vocab drills), plus Data Sufficiency &amp; Two-Part Analysis in Data Insights.</p>
       </div>
       <section class="space-y-4"><h3 class="text-lg font-bold">1. Verbal Reasoning — Critical Reasoning (Weaken, Assumption, Evaluate)</h3>${crHtml}</section>
       <section class="space-y-4"><h3 class="text-lg font-bold">2. Data Insights — Data Sufficiency &amp; Two-Part Analysis</h3>${diHtml}</section>

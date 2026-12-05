@@ -9,13 +9,13 @@
       meta: "6–8 Qs per Test • AD / BCE Elimination Grid • Pure Algebraic & Logical Sufficiency",
       badge: "GMAC DATA INSIGHTS • PILLAR 1 OF 5",
       overview: [
-        "Data Sufficiency (DS) on the GMAT Focus Edition sits exclusively inside the 20-question Data Insights section (45 minutes, on-screen basic calculator permitted). Unlike Quantitative Reasoning, DS never asks you to compute a final numeric answer unless doing so is required to verify uniqueness.",
+        "Data Sufficiency (DS) on the GOALisB 805 Edition sits exclusively inside the 20-question Data Insights section (45 minutes, on-screen basic calculator permitted). Unlike Quantitative Reasoning, DS never asks you to compute a final numeric answer unless doing so is required to verify uniqueness.",
         "Every DS problem presents a question stem followed by Statements (1) and (2). Master the AD / BCE decision grid: test Statement (1) alone first. If (1) is sufficient, eliminate B, C, and E immediately (leaving only A or D). If (1) is insufficient, eliminate A and D immediately (leaving only B, C, or E)."
       ],
       principles: [
         "Value vs. Yes/No Sufficiency: For a Value question ('What is x?'), a statement is sufficient ONLY if it yields a single unique numerical value. For a Yes/No question ('Is x > 0?'), a definite 'Always Yes' OR a definite 'Always No' are BOTH sufficient.",
         "The 'C-Trap' (False Combination): Never combine Statements (1) and (2) before testing Statement (2) completely alone. GMAC frequently embeds the answer inside Statement (2) while baiting test-takers into assuming both equations are needed.",
-        "Zero Geometry on GMAT Focus: GMAT Focus eliminated pure Euclidean Geometry. DS questions focus on algebra, inequalities, integer properties, rates, ratios, sets, and business word problems."
+        "Zero Geometry on GOALisB 805: GOALisB 805 eliminated pure Euclidean Geometry. DS questions focus on algebra, inequalities, integer properties, rates, ratios, sets, and business word problems."
       ],
       examples: [
         {
@@ -72,7 +72,7 @@
         "High-scoring test-takers spend 45 seconds mapping which tab holds which variable before reading any question, preventing frantic tab-switching under the 2.25 min/question DI clock."
       ],
       principles: [
-        "All-or-Nothing Dichotomous Scoring: GMAT Focus awards zero partial credit on 3-row Yes/No MSR grids. Verify every row against exact threshold wording ('at least', 'strictly greater than', 'net of tax').",
+        "All-or-Nothing Dichotomous Scoring: GOALisB 805 awards zero partial credit on 3-row Yes/No MSR grids. Verify every row against exact threshold wording ('at least', 'strictly greater than', 'net of tax').",
         "Cross-Tab Constraint Linking: When Tab 1 sets a policy exception ('orders above $50,000 receive a 4% rebate') and Tab 2 lists quarterly orders, filter Tab 2 rows first before using the on-screen calculator."
       ],
       examples: [
@@ -212,7 +212,7 @@
       const t = (btn.textContent || "").trim();
       const isOn = btn.className.includes("bg-indigo-600") || btn.className.includes("text-white");
       if (!isOn) return;
-      if (t.includes("GOALisB 805 Exam Simulator") || t.includes("GMAT Focus Format")) idx = 0;
+      if (t.includes("GOALisB 805 Exam Simulator") || t.includes("GOALisB 805 Format")) idx = 0;
       else if (t.includes("Core Syllabus (OG-Aligned)")) idx = 1;
       else if (t.includes("Executive Assessment (EA)")) idx = 2;
     });
@@ -231,8 +231,8 @@
       {
         sideHdr: "GMAT™ FOCUS DATA INSIGHTS STUDIO (5 PILLARS • 20 Qs • 45m)",
         badge: `GMAT™ FOCUS DATA INSIGHTS • PILLAR ${window._GMAC_DI_IDX + 1} OF 5`,
-        chip: "GMAT™ Focus • 205–805 Scale",
-        note: "Official GMAT™ Focus Edition: 20 Questions in 45 Minutes • 60–90 Sectional Scale • On-Screen Calculator Permitted."
+        chip: "GOALisB 805 • 205–805 Scale",
+        note: "Official GOALisB 805 Edition: 20 Questions in 45 Minutes • 60–90 Sectional Scale • On-Screen Calculator Permitted."
       },
       {
         sideHdr: "Core Syllabus & Topic Mastery (OG) DATA INSIGHTS BANK (5 PILLARS)",
@@ -249,7 +249,7 @@
     ][mIdx] || {
       sideHdr: "GMAT™ FOCUS DATA INSIGHTS STUDIO (5 PILLARS • 20 Qs • 45m)",
       badge: `GMAT™ FOCUS DATA INSIGHTS • PILLAR ${window._GMAC_DI_IDX + 1} OF 5`,
-      chip: "GMAT™ Focus • 205–805 Scale",
+      chip: "GOALisB 805 • 205–805 Scale",
       note: ""
     };
 

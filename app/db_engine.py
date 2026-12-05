@@ -1384,7 +1384,7 @@ try:
     from app.seed_gmat_postgres import seed_gmat_focus_postgres
     seed_gmat_focus_postgres(engine)
 except Exception as _gmat_seed_err:
-    print('GMAT Focus Postgres seed warning:', _gmat_seed_err)
+    print('GOALisB 805 Postgres seed warning:', _gmat_seed_err)
 # ==============================================================================
 # EMAIL-ONLY HTTPS OTP DISPATCHER + SELF-CONTAINED LOGIN + RESEND OTP (ALL APPS)
 # ==============================================================================

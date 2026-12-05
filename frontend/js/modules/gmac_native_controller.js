@@ -21,7 +21,7 @@
       vSide: "GMAT™ FOCUS VERBAL STUDIO (23 Qs • 45m • ZERO SC)",
       vBadge: "GMAT™ FOCUS VERBAL (CR & RC • ZERO SC)",
       bannerBg: "#eef2ff", bannerBorder: "#c7d2fe", bannerColor: "#312e81",
-      bannerText: "🎯 Active Track: GMAT™ Focus Edition Official — 64 Qs • 135 Mins • 205–805 Scale (QR + VR + DI)",
+      bannerText: "🎯 Active Track: GOALisB 805 Edition Official — 64 Qs • 135 Mins • 205–805 Scale (QR + VR + DI)",
       sprints: [
         { tag: "QUANT SECTIONAL • 45 MINS", title: "Quantitative Reasoning (Zero Geometry • 21 Qs • 45m)", desc: "Problem Solving (Choices A–E) across Algebra, Arithmetic, Number Properties & Word Problems (60–90 Scale).", meta: "21 Qs • 45m" },
         { tag: "VERBAL SECTIONAL • 45 MINS", title: "Verbal Reasoning CR & RC Clinic (23 Qs • 45m)", desc: "Zero-Sentence-Correction Critical Reasoning & Analytical Reading Comprehension simulation (60–90 Scale).", meta: "23 Qs • 45m" },
@@ -58,7 +58,7 @@
     {
       id: "GMAC_EA",
       short: "GMAC® EA",
-      sectionsLine: "GMAC® Executive Assessment • Integrated Reasoning (12 Qs) • Verbal (14 Qs) • Quant (14 Qs)",
+      sectionsLine: "GOALisB 200 Executive Track • Integrated Reasoning (12 Qs) • Verbal (14 Qs) • Quant (14 Qs)",
       patternLine: "40 Qs | 90 Mins (30m/Section) | Multi-Stage Adaptive (No Review Edits)",
       markingLine: "100–200 EA Scale (152+ EMBA / Wharton / Columbia / ISB PGPpro Benchmark)",
       serialPrefix: "GMAC-EA40",
@@ -66,7 +66,7 @@
       mockDesc: "Integrated Reasoning (12 Qs • 30m) + Verbal (14 Qs • 30m) + Quant (14 Qs • 30m) on the 100–200 Executive Assessment scale.",
       qsCount: "40 Questions",
       clockStr: "90:00 Minutes (Paused)",
-      scaleName: "GMAC® Executive Assessment (100–200 Scale)",
+      scaleName: "GOALisB 200 Executive Track (100–200 Scale)",
       s1: "EA Quantitative (14 Qs • 30m)",
       s2: "EA Verbal (14 Qs • 30m)",
       s3: "EA Integrated Reasoning (12 Qs • 30m)",
@@ -237,7 +237,7 @@
     window.diagnoseGmacChapterTrap();
   };
 
-  // Native Tab 3: 100% GMAC / GMAT Focus / OG / EA Verbal Studio (CR & RC Only — Zero CAT/TITA/SC)
+  // Native Tab 3: 100% GMAC / GOALisB 805 / OG / EA Verbal Studio (CR & RC Only — Zero CAT/TITA/SC)
   const VR_PILLARS = [
     {
       id: "gmac_vr_na",
@@ -314,7 +314,7 @@
       ogMeta: "OG Verbal Bank • Causal, Statistical & Plan-Evaluation Stems",
       eaMeta: "EA Verbal • High-Frequency Executive Decision Audits",
       overview: [
-        "Weaken, Strengthen, and Flaw questions represent the largest share of GMAT Focus Critical Reasoning. Over 60% of stimuli rely on a causal leap (correlation -> causation), a biased sample, or a percentage-vs-raw-number shift.",
+        "Weaken, Strengthen, and Flaw questions represent the largest share of GOALisB 805 Critical Reasoning. Over 60% of stimuli rely on a causal leap (correlation -> causation), a biased sample, or a percentage-vs-raw-number shift.",
         "Concept Bridge: To Weaken a causal claim, introduce an Alternative Cause (Z caused Y) or show Reverse Causality (Y caused X). To Strengthen, rule out alternative causes or show that where X is absent, Y is also absent."
       ],
       examples: [
@@ -380,7 +380,7 @@
       ogMeta: "OG RC Bank • Business, Economics, Natural & Social Science Passages",
       eaMeta: "EA Verbal • Dense Passage Synthesis Under 2-Min/Q Pace",
       overview: [
-        "GMAT Focus Reading Comprehension pairs 250–350 word academic or business passages with 3 to 4 questions. Sentences are never tested for grammar—every question tests structural synthesis, authorial perspective, or inference.",
+        "GOALisB 805 Reading Comprehension pairs 250–350 word academic or business passages with 3 to 4 questions. Sentences are never tested for grammar—every question tests structural synthesis, authorial perspective, or inference.",
         "Concept Bridge: Read for structure, not trivia. Note Paragraph 1's conventional view, flag the transition pivot ('However', 'Recent studies challenge...'), and capture the author's qualifying adjectives."
       ],
       examples: [
@@ -460,7 +460,7 @@
         "[Cluster A: Defender Assumptions (Ruling Out Alternative Causes)] Eliminating external confounders that would invalidate a causal conclusion. [Cluster B: Bridge Assumptions (Connecting Premise to New Conclusion Term)] Supplying the unstated link between evidence and claim. [Cluster C: Plan-Feasibility Assumptions] Confirming no fatal obstacle blocks the proposed policy.",
         "(i) Negation Test Law: Logically negate the candidate choice ('some' -> 'none'; 'will' -> 'may not'); if the conclusion collapses, the choice is a Necessary Assumption. (ii) Modesty Law: Necessary assumptions are minimal essential requirements, rarely sweeping 'all/always' claims.",
         "Trap 1 — Picking a Sufficient Overkill Statement That Guarantees the Conclusion Instead of One Required by It. Guardrail: Apply the Negation Test strictly. | Trap 2 — Out-of-Scope Industry Comparisons.",
-        "Target Pace: 1.8–2.0 mins/CR (23 VR questions in 45 mins, zero Sentence Correction on GMAT Focus)."
+        "Target Pace: 1.8–2.0 mins/CR (23 VR questions in 45 mins, zero Sentence Correction on GOALisB 805)."
       ],
       [
         modObj.overview[0],
@@ -986,7 +986,7 @@
             <div style="background:linear-gradient(135deg,#eef2ff,#ecfdf5);border:1px solid #a5b4fc;" class="p-4 rounded-2xl flex flex-wrap justify-between items-center gap-3 text-xs">
               <div>
                 <div class="text-[10px] font-extrabold uppercase text-indigo-700">GLOBAL GRAD SUITE &bull; GMAC GMAT &harr; ETS GRE CONCORDANCE</div>
-                <div class="text-sm font-black text-slate-900 mt-0.5">GMAT Focus ${Math.min(805, Math.max(205, Math.round((205 + norm * 600 - 5) / 10) * 10 + 5))} / 805 &asymp; Equivalent ETS GRE: <span class="text-emerald-700">${greEq} / 340</span></div>
+                <div class="text-sm font-black text-slate-900 mt-0.5">GOALisB 805 ${Math.min(805, Math.max(205, Math.round((205 + norm * 600 - 5) / 10) * 10 + 5))} / 805 &asymp; Equivalent ETS GRE: <span class="text-emerald-700">${greEq} / 340</span></div>
               </div>
               <a href="${greUrl}" class="px-3.5 py-2 rounded-xl bg-indigo-600 text-white font-extrabold no-underline">Compare in GRE Portal &rarr;</a>
             </div>
@@ -1045,7 +1045,7 @@
     document.querySelectorAll("header div").forEach(el => {
       if (el.children.length === 0) {
         const st = (el.textContent || "").trim();
-        if (st.startsWith("QR (21 Qs") || st.startsWith("GOALisB 805 Exam Simulator •") || st.startsWith("Core Syllabus & Topic Mastery •") || st.startsWith("GMAC® Executive Assessment •")) {
+        if (st.startsWith("QR (21 Qs") || st.startsWith("GOALisB 805 Exam Simulator •") || st.startsWith("Core Syllabus & Topic Mastery •") || st.startsWith("GOALisB 200 Executive Track •")) {
           if (el.textContent !== m.sectionsLine) el.textContent = m.sectionsLine;
         }
       }

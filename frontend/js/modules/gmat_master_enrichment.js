@@ -96,7 +96,7 @@
           const ra = String(q.answer ?? "0").trim().toUpperCase();
           const ans = ["A","B","C","D","E"].includes(ra) ? ra.charCodeAt(0) - 65 : (parseInt(ra, 10) || 0);
           const fOpts = opts.map((o, oi) => /^[A-E][\.\)]\s/.test(String(o)) ? String(o) : `${String.fromCharCode(65+oi)}. ${o}`);
-          const item = { id: String(q.id || `PG-${i}`), sec, topic: String(q.topic || "GMAT Focus"), prompt: stem, opts: fOpts, ans: Math.max(0, Math.min(fOpts.length-1, ans)), exp: String(q.explanation || "Verified GMAT™ Focus solution.") };
+          const item = { id: String(q.id || `PG-${i}`), sec, topic: String(q.topic || "GOALisB 805"), prompt: stem, opts: fOpts, ans: Math.max(0, Math.min(fOpts.length-1, ans)), exp: String(q.explanation || "Verified GOALisB 805 solution.") };
           all.push(item);
           if (sec === "DI") DI.push(item); else if (sec === "VR") VR.push(item); else QR.push(item);
         });

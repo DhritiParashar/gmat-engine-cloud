@@ -11,7 +11,7 @@
       eaMeta: "EA Quant (14 Qs • 30m) • Core Algebraic Sufficiency & Systems",
       overview: [
         "GOALisB 805 Quantitative Reasoning (21 questions in 45 minutes, 60–90 sectional scale, zero on-screen calculator) eliminates pure Geometry entirely and moves Data Sufficiency into Data Insights. Algebraic Modeling tests multi-variable systems, quadratic roots, and absolute-value inequalities.",
-        "Concept Bridge: Because GMAT Focus is question-adaptive and allows up to 3 answer edits per section, an early careless sign error caps your difficulty trajectory. Back-solve from Choice (C) when options are clean integers, and test boundary/negative cases on inequalities."
+        "Concept Bridge: Because GOALisB 805 is question-adaptive and allows up to 3 answer edits per section, an early careless sign error caps your difficulty trajectory. Back-solve from Choice (C) when options are clean integers, and test boundary/negative cases on inequalities."
       ],
       examples: [
         {
@@ -53,7 +53,7 @@
       ogMeta: "OG Problem Solving • Mixture Alligation & Relative Speed",
       eaMeta: "EA Quant • Fast Mental Estimation Without Calculator",
       overview: [
-        "Rates, ratios, and weighted averages form the highest-frequency arithmetic cluster on the GMAT Focus Edition. Every problem is engineered to resolve cleanly through prime cancellation and alligation without a calculator.",
+        "Rates, ratios, and weighted averages form the highest-frequency arithmetic cluster on the GOALisB 805 Edition. Every problem is engineered to resolve cleanly through prime cancellation and alligation without a calculator.",
         "Concept Bridge: Never compute total weighted sums when the answer choices allow an alligation teeter-totter ratio: distance from the group mean is inversely proportional to group weight."
       ],
       examples: [
@@ -111,7 +111,7 @@
       ogMeta: "OG Counting & Probability • Complementary Events (1 - P)",
       eaMeta: "EA Quant • Two-Set Matrix & Conditional Counting",
       overview: [
-        "Overlapping sets and probability appear reliably in the upper half of every GMAT Focus Quant section. Use a 2x2 double-set matrix for mutually exclusive binary attributes and a 3-circle Venn formula for three-group overlaps.",
+        "Overlapping sets and probability appear reliably in the upper half of every GOALisB 805 Quant section. Use a 2x2 double-set matrix for mutually exclusive binary attributes and a 3-circle Venn formula for three-group overlaps.",
         "Concept Bridge: Whenever a probability prompt asks for 'at least one', compute 1 minus the probability of 'none' to cut calculation time by 70%."
       ],
       examples: [
@@ -203,7 +203,7 @@
         taxonomy: "[Cluster A: Arithmetic & Geometric Series] Exploiting Mean = Median = (First + Last)/2 in evenly spaced sets and S_inf = a/(1 - r) for |r| < 1. [Cluster B: Recursive Sequence Periodicity] Computing the first 4–5 terms to expose repeating cycles or closed forms. [Cluster C: Descriptive Statistics & SD Shift Invariance] Separating location shifts (+c) from scale multiplication (*k). [Cluster D: Successive Compound Growth Multipliers] Chaining (1 + r1)(1 + r2) factors.",
         theorems: "(i) AP Mean-Median Symmetry: In any evenly spaced set, Mean = Median = (a_1 + a_n)/2. (ii) Standard Deviation Invariance: SD(X + c) = SD(X) and SD(kX) = |k|*SD(X). (iii) Inclusive Term Count: n = (Last - First)/d + 1.",
         traps: "Trap 1 — Off-by-One Errors in Inclusive Counting: Multiples of 4 from 12 to 96 inclusive is (96 - 12)/4 + 1 = 22 terms, NOT 21. Guardrail: Always add +1. | Trap 2 — Adding +25% and -20% Instead of Multiplying 1.25 * 0.80 = 1.00.",
-        triage: "Target Pace: 1.7–1.9 mins/Q. Note that GMAT Focus eliminates Geometry completely, increasing weight on sequences, functions, and statistics."
+        triage: "Target Pace: 1.7–1.9 mins/Q. Note that GOALisB 805 eliminates Geometry completely, increasing weight on sequences, functions, and statistics."
       }
     }[mod.id] || {};
     const paras = [

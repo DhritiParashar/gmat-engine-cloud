@@ -99,7 +99,7 @@ window.IPM_CHAPTER_REFRESHERS["GMAT-MOD-RATE"] = {
   ]
 };
 window.IPM_CHAPTER_REFRESHERS["GMAT-MOD-NUM"] = {
-  "overview": "Number Properties is a signature GMAT Focus differentiator across both Problem Solving and Data Sufficiency. Prime-power exponents in factorials, remainder periodicity, consecutive integer divisibility, and even/odd parity rules appear throughout high-difficulty adaptive stages.",
+  "overview": "Number Properties is a signature GOALisB 805 differentiator across both Problem Solving and Data Sufficiency. Prime-power exponents in factorials, remainder periodicity, consecutive integer divisibility, and even/odd parity rules appear throughout high-difficulty adaptive stages.",
   "prerequisites": [
     "Unique Prime Factorization: Every integer n > 1 factors uniquely into prime powers p_1^a_1 * p_2^a_2 * ... * p_k^a_k.",
     "Divisor Count Formula: Number of positive factors = (a_1 + 1)(a_2 + 1)...(a_k + 1); odd iff n is a perfect square.",
@@ -158,7 +158,7 @@ window.IPM_CHAPTER_REFRESHERS["GMAT-MOD-COMB"] = {
   ]
 };
 window.IPM_CHAPTER_REFRESHERS["GMAT-MOD-SEQ"] = {
-  "overview": "Sequences (arithmetic, geometric, and recursive series) and Descriptive Statistics (mean vs. median sensitivity to outliers, standard deviation invariance under shifts) appear consistently in GMAT Focus Quant.",
+  "overview": "Sequences (arithmetic, geometric, and recursive series) and Descriptive Statistics (mean vs. median sensitivity to outliers, standard deviation invariance under shifts) appear consistently in GOALisB 805 Quant.",
   "prerequisites": [
     "Arithmetic Progression: a_n = a_1 + (n - 1)d; S_n = (n/2)[2a_1 + (n - 1)d] = n * Median.",
     "Geometric Progression: a_n = a_1 * r^(n - 1); S_inf = a_1 / (1 - r) for |r| < 1.",
@@ -184,7 +184,7 @@ window.IPM_QUANT_CORE = [
     "id": "GMAT-MOD-ALG",
     "pillar": "GMAC FOCUS QUANTITATIVE • PILLAR 1",
     "title": "Algebraic Modeling, Linear/Quadratic Systems & Inequalities",
-    "weightage": "High Yield • ~5–6 Qs per Section (Zero Geometry on GMAT Focus)",
+    "weightage": "High Yield • ~5–6 Qs per Section (Zero Geometry on GOALisB 805)",
     "concepts": [
       {
         "heading": "Linear Elimination Law",
@@ -207,7 +207,7 @@ window.IPM_QUANT_CORE = [
     ],
     "traps": [
       {
-        "title": "GMAT Focus Adaptive Trap in Algebraic Modeling, Linear/Quadratic Systems & Inequalities",
+        "title": "GOALisB 805 Adaptive Trap in Algebraic Modeling, Linear/Quadratic Systems & Inequalities",
         "wrongStep": "Rushing algebraic simplification without verifying constraints.",
         "correction": "Quadratic Discriminant & Roots: ax^2 + bx + c = 0 has roots [-b ± sqrt(b^2 - 4ac)] / (2a); sum = -b/a, product = c/a.",
         "penalty": "Adaptive Band Drop"
@@ -269,7 +269,7 @@ window.IPM_QUANT_CORE = [
     ],
     "traps": [
       {
-        "title": "GMAT Focus Adaptive Trap in Rates, Work, Mixtures & Weighted Averages",
+        "title": "GOALisB 805 Adaptive Trap in Rates, Work, Mixtures & Weighted Averages",
         "wrongStep": "Rushing algebraic simplification without verifying constraints.",
         "correction": "Work-Rate Fundamental Identity: Work = Rate * Time; combined rate of independent workers equals the sum of individual rates.",
         "penalty": "Adaptive Band Drop"
@@ -331,7 +331,7 @@ window.IPM_QUANT_CORE = [
     ],
     "traps": [
       {
-        "title": "GMAT Focus Adaptive Trap in Number Properties, Prime Factorization, Remainders & Parity",
+        "title": "GOALisB 805 Adaptive Trap in Number Properties, Prime Factorization, Remainders & Parity",
         "wrongStep": "Rushing algebraic simplification without verifying constraints.",
         "correction": "Unique Prime Factorization: Every integer n > 1 factors uniquely into prime powers p_1^a_1 * p_2^a_2 * ... * p_k^a_k.",
         "penalty": "Adaptive Band Drop"
@@ -387,7 +387,7 @@ window.IPM_QUANT_CORE = [
     ],
     "traps": [
       {
-        "title": "GMAT Focus Adaptive Trap in Combinatorics, Probability & Overlapping Sets",
+        "title": "GOALisB 805 Adaptive Trap in Combinatorics, Probability & Overlapping Sets",
         "wrongStep": "Rushing algebraic simplification without verifying constraints.",
         "correction": "Permutations vs Combinations: nPr = n!/(n - r)! (order matters); nCr = n!/[r!(n - r)!] (order irrelevant).",
         "penalty": "Adaptive Band Drop"
@@ -430,7 +430,7 @@ window.IPM_QUANT_CORE = [
     ],
     "traps": [
       {
-        "title": "GMAT Focus Adaptive Trap in Sequences, Statistics (Mean/Median/SD) & Functions",
+        "title": "GOALisB 805 Adaptive Trap in Sequences, Statistics (Mean/Median/SD) & Functions",
         "wrongStep": "Rushing algebraic simplification without verifying constraints.",
         "correction": "Arithmetic Progression: a_n = a_1 + (n - 1)d; S_n = (n/2)[2a_1 + (n - 1)d] = n * Median.",
         "penalty": "Adaptive Band Drop"
@@ -516,7 +516,7 @@ window.GMAT_OFFICIAL_BANK = {
   const R = window.IPM_CHAPTER_REFRESHERS || {};
   const specs = {
     "GMAT-MOD-ALG": {
-      p2: "Concept Bridge: Because GMAT Focus is question-adaptive (21 questions in 45 minutes, zero Geometry, and up to 3 answer edits per section), an early careless error depresses your algorithmic difficulty ceiling. Avoid brute-force algebra: back-solve from Choice (C) when choices are clean numbers, isolate integer Diophantine constraints, and verify inequality signs before multiplying by variables.",
+      p2: "Concept Bridge: Because GOALisB 805 is question-adaptive (21 questions in 45 minutes, zero Geometry, and up to 3 answer edits per section), an early careless error depresses your algorithmic difficulty ceiling. Avoid brute-force algebra: back-solve from Choice (C) when choices are clean numbers, isolate integer Diophantine constraints, and verify inequality signs before multiplying by variables.",
       metrics: { weightage: "5–6 Qs / 21 (25–30% Quant)", targetPace: "2.0 mins / Q", format: "5-Choice PS (Zero Geometry)", strategy: "Back-Solving & Diophantine Pruning" },
       traps: [
         { pitfall: "Dividing Both Sides by a Variable Expression", bridge: "Dividing by (x - 3) discards the root x = 3. Always factor (x - 3)(...) = 0 instead." },
@@ -532,7 +532,7 @@ window.GMAT_OFFICIAL_BANK = {
       ]
     },
     "GMAT-MOD-NUM": {
-      p2: "Concept Bridge: GMAT Focus 705+ Quant relies heavily on prime-factorization structure and parity. Express integers in prime-power form p^a * q^b whenever questions ask about factors, trailing zeros, perfect squares, or divisibility.",
+      p2: "Concept Bridge: GOALisB 805 705+ Quant relies heavily on prime-factorization structure and parity. Express integers in prime-power form p^a * q^b whenever questions ask about factors, trailing zeros, perfect squares, or divisibility.",
       metrics: { weightage: "4–5 Qs / 21 (20–24% Quant)", targetPace: "2.0 mins / Q", format: "705–805 Adaptive Escalator", strategy: "Prime Factorization & Parity" },
       traps: [
         { pitfall: "Forgetting 1 and N in Divisor Counts", bridge: "Use (a + 1)(b + 1) on prime exponents; only perfect squares have an odd number of positive divisors." },

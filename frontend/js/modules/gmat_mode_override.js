@@ -23,7 +23,7 @@
   };
 
   window.clearGmatFullMockHistory = function () {
-    if (!confirm("Clear all logged Full-Length GMAT Focus mocks? This resets your Tab 6 Score & Percentile Forecaster baseline.")) return;
+    if (!confirm("Clear all logged Full-Length GOALisB 805 mocks? This resets your Tab 6 Score & Percentile Forecaster baseline.")) return;
     const all = JSON.parse(localStorage.getItem("ipm_mock_history_v1") || "[]");
     const kept = all.filter(item => !window.isFullGmatMockRecord(item));
     localStorage.setItem("ipm_mock_history_v1", JSON.stringify(kept));
@@ -76,7 +76,7 @@
 
     ws.querySelectorAll("h3").forEach(h => {
       if (h.textContent.includes("Serial Mock ID") || h.textContent.includes("Full-Length Mock Ledger")) {
-        h.innerHTML = `GMAT Focus Full-Length Mock Ledger (${fullLogs.length} Full 64-Q Mocks Logged) <span class="block text-[11px] font-medium text-slate-500 mt-0.5">Only Full-Length 64-Question GMAT Focus Simulations are logged here to calibrate Tab 6&#39;s 205–805 Forecaster. Short sectionals &amp; 705+ sprints provide instant scorecards &amp; PDFs without skewing your composite score.</span>`;
+        h.innerHTML = `GOALisB 805 Full-Length Mock Ledger (${fullLogs.length} Full 64-Q Mocks Logged) <span class="block text-[11px] font-medium text-slate-500 mt-0.5">Only Full-Length 64-Question GOALisB 805 Simulations are logged here to calibrate Tab 6&#39;s 205–805 Forecaster. Short sectionals &amp; 705+ sprints provide instant scorecards &amp; PDFs without skewing your composite score.</span>`;
       }
     });
 
@@ -102,7 +102,7 @@
               </td>
             </tr>
           `).join("")
-        : `<tr><td colspan="6" class="py-5 text-center text-xs text-slate-400">No Full-Length 64-Question GMAT Focus Mocks logged yet. Complete Blueprint 1 above to generate your GMAT-2026-XXXX Serial ID and enable Tab 6&#39;s 205–805 Forecaster.</td></tr>`;
+        : `<tr><td colspan="6" class="py-5 text-center text-xs text-slate-400">No Full-Length 64-Question GOALisB 805 Mocks logged yet. Complete Blueprint 1 above to generate your GMAT-2026-XXXX Serial ID and enable Tab 6&#39;s 205–805 Forecaster.</td></tr>`;
     }
   };
 
@@ -123,7 +123,7 @@
     const avgRatio = hasMocks && wSum > 0 ? ratioSum / wSum : 0.55;
     const avgAcc = hasMocks && wSum > 0 ? Math.round(accSum / wSum) : 0;
 
-    // Equal-weighted GMAT Focus sectional scores (60 to 90 each)
+    // Equal-weighted GOALisB 805 sectional scores (60 to 90 each)
     const initQR = Math.round(60 + avgRatio * 30);
     const initVR = Math.round(60 + avgRatio * 30);
     const initDI = Math.round(60 + avgRatio * 30);
@@ -172,7 +172,7 @@
             </td>
           </tr>
         `).join("")
-      : `<tr><td colspan="6" class="py-6 text-center text-xs text-slate-500"><strong>Action Required:</strong> Complete at least one <strong>Full-Length 64-Question GMAT Focus Mock</strong> in Tab 4 to unlock live 205–805 Score &amp; Percentile Forecasting (short sectionals &amp; 705+ sprints are excluded so your composite prediction stays accurate).</td></tr>`;
+      : `<tr><td colspan="6" class="py-6 text-center text-xs text-slate-500"><strong>Action Required:</strong> Complete at least one <strong>Full-Length 64-Question GOALisB 805 Mock</strong> in Tab 4 to unlock live 205–805 Score &amp; Percentile Forecasting (short sectionals &amp; 705+ sprints are excluded so your composite prediction stays accurate).</td></tr>`;
 
     el.innerHTML = `
       <div class="max-w-7xl mx-auto my-4 space-y-5">
@@ -191,7 +191,7 @@
             </div>
 
             <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs">
-              <span class="font-bold text-slate-500">GMAT Focus Readiness:</span>
+              <span class="font-bold text-slate-500">GOALisB 805 Readiness:</span>
               <span class="px-2.5 py-1 rounded-full border font-extrabold text-[11px] ${stageBadge}">${prepStage}</span>
             </div>
 
@@ -212,7 +212,7 @@
 
             <div class="p-4 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800 space-y-1">
               <div class="flex items-center justify-between text-xs">
-                <span class="font-bold text-slate-700 dark:text-slate-300">Projected GMAT Focus Composite:</span>
+                <span class="font-bold text-slate-700 dark:text-slate-300">Projected GOALisB 805 Composite:</span>
                 <strong id="gmat-total-val" class="text-sm font-extrabold text-indigo-700 dark:text-indigo-300">${calcComposite205(initQR, initVR, initDI)}</strong>
               </div>
               <p class="text-[11px] text-slate-600 dark:text-slate-400 leading-relaxed">Equal-weight composite across QR, VR &amp; DI. Protect Q1–Q6 accuracy, use up to 3 Review Edits strategically, and never leave items unanswered.</p>
@@ -244,8 +244,8 @@
         <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">GMAT Focus Full-Length Mock Ledger (${fullLogs.length} Full Mocks Synced)</h3>
-              <p class="text-[11px] text-slate-500">Only Full-Length 64-Question GMAT Focus Simulations are recorded here to evaluate composite readiness.</p>
+              <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">GOALisB 805 Full-Length Mock Ledger (${fullLogs.length} Full Mocks Synced)</h3>
+              <p class="text-[11px] text-slate-500">Only Full-Length 64-Question GOALisB 805 Simulations are recorded here to evaluate composite readiness.</p>
             </div>
             <button type="button" onclick="window.clearGmatFullMockHistory()"
               class="px-3 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-extrabold cursor-pointer">&#128465; Clear GMAT Log</button>
@@ -274,7 +274,7 @@
   window.renderCollegePredictor = window.renderAuthoritativeGmatTab6;
   window.renderScoreForecaster6 = window.renderAuthoritativeGmatTab6;
 
-  // Hook top mode selector (GMAT Focus Standard | Data Insights Deep Clinic | 705+ Adaptive Sprint)
+  // Hook top mode selector (GOALisB 805 Standard | Data Insights Deep Clinic | 705+ Adaptive Sprint)
   const origSelectMode = window.selectExamMode;
   window.selectExamMode = function (idx) {
     if (typeof origSelectMode === "function") origSelectMode(idx);

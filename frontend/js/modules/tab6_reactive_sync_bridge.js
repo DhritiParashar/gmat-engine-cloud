@@ -45,10 +45,10 @@
       headerText = `Readiness: ${total}/198 (~${pct}%ile)`;
     }
 
-    // 1. Find the exact row containing "Projected CAT Scaled Score:" or "Projected GMAT Focus Composite:"
+    // 1. Find the exact row containing "Projected CAT Scaled Score:" or "Projected GOALisB 805 Composite:"
     document.querySelectorAll("div, p, span, strong").forEach(el => {
       const txt = (el.textContent || "").trim();
-      if (txt === "Projected CAT Scaled Score:" || txt === "Projected GMAT Focus Composite:") {
+      if (txt === "Projected CAT Scaled Score:" || txt === "Projected GOALisB 805 Composite:") {
         const valNode = el.nextElementSibling;
         if (valNode) valNode.textContent = labelText;
       }

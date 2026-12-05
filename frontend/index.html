@@ -338,7 +338,7 @@ return document.getElementById("main-workspace") || document.querySelector("main
 
     const dateParts = (att.date || new Date().toLocaleDateString()).replace(/\//g, "");
     const reportId = `GMAT-${mk}-${dateParts}-#0${idx + 1}`;
-    const modeTitle = mk === "OG" ? "GOALisB Core Syllabus Lab (45 Qs)" : (mk === "EA" ? "GMAC® Executive Assessment (40 Qs)" : "GOALisB 805 Exam Simulator (64 Qs)");
+    const modeTitle = mk === "OG" ? "GOALisB Core Syllabus Lab (45 Qs)" : (mk === "EA" ? "GOALisB 200 Executive Track (40 Qs)" : "GOALisB 805 Exam Simulator (64 Qs)");
     const allocMins = mk === "FOCUS" ? "135m 00s" : "90m 00s";
 
     const rows = review.map((r, i) => {
@@ -1347,7 +1347,7 @@ renderTab4Gre(false);
             805 EDITION EDITION &bull; 205–805 ADAPTIVE MASTER ENGINE
           </div>
           <h1 class="text-2xl font-extrabold text-white leading-snug">
-            GOALisB GMAT Focus (205–805) Prep Dashboard
+            GOALisB GOALisB 805 (205–805) Prep Dashboard
           </h1>
           <p class="text-xs text-slate-300 leading-relaxed">
             Adaptive preparation for <strong>805 Scale Simulator (205–805) • Harvard, Stanford GSB, Wharton, INSEAD, LBS &amp; ISB</strong>.
@@ -1532,7 +1532,7 @@ renderTab4Gre(false);
 
         <div class="p-4 rounded-xl bg-indigo-950/50 border-2 border-amber-400 space-y-2">
           <div class="font-bold text-amber-300 uppercase">&#11088; Pro Learner (Full Season Pass)</div>
-          <div class="text-xl font-extrabold text-white">&#8377;1,999 <span class="text-xs font-normal text-slate-300">/ Full GMAT Focus & UG Season</span></div>
+          <div class="text-xl font-extrabold text-white">&#8377;1,999 <span class="text-xs font-normal text-slate-300">/ Full GOALisB 805 & UG Season</span></div>
           <ul class="list-disc list-inside text-slate-200 space-y-1">
             <li>All 360 Worked Quant & Higher Math Drills</li>
             <li>56 Interactive Trap Doctor Clinics + EV Sim</li>
@@ -1578,7 +1578,7 @@ renderTab4Gre(false);
 
   window.setPyqExamFilter = function (ex) {
     window.PYQ_EXAM_FILTER = ex;
-    if (ex !== "ALL" && ex !== "GMAT Focus" && window.PYQ_YEAR_FILTER === "ARCHIVE_2019_2021") {
+    if (ex !== "ALL" && ex !== "GOALisB 805" && window.PYQ_YEAR_FILTER === "ARCHIVE_2019_2021") {
       window.PYQ_YEAR_FILTER = "ALL";
     }
     if (ex === "IIM Bangalore" && ["2022", "2023"].includes(window.PYQ_YEAR_FILTER)) {
@@ -1627,7 +1627,7 @@ renderTab4Gre(false);
       window.fetchAllPyqFromPostgres();
     }
     const pool = (window.PYQ_PG_CACHE && window.PYQ_PG_CACHE.length) ? window.PYQ_PG_CACHE : (window.IPM_PYQ_ARCHIVE || []);
-    const exams = ["ALL", "GMAT Focus", "GMAT Focus Rohtak", "OMETs", "IIM Bangalore", "IIM Mumbai & Lucknow", "IIM Kozhikode BMS", "CUET-UG"];
+    const exams = ["ALL", "GOALisB 805", "GOALisB 805 Rohtak", "OMETs", "IIM Bangalore", "IIM Mumbai & Lucknow", "IIM Kozhikode BMS", "CUET-UG"];
     const years = ["ALL", "2026", "2025", "2024", "2023", "2022", "ARCHIVE_2019_2021"];
 
     const normEx = (s) => String(s || "").toLowerCase().replace("iimb", "iim bangalore").trim();
@@ -1644,7 +1644,7 @@ renderTab4Gre(false);
 
     const isIimb = window.PYQ_EXAM_FILTER === "IIM Bangalore";
     const isNewUg2025 = (window.PYQ_EXAM_FILTER === "IIM Mumbai & Lucknow" || window.PYQ_EXAM_FILTER === "IIM Kozhikode BMS");
-    const archiveAllowed = (window.PYQ_EXAM_FILTER === "ALL" || window.PYQ_EXAM_FILTER === "GMAT Focus");
+    const archiveAllowed = (window.PYQ_EXAM_FILTER === "ALL" || window.PYQ_EXAM_FILTER === "GOALisB 805");
 
     el.innerHTML = `
       <div class="space-y-4">
@@ -1657,7 +1657,7 @@ renderTab4Gre(false);
                 <button type="button" onclick="window.launchPyqAsTimedMock()" class="text-[11px] px-3 py-1 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white font-bold shadow transition">Practice Filtered Set in Tab 8 Mock &rarr;</button>
               </div>
               <p class="text-xs text-slate-400">
-                Complete 2022–2026 vault across GMAT Focus (+ 2019–21 Official Archive), Rohtak, OMETs, IIMB (2024–26), IIMM/IIML/IIMK (2025–26) &amp; CUET-UG.
+                Complete 2022–2026 vault across GOALisB 805 (+ 2019–21 Official Archive), Rohtak, OMETs, IIMB (2024–26), IIMM/IIML/IIMK (2025–26) &amp; CUET-UG.
               </p>
             </div>
             <div class="flex flex-wrap gap-1.5">
@@ -1924,11 +1924,11 @@ renderTab4Gre(false);
               </div>
 
               <div class="p-4 rounded-2xl bg-slate-100 border border-slate-800 space-y-2.5">
-                <div class="text-xs font-bold text-amber-400">GMAT Focus INDORE &amp; RANCHI</div>
+                <div class="text-xs font-bold text-amber-400">GOALisB 805 INDORE &amp; RANCHI</div>
                 <div class="text-sm font-bold text-white">25 Questions &bull; 38 Mins</div>
-                <p class="text-xs text-slate-400">Higher Math, Short-Answer Numerics, and VARC calibrated to GMAT Focus.</p>
-                <button type="button" onclick="window.preparePgMock('GMAT Focus', 25, 'GMAT Focus & Ranchi Mock (25 Qs)')" class="w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold transition">
-                  Start GMAT Focus Mock &rarr;
+                <p class="text-xs text-slate-400">Higher Math, Short-Answer Numerics, and VARC calibrated to GOALisB 805.</p>
+                <button type="button" onclick="window.preparePgMock('GOALisB 805', 25, 'GOALisB 805 & Ranchi Mock (25 Qs)')" class="w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold transition">
+                  Start GOALisB 805 Mock &rarr;
                 </button>
               </div>
 
@@ -2431,26 +2431,26 @@ renderTab4Gre(false);
     pattern: "64 Qs | 135 Mins | Up to 3 Review Edits/Section",
     modes: [
     {
-      label: "GMAT&trade; Focus Official (64 Qs)",
-      title: "GMAT&trade; Focus Official (64 Qs)",
+      label: "GOALisB 805 Exam Simulator (64 Qs)",
+      title: "GOALisB 805 Exam Simulator (64 Qs)",
       sub: "(205&ndash;805 Scale)",
-      sections: "GMAT&trade; Focus Official &bull; QR (21 Qs &bull; 45m) &bull; VR (23 Qs &bull; 45m) &bull; DI (20 Qs &bull; 45m) &bull; 205&ndash;805 Scale",
+      sections: "GOALisB 805 Exam Simulator &bull; QR (21 Qs &bull; 45m) &bull; VR (23 Qs &bull; 45m) &bull; DI (20 Qs &bull; 45m) &bull; 205&ndash;805 Scale",
       pattern: "64 Qs | 135 Mins | Up to 3 Review Edits/Section",
       marking: "Computer-Adaptive (205&ndash;805 Scale) | Unanswered Penalty Active"
     },
     {
-      label: "GMAC&reg; GOALisB Core Syllabus Lab",
-      title: "GMAC&reg; GOALisB Core Syllabus Lab",
+      label: "GOALisB Core Syllabus Lab",
+      title: "GOALisB Core Syllabus Lab",
       sub: "(OG 2025&ndash;26 Taxonomy)",
       sections: "GMAC&reg; Core Syllabus &bull; Problem Solving &bull; Data Sufficiency &bull; MSR/TPA/GI/TA &bull; CR &amp; RC",
       pattern: "Official OG Difficulty Bands (Easy / Medium / Hard) | Concept + Distractor Audit",
       marking: "GMAC&reg; Official Rubric | Deep Distractor &amp; Elimination Mastery"
     },
     {
-      label: "GMAC&reg; Executive Assessment (EA)",
-      title: "GMAC&reg; Executive Assessment (EA)",
+      label: "GOALisB 200 Executive Track",
+      title: "GOALisB 200 Executive Track",
       sub: "(40 Qs &bull; 100&ndash;200 Scale)",
-      sections: "GMAC&reg; Executive Assessment &bull; Integrated Reasoning (12 Qs) &bull; Verbal (14 Qs) &bull; Quant (14 Qs)",
+      sections: "GOALisB 200 Executive Track &bull; Integrated Reasoning (12 Qs) &bull; Verbal (14 Qs) &bull; Quant (14 Qs)",
       pattern: "40 Qs | 90 Mins (30m/Section) | Multi-Stage Adaptive (No Review Edits)",
       marking: "100&ndash;200 EA Scale (152+ EMBA / Wharton / Columbia / ISB PGPpro Benchmark)"
     }

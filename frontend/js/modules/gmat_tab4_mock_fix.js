@@ -7,7 +7,7 @@
 // ==============================================================================
 (function () {
   const GMAT_BLUEPRINTS = [
-    { id: "GMAT_FULL", count: 64, tag: "FULL 205–805 ADAPTIVE MOCK", title: "1. Full GMAT Focus Format Simulation (64 Qs • 135 Mins)", desc: "QR (21 Qs • 45m) + VR (23 Qs • 45m) + DI (20 Qs • 45m) on the 205–805 scale with 5 choices (A–E) & up to 3 Review Edits/section.", mins: 135, secFilter: "ALL" },
+    { id: "GMAT_FULL", count: 64, tag: "FULL 205–805 ADAPTIVE MOCK", title: "1. Full GOALisB 805 Format Simulation (64 Qs • 135 Mins)", desc: "QR (21 Qs • 45m) + VR (23 Qs • 45m) + DI (20 Qs • 45m) on the 205–805 scale with 5 choices (A–E) & up to 3 Review Edits/section.", mins: 135, secFilter: "ALL" },
     { id: "GMAT_QR",   count: 21, tag: "SECTIONAL • 45 MINS",        title: "2. Quantitative Reasoning (Zero Geometry • 21 Qs • 45 Mins)", desc: "Problem Solving (Choices A–E) across Algebra, Arithmetic, Number Properties & Word Problems (60–90 Scale).", mins: 45, secFilter: "QR" },
     { id: "GMAT_VR",   count: 23, tag: "SECTIONAL • 45 MINS",        title: "3. Verbal Reasoning CR & RC Clinic (23 Qs • 45 Mins)", desc: "Zero-Sentence-Correction Critical Reasoning & Analytical Reading Comprehension simulation (60–90 Scale).", mins: 45, secFilter: "VR" },
     { id: "GMAT_DI",   count: 20, tag: "DATA INSIGHTS • 45 MINS",    title: "4. Data Insights Deep Clinic (20 Qs • 45 Mins)", desc: "Data Sufficiency (AD/BCE), Multi-Source Reasoning, Two-Part Analysis & Graphics Interpretation (60–90 Scale).", mins: 45, secFilter: "DI" },
@@ -108,7 +108,7 @@
           collected.push({
             id: q.id || `PG-GMAT-${idx + 1}`,
             sec: normSec,
-            topic: q.topic || q.subtopic || "GMAT Focus Pool",
+            topic: q.topic || q.subtopic || "GOALisB 805 Pool",
             q: stem,
             opts: opts.slice(0, 5),
             ans: Math.min(4, Math.max(0, ansIdx)),
@@ -137,7 +137,7 @@
         q: stem,
         opts,
         ans: typeof q.correctIndex === "number" ? q.correctIndex : (typeof q.ans === "number" ? q.ans : 0),
-        exp: q.explanation || "Verified GMAT Focus solution."
+        exp: q.explanation || "Verified GOALisB 805 solution."
       };
     }).filter(Boolean);
 
@@ -222,7 +222,7 @@
         <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px; margin-bottom:18px; font-size:12px;">
           <div><strong>ESTIMATED SCORE:</strong> ${scaled205} / 805</div>
           <div><strong>RAW ACCURACY:</strong> ${acc}% (${correct}C / ${wrong}W / ${unattempted}U)</div>
-          <div><strong>BLUEPRINT:</strong> ${st.bp ? st.bp.title : "GMAT Focus"}</div>
+          <div><strong>BLUEPRINT:</strong> ${st.bp ? st.bp.title : "GOALisB 805"}</div>
         </div>
         ${rowsHtml}
         <script>window.onload = function(){ window.print(); };<\/script>
@@ -277,7 +277,7 @@
             </td>
           </tr>
         `).join("")
-      : `<tr><td colspan="6" class="py-5 text-center text-xs text-slate-400">No Full-Length 64-Question GMAT Focus Mocks logged yet. Complete Blueprint 1 above to generate your GMAT-2026-XXXX Serial ID and calibrate Tab 6&#39;s 205–805 Forecaster.</td></tr>`;
+      : `<tr><td colspan="6" class="py-5 text-center text-xs text-slate-400">No Full-Length 64-Question GOALisB 805 Mocks logged yet. Complete Blueprint 1 above to generate your GMAT-2026-XXXX Serial ID and calibrate Tab 6&#39;s 205–805 Forecaster.</td></tr>`;
 
     target.innerHTML = `
       <div class="max-w-7xl mx-auto pt-4 pb-6 space-y-5">
@@ -324,8 +324,8 @@
         <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">GMAT Focus Full-Length Mock Ledger (${fullLogs.length} Full 64-Q Mocks Logged)</h3>
-              <p class="text-[11px] text-slate-500">Only Full-Length 64-Question GMAT Focus Simulations are logged here to calibrate Tab 6&#39;s 205–805 Forecaster. Short sectionals &amp; 705+ sprints provide instant scorecards &amp; PDF marksheets without skewing your composite score.</p>
+              <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">GOALisB 805 Full-Length Mock Ledger (${fullLogs.length} Full 64-Q Mocks Logged)</h3>
+              <p class="text-[11px] text-slate-500">Only Full-Length 64-Question GOALisB 805 Simulations are logged here to calibrate Tab 6&#39;s 205–805 Forecaster. Short sectionals &amp; 705+ sprints provide instant scorecards &amp; PDF marksheets without skewing your composite score.</p>
             </div>
             <div class="flex items-center gap-2">
               <button type="button" onclick="window.selectUnifiedTab(6)" class="px-3 py-1.5 rounded-xl bg-indigo-50 text-indigo-700 text-xs font-extrabold cursor-pointer">View 205–805 Forecaster in Tab 6 &rarr;</button>
@@ -439,7 +439,7 @@
                 <span class="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white text-xs font-extrabold">Question ${st.cur + 1} of ${st.questions.length}</span>
                 <span class="px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold">${q.sec} &bull; ${q.topic}</span>
               </div>
-              <button type="button" onclick="const s=window._GMAT_ACTIVE_MOCK; if(s.bookmarks.has(s.cur)) s.bookmarks.delete(s.cur); else if(s.bookmarks.size<3) s.bookmarks.add(s.cur); else alert('Maximum 3 Review Bookmarks allowed per GMAT Focus section.'); window.renderGmatActiveQuestion();"
+              <button type="button" onclick="const s=window._GMAT_ACTIVE_MOCK; if(s.bookmarks.has(s.cur)) s.bookmarks.delete(s.cur); else if(s.bookmarks.size<3) s.bookmarks.add(s.cur); else alert('Maximum 3 Review Bookmarks allowed per GOALisB 805 section.'); window.renderGmatActiveQuestion();"
                 class="px-3 py-1 rounded-lg border text-xs font-bold cursor-pointer ${isBookmarked ? "bg-amber-100 border-amber-400 text-amber-900" : "border-slate-300 text-slate-600"}">
                 ${isBookmarked ? "★ Bookmarked for Review" : "☆ Bookmark Review (" + st.bookmarks.size + "/3)"}
               </button>

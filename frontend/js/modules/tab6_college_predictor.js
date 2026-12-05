@@ -14,7 +14,7 @@ window.syncGmatPrepFromMock = function () {
   let hist = [];
   try { hist = JSON.parse(localStorage.getItem("ipm_mock_history_v1") || "[]"); } catch (e) {}
   if (!hist.length) {
-    alert("Complete and submit a Timed Adaptive Mock in Tab 4 first to load your live GMAT Focus telemetry.");
+    alert("Complete and submit a Timed Adaptive Mock in Tab 4 first to load your live GOALisB 805 telemetry.");
     return;
   }
   const latest = hist[0];
@@ -88,7 +88,7 @@ window.renderTab6 = function (el) {
         </div>
 
         <div class="p-3.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800 space-y-1">
-          <div class="flex justify-between text-xs"><span class="font-bold">Projected GMAT Focus Total:</span><strong class="text-indigo-700 dark:text-indigo-300 text-sm">${totalScore} / 805</strong></div>
+          <div class="flex justify-between text-xs"><span class="font-bold">Projected GOALisB 805 Total:</span><strong class="text-indigo-700 dark:text-indigo-300 text-sm">${totalScore} / 805</strong></div>
           <div class="text-[11px] text-slate-600 dark:text-slate-300"><strong>Highest-Leverage Section (${weakest.name}):</strong> ${weakest.tip}</div>
         </div>
       </div>

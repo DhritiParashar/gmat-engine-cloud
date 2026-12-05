@@ -43,20 +43,20 @@
           <div class="flex items-center justify-between gap-2">
             <div>
               <div class="text-[10px] font-extrabold uppercase tracking-wider text-indigo-600">FULL-MOCK-ONLY DIAGNOSTIC ENGINE</div>
-              <h2 class="text-xl font-extrabold text-slate-900 dark:text-white mt-0.5">GMAT Focus Forecast (205–805)</h2>
+              <h2 class="text-xl font-extrabold text-slate-900 dark:text-white mt-0.5">GOALisB 805 Forecast (205–805)</h2>
             </div>
             <button type="button" onclick="window.renderGmatFullMockForecaster6();"
               class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold cursor-pointer">&#8635; Refresh Full Mocks</button>
           </div>
 
           <div class="p-3 rounded-xl bg-indigo-50/80 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800 text-[11px] text-indigo-900 dark:text-indigo-200 font-semibold">
-            Calibrated <strong>exclusively</strong> from completed Full-Length 64-Question GMAT Focus Mocks (Quant 21 + Verbal 23 + DI 20). Practice drills and sectional sprints do not alter this forecast.
+            Calibrated <strong>exclusively</strong> from completed Full-Length 64-Question GOALisB 805 Mocks (Quant 21 + Verbal 23 + DI 20). Practice drills and sectional sprints do not alter this forecast.
           </div>
 
           ${hasMocks ? `
             <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-3">
               <div class="flex items-baseline justify-between">
-                <span class="text-xs font-extrabold uppercase text-slate-500">Projected GMAT Focus Score</span>
+                <span class="text-xs font-extrabold uppercase text-slate-500">Projected GOALisB 805 Score</span>
                 <span class="text-3xl font-extrabold text-indigo-600">${projected805} / 805</span>
               </div>
               <div class="text-xs font-bold text-slate-700 dark:text-slate-300">
@@ -69,7 +69,7 @@
               </div>
             </div>
             <div class="space-y-2">
-              <div class="text-xs font-extrabold uppercase text-slate-500">Verified Full-Length GMAT Focus Trajectory</div>
+              <div class="text-xs font-extrabold uppercase text-slate-500">Verified Full-Length GOALisB 805 Trajectory</div>
               ${fullMocks.slice(0, 5).map(m => `
                 <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs">
                   <div><span class="font-mono font-extrabold text-indigo-600">${m.serialId || "GMAT-2026"}</span> <span class="text-slate-500 ml-1.5">${m.date || ""}</span></div>
@@ -79,8 +79,8 @@
             </div>
           ` : `
             <div class="p-5 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 space-y-3 text-xs">
-              <div class="font-extrabold text-amber-900 dark:text-amber-200 text-sm">No Scored Full-Length 64-Q GMAT Focus Mocks Completed Yet</div>
-              <p class="text-slate-700 dark:text-slate-300 leading-relaxed">Practice drills and unattempted (0-score) launches are excluded. Complete at least one Full-Length 64-Question GMAT Focus Simulation to unlock your calibrated 205–805 B-School Admit Forecast.</p>
+              <div class="font-extrabold text-amber-900 dark:text-amber-200 text-sm">No Scored Full-Length 64-Q GOALisB 805 Mocks Completed Yet</div>
+              <p class="text-slate-700 dark:text-slate-300 leading-relaxed">Practice drills and unattempted (0-score) launches are excluded. Complete at least one Full-Length 64-Question GOALisB 805 Simulation to unlock your calibrated 205–805 B-School Admit Forecast.</p>
             </div>
           `}
 

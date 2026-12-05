@@ -1,6 +1,6 @@
 (function () {
   const ENGINES = [
-    { k: "GMAT", l: "GMAT Focus", s: "205–805 Scale", port: "8006", prod: "https://gmat-engine-cloud.onrender.com", match: ["gmat-engine", "gmat_engine"] },
+    { k: "GMAT", l: "GOALisB 805", s: "205–805 Scale", port: "8006", prod: "https://gmat-engine-cloud.onrender.com", match: ["gmat-engine", "gmat_engine"] },
     { k: "GRE",  l: "GRE General", s: "260–340 + AWA", port: "8007", prod: "https://gre-engine-cloud.onrender.com",  match: ["gre-engine", "gre_engine"] }
   ];
 
