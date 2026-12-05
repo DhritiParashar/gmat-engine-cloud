@@ -463,7 +463,7 @@ return document.getElementById("main-workspace") || document.querySelector("main
     <thead>
       <tr>
         <th style="width:32%;">Exam Section</th>
-        <th style="width:14%;">Official Scale</th>
+        <th style="width:14%;">Exam Scale</th>
         <th style="width:15%;">Scaled Score</th>
         <th style="width:16%;">Est. Percentile</th>
         <th style="width:23%;">Pattern &amp; Timing</th>
@@ -1963,7 +1963,7 @@ renderTab4Gre(false);
                     </div>
                     ${checked ? `
                       <div class="p-3 rounded-xl bg-slate-100 border border-emerald-500/30 text-xs text-emerald-200 space-y-1">
-                        <div><strong>Official Answer:</strong> ${hasOpts ? `${String.fromCharCode(65 + Number(q.answer))} (${q.options[Number(q.answer)]})` : q.answer}</div>
+                        <div><strong>Correct Answer:</strong> ${hasOpts ? `${String.fromCharCode(65 + Number(q.answer))} (${q.options[Number(q.answer)]})` : q.answer}</div>
                         <div><strong>Explanation:</strong> ${q.explanation}</div>
                       </div>
                     ` : ""}

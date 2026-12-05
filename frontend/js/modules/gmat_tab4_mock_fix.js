@@ -198,7 +198,7 @@
           </div>
           <div style="font-size:12px; font-weight:600; color:#0f172a; margin-bottom:6px; white-space:pre-line;">${q.q}</div>
           <div style="font-size:11px; color:#334155;"><strong>Your Response:</strong> ${subText}</div>
-          <div style="font-size:11px; color:#065f46;"><strong>Official Answer:</strong> ${offText}</div>
+          <div style="font-size:11px; color:#065f46;"><strong>Correct Answer:</strong> ${offText}</div>
           <div style="font-size:11px; color:#475569; margin-top:4px;"><strong>Explanation:</strong> ${q.exp}</div>
         </div>
       `;
