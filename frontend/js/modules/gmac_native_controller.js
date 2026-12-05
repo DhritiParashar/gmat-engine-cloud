@@ -977,17 +977,7 @@
             <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm text-xs flex flex-wrap justify-between items-center gap-2">
               <div>
                 <div class="text-[10px] font-extrabold uppercase text-indigo-600">MODE-ISOLATED MOCK LOG (${m.short})</div>
-                <div class="text-sm font-black text-slate-900 mt-0.5">
-                  ${logs.length ? `Latest Logged ${m.short} Score: ${logs[0].score} / ${logs[0].maxScore} (${logs.length} attempt(s))` : `0 ${m.short} Mocks Logged Yet (Complete a Tab 4 simulation under ${m.short})`}
-                </div>
-              </div>
-            </div>
-
-            <div style="background:linear-gradient(135deg,#eef2ff,#ecfdf5);border:1px solid #a5b4fc;" class="p-4 rounded-2xl flex flex-wrap justify-between items-center gap-3 text-xs">
-              <div>
-                <div class="text-[10px] font-extrabold uppercase text-indigo-700">GLOBAL GRAD SUITE &bull; 805 SCALE ↔ 340 SCALE CONCORDANCE</div>
-                <div class="text-sm font-black text-slate-900 mt-0.5">GOALisB 805 ${Math.min(805, Math.max(205, Math.round((205 + norm * 600 - 5) / 10) * 10 + 5))} / 805 &asymp; Equivalent ETS GRE: <span class="text-emerald-700">${greEq} / 340</span></div>
-              </div>
+                
               <a href="${greUrl}" class="px-3.5 py-2 rounded-xl bg-indigo-600 text-white font-extrabold no-underline">Compare in GRE Portal &rarr;</a>
             </div>
           </div>
@@ -1156,7 +1146,7 @@
 
     document.querySelectorAll("header button").forEach(btn => {
       const t = (btn.textContent || "").trim();
-      if (isDual && t.includes("Dual Pass Active")) {
+      if (isDual && t.includes("⚡ Upgrade")) {
         btn.disabled = true;
         btn.style.pointerEvents = "none";
         btn.style.cursor = "default";
@@ -1225,7 +1215,7 @@
         '<input id="goalisb-relogin-name" type="text" value="' + savedName.replace(/"/g, "&quot;") + '" style="width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1.5px solid #94a3b8;font-size:13.5px;font-weight:600;color:#0f172a;margin-bottom:12px;" />' +
         '<label style="display:block;font-size:11px;font-weight:800;color:#334155;text-transform:uppercase;margin-bottom:4px;">Active Subscription Tier</label>' +
         '<select id="goalisb-relogin-tier" style="width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1.5px solid #94a3b8;font-size:13.5px;font-weight:700;color:#0f172a;background:#fff;margin-bottom:16px;">' +
-          '<option value="dual" ' + (isDual ? "selected" : "") + '>Dual Pass Active (GMAT + GRE &bull; Paid Tier)</option>' +
+          '<option value="dual" ' + (isDual ? "selected" : "") + '>⚡ Upgrade (GMAT + GRE &bull; Paid Tier)</option>' +
           '<option value="pro" ' + (!isDual && isPro ? "selected" : "") + '>Single Portal Pro Active (Paid Tier)</option>' +
           '<option value="free" ' + (!isPro ? "selected" : "") + '>Free Explorer Plan (Standard Heuristic Mode)</option>' +
         '</select>' +
@@ -1269,8 +1259,8 @@
           if (el.children.length === 0 && /Student|Candidate/i.test(el.textContent || "")) {
             el.textContent = el.textContent.replace(/Student|Candidate/i, nameVal);
           }
-          if (el.children.length === 0 && /Dual Pass Active|Pro Learner Active|Free Explorer|Go Pro Learner/i.test(el.textContent || "")) {
-            el.textContent = tierVal === "dual" ? "🌐 Dual Pass Active" : (tierVal === "pro" ? "👑 Pro Learner Active" : "⭐ Free Explorer Plan");
+          if (el.children.length === 0 && /⚡ Upgrade|Pro Learner Active|Free Explorer|Go Pro Learner/i.test(el.textContent || "")) {
+            el.textContent = tierVal === "dual" ? "⚡ Upgrade" : (tierVal === "pro" ? "👑 Pro Learner Active" : "⭐ Free Explorer Plan");
             el.style.background = tierVal === "free" ? "#64748b" : "#10b981";
             el.style.color = "#ffffff";
           }

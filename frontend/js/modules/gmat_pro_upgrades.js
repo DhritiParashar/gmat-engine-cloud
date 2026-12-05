@@ -47,7 +47,7 @@
       const txt = (btn.textContent || "").trim();
       if (txt.includes("Go Pro Learner") || txt.includes("Pro Learner Active")) {
         if (isPro) {
-          const isDual = localStorage.getItem("goalisb_pro_global_bundle_v1") === "PRO"; btn.innerHTML = isDual ? "&#127758; Dual Pass Active" : "&#128081; Pro Learner Active";
+          const isDual = localStorage.getItem("goalisb_pro_global_bundle_v1") === "PRO"; btn.innerHTML = isDual ? "&#127758;⚡ Upgrade" : "&#128081; Pro Learner Active";
           btn.style.background = "#10b981";
           btn.style.color = "#ffffff";
         } else {
@@ -156,7 +156,7 @@
             </div>
             <button type="button" onclick="window.activateGmatProPlan('Global Grad Dual Pass (' + '${cur}' + ')', true)"
               style="width:100%;padding:10px;border-radius:10px;background:#10b981;color:#ffffff;border:none;font-weight:900;cursor:pointer;">
-              ${isDual ? "&#10003; Dual Pass Active" : "Unlock Dual Pass (" + dualPrice + ")"}
+              ${isDual ? "&#10003;⚡ Upgrade" : "Unlock Dual Pass (" + dualPrice + ")"}
             </button>
           </div>
         </div>
