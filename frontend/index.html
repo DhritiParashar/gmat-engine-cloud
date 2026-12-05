@@ -907,7 +907,9 @@ return document.getElementById("main-workspace") || document.querySelector("main
     window._GMAT_EXAM_ACTIVE = true;
     const quotas = totalQs === 64 ? [["QR",21],["VR",23],["DI",20]] : (totalQs === 40 ? [["QR",14],["VR",14],["DI",12]] : [["QR",7],["VR",7],["DI",6]]);
     const qs = [];
-    quotas.forEach(([sec, n]) => {
+    quotas.forEach(([sec, n]) =>
+<script>
+ {
       const src = pg[sec].length ? pg[sec] : pg.all;
       const off = Math.floor(Math.random() * src.length);
       const rot = src.slice(off).concat(src.slice(0, off));
